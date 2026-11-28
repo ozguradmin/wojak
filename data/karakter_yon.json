@@ -11,6 +11,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kelsey_v2_sakin.png"
  },
+ "00e63b781facdeeebae67a9ce8b4a9b0cbc4546c": {
+  "faces": "right",
+  "file": "episodes/ankara-ulus-ucak-1963/chars/a_isci.png"
+ },
  "00e818d97efb10d115e94843e5bf468620b5422e": {
   "faces": "right",
   "file": "episodes/goeben-fes-1914/chars/denizci_sok.png"
@@ -607,6 +611,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kaymakcalan_v2_kararli.png"
  },
+ "6849dd91091e8a0d8ad8245f3ebaa5b398674bc4": {
+  "faces": "right",
+  "file": "episodes/ankara-ulus-ucak-1963/chars/b_usta.png"
+ },
  "6973d2c0f4c37747e15e339aa05b32cee732cc5e": {
   "faces": "right",
   "file": "episodes/en-great-moon-hoax/chars/a_sakin.png"
@@ -786,6 +794,10 @@
  "7f4e21cf2ae472785b4dbf780f61e63ce05210ab": {
   "faces": "left",
   "file": "episodes\\kanuni-gizlenen-olum\\chars\\yeniceri_sok.png"
+ },
+ "7fad6d98086ed61c38581820969e22fe01e7ad8e": {
+  "faces": "right",
+  "file": "episodes/ankara-ulus-ucak-1963/chars/b_usta_sok.png"
  },
  "7fc898814b26fe70bf4ecb71a42b196908542ad5": {
   "faces": "right",
