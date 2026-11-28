@@ -1,0 +1,105 @@
+# 1898: Morgan Robertson'in "Futility" romani: "practically unsinkable" dev liner Titan, nisanda kuzey Atlantik'te buzdagina carpip batar; 14 yil sonra Nisan 1912'de gercek Titanic ayni sekilde batti. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (Wikipedia "The Wreck of the Titan: Or, Futility", Royal Museums Greenwich, Mental Floss, AP/Global News, 1912 baski IA OCR, Encyclopedia Titanica).
+# Arka plan 1890'lar Campania fotokromu (donem gemisi; Titan degil).
+# CANLANDIRMA: karakterler kurgu (A = 1898 romancisi rolu, B = arkadasi); replikler belgeli soz degildir.
+#   Videoda yok (celiskili/tek kaynak): 1898 sayilari (deplasman, beygir gucu), "maiden voyage", durbun, "400 mil", ikiz-benzerlik abartilari.
+# Karakterler: A (sol) = wl:suit_wojak (biyikli, papyon; chars/uret.py -> a_sakin.png); B (sag) = wl:suit_wojak_1 (fedora, gri takim; b_sakin.png, b_sok.png = ters kose, ayni kutu).
+id: en-titan-novel-1898
+kanal: en  # Wojak Past Files
+title: "The 1898 novel whose unsinkable liner hit an iceberg"
+
+music: masal
+
+scenes:
+  # 1) KANCA — A (sol), romanci rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "My novel's unsinkable liner\nhits an iceberg in April"
+
+  # 2) B (sag): tohum ("sink")
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Nothing that big could sink"
+
+  # 3) A: gemiye ad verir
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Watch me, I'll call her Titan"
+
+  - type: card
+    duration: 1.5
+    text: "14 years later"
+
+  # 5) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, the Titanic sank\nlike your book?"
+
+  # 6) KANIT 1 — Titanic'ten kurtulanlar Carpathia'da (Nisan 1912)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 — son kare: 1898 baskisi "Futility" kapagi (batan liner + buzdagi)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The 1898 novel whose unsinkable liner hit an iceberg
+  The full story is in the pinned comment 👇
+
+hashtags: [history, titanic, books]
+
+pinned_comment: |
+  Futility is a short novel by Morgan Robertson, a former merchant seaman, first published in New York in 1898. Its liner, the Titan, is described as the largest craft afloat and practically unsinkable. In the 1912 edition she carries twenty-four lifeboats, room for about five hundred people.
+
+  One April night, the Titan strikes an iceberg in the North Atlantic at high speed and sinks. Only thirteen people survive.
+
+  Fourteen years later, in April 1912, the real RMS Titanic struck an iceberg on her maiden voyage and sank. About 2,200 people were aboard and roughly 1,500 lost their lives. Her twenty lifeboats had room for about 1,178.
+
+  The book was reissued in 1912 as The Wreck of the Titan, with some figures for the ship changed, so the match is not perfect. Asked about it by the poet Ella Wheeler Wilcox, Robertson reportedly replied that he "merely tried to write a good story with no idea of being a prophet," though he added that he did not doubt creative workers tap "the subliminal realm of unknown facts." Titanic scholar Paul Heyer points instead to his years at sea. Robertson passed away in 1915.
+
+  The background is an 1890s photochrom of the liner Campania, not the Titan. The first evidence frame is a Bain News Service photo labelled as Titanic survivors aboard the Carpathia; the final frame is the cover of the 1898 edition. The dialogue is imagined. Was it prophecy, or just a sailor who saw where the big ships were heading?
+
+credits: "RMS Campania (photochrom, 1890s), Detroit Publishing Co. / Library of Congress, public domain, https://commons.wikimedia.org/wiki/File:RMS_Campania.jpg (cropped, desaturated, darkened, softened); Survivors of TITANIC on CARPATHIA (April 1912, title as labelled by Bain News Service), Library of Congress, public domain, https://commons.wikimedia.org/wiki/File:Survivors_of_TITANIC_on_CARPATHIA.png (cropped, contrast adjusted); Futility by Morgan Robertson - cover (1898 edition, Google Books scan), unknown cover artist, public domain, https://commons.wikimedia.org/wiki/File:Futility_by_Morgan_Robertson_-_cover.png (cropped, contrast slightly raised)."
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a novelist in 1898 and a friend in 1912); the dialogue is invented and is not a documented quote. Documented: the 1898 novel and its plot, the ship named Titan, the 1912 sinking."
+  - "**Left out on purpose:** the 1898 numbers (displacement, horsepower; only the 1912 edition was checked), 'maiden voyage', binoculars and '400 miles' claims (false or single-source), any link to the 2023 submersible of the same name. The final frame is the 1898 edition's cover (a sinking liner beside an iceberg); the 'Titan' name appears in the text, not on the cover."
+  - "Suggested first comment: 'The book was rewritten after 1912!' Answer: partly true. The 1912 reissue changed some figures and the title, but the Titan, the iceberg and the April sinking are described as part of the story; the 1898 edition's cover already shows a liner sinking beside an iceberg."
+  - "Second likely comment ('Titan' reminds people of the 2023 submersible): suggested reply, 'This one is about an 1898 novel and a fictional ship; our thoughts are with everyone affected by real tragedies, in 1912 and since.'"
+
+sources:
+  - "Wikipedia, The Wreck of the Titan: Or, Futility (1898 first publication by M. F. Mansfield, plot, 13 survivors, 1912 reissue and changed figures, Robertson denied clairvoyance): https://en.wikipedia.org/wiki/The_Wreck_of_the_Titan:_Or,_Futility"
+  - "Encyclopedia Titanica, RMS Olympic: The Early Years (Ella Wheeler Wilcox's account and Robertson's reply: 'I merely tried to write a good story with no idea of being a prophet ... the subliminal realm of unknown facts'): https://www.encyclopedia-titanica.org/rms-olympic-the-early-years.html ; Mental Floss: https://www.mentalfloss.com/history/titanic/novel-predicted-titanic-disaster"
+  - "Royal Museums Greenwich, Futility: how a novel foreshadowed the sinking of Titanic (1898 publication, 'practically unsinkable', Titanic had 20 lifeboats): https://www.rmg.co.uk/stories/maritime-history/library-archive/futility-how-novel-foreshadowed-sinking-titanic"
+  - "Internet Archive, The Wreck of the Titan; or, Futility (1912 edition, text: 'largest craft afloat', 'practically unsinkable', twenty-four boats, April): https://archive.org/details/wrecktitanorfut01robegoog"
+  - "Mental Floss, The novel that predicted the Titanic disaster (13 survivors, 24 boats for about 500, Robertson's replies): https://www.mentalfloss.com/history/titanic/novel-predicted-titanic-disaster"
+  - "AP via Global News, Author's fictional Titan hit iceberg years before the Titanic sank (Titanic scholar Paul Heyer: Robertson's seagoing experience as the likely source): https://globalnews.ca/news/233012/authors-fictional-titan-hit-iceberg-years-before-the-titanic-sank-3/"
+  - "Wikipedia, Morgan Robertson (born 1861, merchant service, died 24 March 1915): https://en.wikipedia.org/wiki/Morgan_Robertson"
+  - "Wikipedia, Titanic and Lifeboats of the Titanic (April 1912 iceberg, about 2,200 aboard, about 1,500 died, 20 lifeboats, capacity 1,178): https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic ; History.com: https://www.history.com/articles/titanic"
+  - "GÖRSEL img/arka.jpg — 'RMS Campania.jpg', LOC Detroit Publishing Co. fotokrom (print no. 11281), {{LOC-pchrom}} (ham sayfa kontrol edildi), 1890-1905, kamu mali: https://commons.wikimedia.org/wiki/File:RMS_Campania.jpg . Degisiklik: 1920 px, x=360'tan kare kirpim 1080'e kucultuldu, renk 0,75, parlaklik 0,74, blur 1,8. Campania 1893 Cunard liner'i: 1898 sahnesi icin donem gemisi; Titan degil (metinde belirtildi)"
+  - "GÖRSEL img/ev_1.jpg — 'Survivors of TITANIC on CARPATHIA.png', Bain News Service, LOC ggbain.11211, {{PD-1923}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Survivors_of_TITANIC_on_CARPATHIA.png . Degisiklik: plaka cercevesi disari kirpildi, autocontrast, 1080x~760"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Futility by Morgan Robertson - cover.png', Morgan Robertson, 1898 (Google Books taramasi), {{PD-old-70-expired}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Futility_by_Morgan_Robertson_-_cover.png . Degisiklik: 840x635 kirpim 1080x816'ya buyutuldu, kontrast x1,05, parlaklik x1,5"

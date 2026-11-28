@@ -263,6 +263,10 @@
   "faces": "right",
   "file": "episodes/vezir-bostanci-kosusu/chars/bostanci_sok.png"
  },
+ "2e75e949ea9420f5a7adc154ffa49afdd4ceeada": {
+  "faces": "right",
+  "file": "episodes/en-titan-novel-1898/chars/b_sakin.png"
+ },
  "2f5cdba6d1c8a4722d3a84db68a8468cc227e339": {
   "faces": "right",
   "file": "episodes/en-dickens-staplehurst/chars/a_sok.png"
@@ -774,6 +778,10 @@
  "7acf9a9259bbb57dd483b30ceea719addd059dc1": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/tek_gozyasi.png"
+ },
+ "7b9db2757999c8985f20b0e27674c237359f3120": {
+  "faces": "right",
+  "file": "episodes/en-titan-novel-1898/chars/b_sok.png"
  },
  "7ca57a5fe38408c95d9732bedf779035255779b9": {
   "faces": "right",
@@ -1414,6 +1422,10 @@
  "f34463a4232bccdeeedf1814b43b8183897985a8": {
   "faces": "right",
   "file": "episodes/hope-elmasi-posta-1958/chars/b_memur_sok.png"
+ },
+ "f3df8dc3ca7e7a6839e644bb1cf60f301aee0192": {
+  "faces": "right",
+  "file": "episodes/en-titan-novel-1898/chars/a_sakin.png"
  },
  "f402963420f5070d70aad906361eaa7a86491147": {
   "faces": "front",
