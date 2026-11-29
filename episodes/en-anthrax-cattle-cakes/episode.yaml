@@ -1,0 +1,103 @@
+# Operation Vegetarian (WWII): Britain's unused plan to drop anthrax-laced cattle cakes on German farmland; test island Gruinard stayed off-limits 1942-1990. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (PBS, Britannica, IWM, Wikipedia, Secret Scotland, The Ferret, Encyclopedia.com, Awake! 1990, Discover Wildlife).
+# CANLANDIRMA: A = bilim insani rolu, B = subay rolu; ikisi de kurgu, replikler belgeli soz degildir (gercek kisiyi temsil etmez).
+#   Videoda yok (celiskili/tek kaynak): Churchill'in kuspe emri, kuspe uretim yili, koyun sayisi, 1987 "safe" ifadesi, Dark Harvest (kisiler belirsiz).
+# Karakterler: A (sol) = assets/kit/klasik/sakin (duz klasik wojak); B (sag) = assets/kit/ingiliz_er_1915 (sakin = kit; b_sok = ters kose, ayni kutu, chars/uret.py).
+# Son kare: Gruinard Adasi, 1981 (gercek foto, Geograph/Commons).
+id: en-anthrax-cattle-cakes
+kanal: en  # Wojak Past Files
+title: "Britain's WWII plan: anthrax cattle cakes for Germany"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), bilim insani rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 1.5
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Sir, the anthrax cakes for\nGermany's cows are ready"
+
+  # 2) B (sag), subay rolu: tohum (ada)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 1.5
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Test the anthrax on\nthat island first"
+
+  # 3) A: dramatik ironi (geciştirir)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.5
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Fine, it'll be clean\nin weeks"
+
+  - type: card
+    duration: 1.5
+    text: "48 years later"
+
+  # 4) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.5
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, we still\ncan't land there?"
+
+  # 5) KANIT 1 — keten tohumu kuspesi (dolayli: yem)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 6) KANIT 2 — son kare: Gruinard Adasi, 1981 (karantinada)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Britain's WWII plan: anthrax cattle cakes for Germany
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww2, scotland]
+
+pinned_comment: |
+  Operation Vegetarian was a British wartime plan to spread anthrax across German farmland. Scientists at Porton Down, the government's secret research centre, proposed mixing anthrax spores into linseed cattle cakes and dropping them over pastures, so that German cattle would eat them. About five million cakes were prepared, meant for use in the summer of 1944.
+
+  First the scientists needed a test site. They chose Gruinard, a small uninhabited island off the north-west coast of Scotland, and the government took it over. In July 1942 an explosive device filled with anthrax was set off upwind of sheep tethered there, and most of the animals did not survive. The next year a sheep carcass drifted ashore on the mainland, and officials reportedly blamed a Greek boat.
+
+  The Allied landings in Normandy made the plan unnecessary. The cakes were never dropped, and most were burned after the war. The island stayed closed, its signs warning that the ground was contaminated with anthrax. After a clean-up with formaldehyde and seawater, a junior defence minister declared Gruinard safe on 24 April 1990, 48 years after the tests. The heirs of the original owners bought it back for £500.
+
+  The dialogue is imagined. The first evidence frame is linseed meal, not the actual 1940s cakes; the final frame is the island in 1981, while it was still under quarantine. Would you have approved that plan?
+
+credits: "Gruinard Island (2005), Kevin Walsh, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), https://commons.wikimedia.org/wiki/File:Gruinard_Island.jpg (cropped, resized, colour reduced, slightly darkened, softened); Linseed Meal (Wellcome L0010302), Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), https://commons.wikimedia.org/wiki/File:Linseed_Meal._Wellcome_L0010302.jpg (cropped, resized); Gruinard Island - 1981, Helmut Zozmann, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), https://commons.wikimedia.org/wiki/File:Gruinard_Island_-_1981_-_geograph.org.uk_-_2252447.jpg (cropped, resized)."
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a scientist and a British officer; the officer's helmet is a ready-made WWI-style wojak); the dialogue is invented and is not a documented quote. Documented: the plan, the Gruinard tests, the 1990 declaration."
+  - "**Left out on purpose:** 'Churchill ordered the cakes' (single source), the year the cakes were made and the approval month (conflicting), sheep counts, sign year, the 1987 'safe' statement, Dark Harvest (private persons unclear)."
+  - "The final frame is a real photograph of Gruinard Island from August 1981 (Geograph, CC BY-SA 2.0), taken while the island was still under quarantine. The first evidence frame is undated linseed meal (Wellcome Collection), not the actual cakes; there is no free-licence photo of the real cakes or of the warning sign."
+  - "Suggested first comment: 'They were never dropped.' Answer: correct, the plan was never carried out; the video says they were made and ready, and the island stayed off-limits."
+
+sources:
+  - "Wikipedia, Operation Vegetarian (plan, ~5 million cakes, summer 1944 target, never carried out): https://en.wikipedia.org/wiki/Operation_Vegetarian"
+  - "Britannica, Today in History, April 24 (Gruinard declared safe 24 April 1990 after 48 years; 1943 dead sheep ashore; plan abandoned): https://www.britannica.com/today-in-history/April-24-Anthrax-Gruinard-Island-Quarantine"
+  - "PBS American Experience, History of Biological Weapons timeline (2 Jan 1942 go-ahead, five million cakes): https://www.pbs.org/wgbh/americanexperience/features/weapon-timeline/"
+  - "PBS American Experience, Paul Fildes (cakes idea, 15 July 1942 test): https://www.pbs.org/wgbh/americanexperience/features/weapon-biography-paul-fildes/"
+  - "Imperial War Museums, 'X' Base Gruinard Island Trials 1942-43 (July 1942 trials, isolated island): https://film.iwmcollections.org.uk/record/25572"
+  - "Secret Scotland, Gruinard Island (bought for £500 in 1942, sold back for £500 in 1990, Greek boat cover story): https://www.secretscotland.org.uk/index.php/Secrets/GruinardIsland"
+  - "Wikipedia, Gruinard Island (1986 formaldehyde clean-up, 24 April 1990 junior defence minister, 48 years): https://en.wikipedia.org/wiki/Gruinard_Island"
+  - "The Ferret (BBC Scotland documentary context): https://www.theferret.scot/gruinard-anthrax-contamination-cover-up/"
+  - "GÖRSEL img/arka.jpg — 'Gruinard Island.jpg', Kevin Walsh (Oxford), CC BY 2.0 (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Gruinard_Island.jpg . Degisiklik: 1233 px kare kirpim 1080'e, renk 0,70, parlaklik 0,93"
+  - "GÖRSEL img/ev_1.jpg — 'Linseed Meal. Wellcome L0010302.jpg', Wellcome Collection, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Linseed_Meal._Wellcome_L0010302.jpg . Degisiklik: kirpim (ust kenar), 1080x810"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Gruinard Island - 1981 - geograph.org.uk - 2252447.jpg', Helmut Zozmann, CC BY-SA 2.0 (ham sayfa/commons.py bilgi kontrol edildi): https://commons.wikimedia.org/wiki/File:Gruinard_Island_-_1981_-_geograph.org.uk_-_2252447.jpg . Degisiklik: kirpim 1280x757, 1080x639"
