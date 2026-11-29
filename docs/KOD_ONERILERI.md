@@ -96,3 +96,4 @@
 - `wojak/compose.py` `top_text_layer`: üst yazı y≈158-254'te kalıyor, Reels üst arayüzüyle çakışıyor; görsel hakem gündem bölümünde (23.11) 300-390'a indirilmesini istedi; konum yaml'dan ayarlanabilsin.
 - `wojak teslim`: paket sınırı aşılınca durduğunda `teslim/<id>/` içindeki eski mp4'ü silsin ya da üstüne "ESKİ" uyarısı yazsın (23.11: hakeme eski video gidebilirdi).
 - `wojak/denetim.py::_texts`: yaml'da sayı olarak yazılan hashtag (`[Ankara, 1963]`) `" ".join(ep.hashtags)`te TypeError ile `check`'i düşürüyor; `episode.py` hashtag'leri str'ye çevirsin (28.11, ankara-ulus-ucak-1963).
+- `wojak teslim`/`render`: `paylasim.md` başlığındaki karakter sayıları (Instagram, sabit yorum, TikTok) `metinler/*.txt` dosyalarının gerçek uzunluğundan ~130 karakter düşük çıkıyor (29.11, hosap-kalesi-usta: 1692/1171/1762 yazdı, dosyalar 1825/1274/1897); sayımı yazılan dosyadan yap.

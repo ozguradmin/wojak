@@ -159,6 +159,10 @@
   "faces": "front",
   "file": "episodes/en-acoustic-kitty/chars/b_kaynak.png"
  },
+ "1e4e3f0ae3c57e92f1b987f79950a4940fccb5e3": {
+  "faces": "right",
+  "file": "episodes/hosap-kalesi-usta/chars/usta_sakin.png"
+ },
  "207fdc64df6a928e637bba9a8a786aed5c3ce3f3": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/tek_gozyasi.png"
@@ -286,6 +290,10 @@
  "352072bb5d8d0a4bdcef95347d141923cf9a74b0": {
   "faces": "right",
   "file": "assets/characters/koylu_kasketli_biyikli.png"
+ },
+ "353e4c2427f4f4aa6f65498eab3e9aed4639e3fc": {
+  "faces": "left",
+  "file": "episodes/hosap-kalesi-usta/chars/bey_sakin.png"
  },
  "35d4c572f414dbc2fb2f0e8dac2461c1fec5ab14": {
   "faces": "right",
@@ -462,6 +470,10 @@
  "4d757cc31545877430c3d2b26e3e8bf4a3021eb1": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/sheskin_saskin.png"
+ },
+ "4d7a3b2f078ed7a0f6792ebadc76f7d8906a9e15": {
+  "faces": "right",
+  "file": "episodes/hosap-kalesi-usta/chars/usta_sok.png"
  },
  "4fecc07e32cebde0e32f8b2c450d9e5f5927394a": {
   "faces": "left",
