@@ -1,0 +1,100 @@
+# 1590: John White, 3 yil gec donup Roanoke kolonisini bos bulur; direkte CROATOAN, haç (tehlike isareti) yok. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (NPS 1587/1590/John White/teoriler sayfalari, White'in 1600 Hakluyt metni: Digital History UH + Encyclopedia Virginia + NC ANCHOR, Britannica, NCpedia).
+# CANLANDIRMA: karakterler kurgu (A = White rolu, B = mürettebat/denizci rolu); replikler belgeli söz degildir.
+#   Videoda yok (celiskili/tek kaynak): koloni sayisi kesin degil ("over 100"; NPS 117, baska kaynaklar 100-150), Virginia Dare ve cocuklar, "Maltese cross" (White sadece "a Crosse" yazar),
+#   Croatoan'a tasinma = yalniz teori, Dare Stones (sahte sayilir).
+# Karakterler: A (sol) = wl:captain_morgan_wojak (uzun sac, biyik, dublet; chars/uret.py -> a_sakin.png); B (sag) = wl:surprised_conquistador_wojak (morion kask; b_sakin.png, b_sok.png = ters kose, ayni kutu).
+# Arka plan: Fort Raleigh yeniden insa toprak siperi (gercek yer, bugunku foto; bayrak diregi kirpimla disarida).
+id: en-roanoke-croatoan
+kanal: en  # Wojak Past Files
+title: "Over 100 Roanoke colonists vanished and left one word"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), White rolu, 1587
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Leaving 100+ colonists on Roanoke,\nwhat could go wrong"
+
+  # 2) B (sag): soru
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "What if they're attacked?"
+
+  # 3) A: haç anlasmasi (tohum)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "We agreed: a cross\nmeans danger"
+
+  - type: card
+    duration: 1.5
+    text: "3 years later"
+
+  # 5) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "CROATOAN, no cross,\nso where is everyone?"
+
+  # 6) KANIT 1 — 1590 harita (Croatoan, Hatorask, Roanoac)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 — son kare: 1876 gravur, direkte CROATOAN
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Over 100 Roanoke colonists vanished and left one word
+  The full story is in the pinned comment 👇
+
+hashtags: [history, roanoke, mystery]
+
+pinned_comment: |
+  The Lost Colony of Roanoke was an English settlement on Roanoke Island, in what is now North Carolina, found empty in 1590. In 1587 about 117 men, women and children settled there, by the National Park Service's count. Their governor, John White, sailed home that August for supplies, at the colonists' request. By his own account, he had told them that if they were ever in distress, they should carve a cross over the name of wherever they went.
+
+  War with Spain kept English ships at home, and White did not return until August 18, 1590. The houses had been taken down, but the palisade still stood and there was no sign of a fight. On a post was carved CROATOAN, and the letters CRO were cut into a tree. White wrote that there was no cross or any sign of distress. A storm and a lost anchor cable ended his search, and the ship sailed home.
+
+  Nobody has proven what became of the colonists. One theory is that they went to Croatoan Island, home of the Croatoan people and part of today's Hatteras Island, but the National Park Service says nothing found there has been definitively linked to them.
+
+  The background is the reconstructed earthwork at Fort Raleigh. The first evidence frame is a detail of the 1590 map after John White; the last is an artist's 1876 engraving of the discovery. The dialogue is imagined. Did they simply move on, or did something else happen?
+
+credits: "Fort Raleigh National Historic Site earthworks 2 (Sarah Stierch, 2011, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), Wikimedia Commons (cropped to a square, colors muted, softened); Americae pars, nunc Virginia dicta (map after John White, Theodor de Bry, 1590; Library of Congress, LOC 78694920, public domain), Wikimedia Commons (detail crop, contrast adjusted); CROATOAN, The Lost Colony (design: William Ludwell Sheppard, engraving: William James Linton, 1876), from A Popular History of the United States via Internet Archive Book Images, no known copyright restrictions, public domain, Wikimedia Commons (cropped, contrast adjusted)."
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (John White, and a seaman); the dialogue is invented and is not a documented quote. Documented: the 1587 colony and White's departure, the agreed cross as a distress signal (White's own 1590 account, printed 1600), the 1590 return, CROATOAN on a post and no cross, the end of the search."
+  - "**Left out on purpose:** exact colony size (sources give 100 to 150; NPS pages say 117 or 118), the children, any claim that the colonists left willingly or were killed (unproven), the Dare Stones (widely considered a hoax), the word 'Maltese' (White writes only 'a Crosse')."
+  - "Suggested first comment: 'Croatoan is Hatteras Island, they just moved there!' Answer: that is the best-known theory, and White read the word that way too, but the National Park Service says no remains, graves, buildings or village sites there have been definitively linked to the colony."
+  - "The Croatoan and Hatteras people and their descendants are living communities; the video makes no claim about what became of the colonists."
+
+sources:
+  - "National Park Service, 1587: The Lost Colony (colonists asked White to go for supplies, left 29 Aug 1587, about 118 people): https://www.nps.gov/fora/learn/historyculture/1587-the-lost-colony.htm ; NPS John White bio (117 people): https://www.nps.gov/people/johnwhite.htm ; NPCA (117): https://www.npca.org/articles/3604-the-lost-colony-an-outer-banks-mystery"
+  - "National Park Service, 1590 Rescue Voyage (Armada and ships kept home; landing 18 Aug 1590; no signs of a struggle; storm ended the search): https://www.nps.gov/fora/learn/historyculture/1590-rescue-voyage.htm ; Britannica Today in History (ships kept at home ports; CROATOAN on a post, CRO on a tree): https://www.britannica.com/today-in-history/August-18-The-Day-the-Lost-Colony-Went-Missing ; https://www.britannica.com/place/Lost-Colony"
+  - "John White's account, Hakluyt, Principal Navigations (1600), the agreed cross ('a Crosse in this forme, but we found no such signe of distresse'), 'CROATOAN without any crosse or signe of distresse', anchor cable broke: Digital History (Univ. of Houston): https://www.digitalhistory.uh.edu/disp_textbook_print.cfm?smtid=3&psid=3991 ; Encyclopedia Virginia: https://encyclopediavirginia.org/primary-documents/john-white-returns-to-roanoke-an-excerpt-from-the-fift-voyage-of-master-john-white-into-the-west-indies-and-parts-of-america-called-virginia-in-the-yeere-1590-1600/ ; NC ANCHOR: https://www.ncanchor.org/anchor/primary-source-john-white"
+  - "NPS, Major Theories of the Lost Colony (no one has definitively proven what happened; nothing on Hatteras definitively linked): https://www.nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm ; NCpedia: https://www.ncpedia.org/lost-colony"
+  - "GÖRSEL img/arka.jpg — 'Fort Raleigh National Historic Site earthworks 2 - Sarah Stierch.jpg', Sarah Stierch, 2011, CC BY 4.0 (ham sayfa: self|cc-by-4.0): https://commons.wikimedia.org/wiki/File:Fort_Raleigh_National_Historic_Site_earthworks_2_-_Sarah_Stierch.jpg . Degisiklik: 775x775 kirpim (alt-sol; bayrak diregi ve kazik kutukleri disarida), 1080'e, renk 0,5, parlaklik 1,05, blur 1,8"
+  - "GÖRSEL img/ev_1.jpg — 'Americae pars, nunc Virginia dicta ... LOC 78694920.tif', John White / Theodor de Bry 1590, LOC, {{PD-Art|PD-old-100-1923}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Americ%C3%A6_pars,_nunc_Virginia_dicta_...hujus_vero_LOC_78694920.tif (tam ad /tmp/arastirma/gorseller2.md). Degisiklik: 600x298 kirpim 1080x538'e buyutuldu (1,8x; Croatoan etiketi), autocontrast, kontrast x1,25"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'William Ludwell Sheppard & William James Linton - CROATOAN, The Lost Colony (John White).jpg', 1876, Internet Archive Book Images (kitap: A popular history of the United States, IA popularhistoryof00brya, s. 317), Flickr Commons 'No known copyright restrictions'; ham Commons sayfasinda PD sablonu yok; 1876 yayin, tasarimci Sheppard (oldu 1912) ve oyma Linton (oldu 1897) 70+ yil once oldu: https://commons.wikimedia.org/wiki/File:William_Ludwell_Sheppard_%26_William_James_Linton_-_CROATOAN,_The_Lost_Colony_(John_White).jpg . Degisiklik: 800x604 kirpim 1080'e, autocontrast"

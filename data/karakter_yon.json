@@ -63,6 +63,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/lenz_v2_ciddi.png"
  },
+ "07b81d77d3c26ec3c0e359ee920640dbb22b0486": {
+  "faces": "right",
+  "file": "episodes/en-roanoke-croatoan/chars/a_sakin.png"
+ },
  "07d2a4b3cb1c46a886ca2d7da0b74000490ccad7": {
   "faces": "right",
   "file": "episodes/en-cadaver-synod/chars/b_sakin.png"
@@ -871,6 +875,10 @@
   "faces": "left",
   "file": "episodes/en-cardiff-giant/chars/b_sakin.png"
  },
+ "878063a7831deb56deb4ca756aa6dbada4292c27": {
+  "faces": "right",
+  "file": "episodes/en-roanoke-croatoan/chars/b_sakin.png"
+ },
  "8807874d10784938fdee8d7c0fb52bb797c61ffa": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/veteriner_v2_ciddi.png"
@@ -962,6 +970,10 @@
  "9561a3f83e3e576d74c4019a419b4621764714a3": {
   "faces": "right",
   "file": "episodes/bodrum-mozole-1522/chars/hosp_sakin.png"
+ },
+ "96a21f1e2806c43475f829d9aa871e54aac25086": {
+  "faces": "right",
+  "file": "episodes/en-roanoke-croatoan/chars/b_sok.png"
  },
  "96fc05f55f1ff702c986b90269580906170905f2": {
   "faces": "right",
