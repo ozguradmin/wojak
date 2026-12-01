@@ -207,6 +207,10 @@
   "faces": "right",
   "file": "episodes/hayirsizada-kopekleri-1910/chars/memur.png"
  },
+ "297788ed2c6203f492b1fe1ff92bd80feba62415": {
+  "faces": "right",
+  "file": "episodes/saricicek-meteoru-2015/chars/koylu_sakin.png"
+ },
  "299089e83a1ca25d7019ad32a43d7318d7421ddb": {
   "faces": "right",
   "file": "episodes/patrona-halil-1730/chars/patrona_emin.png"
@@ -1015,6 +1019,10 @@
   "faces": "right",
   "file": "episodes/en-dancing-plague-1518/chars/a_sakin.png"
  },
+ "a190fc6df44aab0654c05fd28b8c2dcf90de6fe6": {
+  "faces": "right",
+  "file": "episodes/saricicek-meteoru-2015/chars/yasli_sakin.png"
+ },
  "a20f8a28f443ad6466d659a984b9ad1fe71f9d19": {
   "faces": "right",
   "file": "episodes/en-bat-bomb/chars/a_sakin.png"
@@ -1282,6 +1290,10 @@
  "d45d1bf72351606360b86d7f82c5e40203c88e63": {
   "faces": "left",
   "file": "episodes/en-caesar-pirates/chars/a_sakin.png"
+ },
+ "d4982a50e44fb4e07e2cc1d9af361ea1be735ab1": {
+  "faces": "right",
+  "file": "episodes/saricicek-meteoru-2015/chars/koylu_sok.png"
  },
  "d4d9a34654d8a8bc2b0e5873e9f5288c234a6aae": {
   "faces": "right",
