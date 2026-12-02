@@ -79,6 +79,10 @@
   "faces": "right",
   "file": "episodes/tahran-1985-ertugrul/chars/japon_endise.png"
  },
+ "09fcd936e76b0bbb4e448a9fb3f6a2925b3a3c07": {
+  "faces": "right",
+  "file": "episodes/mardin-kasimiye-kan-izi/chars/isci_sok.png"
+ },
  "0a3597164ee4f3ed764b42017a4ea1e8dcf19015": {
   "faces": "right",
   "file": "episodes/demre-noel-baba-kemik-1087/chars/denizci_sakin.png"
@@ -975,6 +979,10 @@
   "faces": "right",
   "file": "episodes/en-roanoke-croatoan/chars/b_sok.png"
  },
+ "96d8083f99fb6359fa713d71d097371e78b5c7a1": {
+  "faces": "right",
+  "file": "episodes/mardin-kasimiye-kan-izi/chars/isci_sakin.png"
+ },
  "96fc05f55f1ff702c986b90269580906170905f2": {
   "faces": "right",
   "file": "episodes/en-jfk-coconut/chars/b_sakin.png"
@@ -1018,6 +1026,10 @@
  "9e66b305e1a9ae31447e22948f626b618a6da4b1": {
   "faces": "right",
   "file": "episodes\\hezarfen-galata-ucusu\\chars\\hezarfen_sok.png"
+ },
+ "9ec15dc7ed87c3b8f0bbb11ac5defe26ae89894f": {
+  "faces": "right",
+  "file": "episodes/mardin-kasimiye-kan-izi/chars/bekci_sakin.png"
  },
  "9f5d3171b9d83512db35371fc460d6f2640d33f9": {
   "faces": "right",
