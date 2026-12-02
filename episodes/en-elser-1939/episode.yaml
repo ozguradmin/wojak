@@ -1,0 +1,101 @@
+# 8 Kasim 1939, Munih Burgerbraukeller: Hitler sis tahmini yuzunden konusmayi kisa kesip ~21:07'de ayrilir; Elser'in sutundaki duzenegi 21:20'de patlar (13 dk sonra). Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular_elser.md (Bundesarchiv Vernehmungsprotokoll sayfasi, Landeszentrale BW/GDW Berlin, Historisches Lexikon Bayerns, Georg-Elser-Arbeitskreis (Renz), georg-elser.de, Wikipedia EN, Evans).
+# CANLANDIRMA: karakterler kurgu (A = gazeteci rolu, B = salon gorevlisi rolu); replikler belgeli soz degildir; Hitler ve kurbanlar sahnede temsil edilmez, kurban adi yok.
+#   Videoda yok (celiskili/tek kaynak): konusmanin bitis saati ile salondan cikis saati farki (21:00-21:07 / 21:12-21:13), "8 dakika" (Smithsonian), "6 gun" zamanlayici, yaralı sayisi kesin degil ("about 63"), komplo iddialari.
+# Karakterler: A (sol) = wl:reporter_wojak (fedora, kahverengi ceket; chars/uret.py -> a_sakin.png, 2x buyutuldu); B (sag) = wl:grey_suit_wojak (gri takim; b_sakin.png, b_sok.png = ters kose, ayni kutu).
+# Arka plan: Hofbrauhaus Festsaal (Munih) kartpostali, AYNI TURDEN YER (Burgerbraukeller ic mekani serbest bulunamadi; metinde ve ek_maddeler'de yazili).
+id: en-elser-1939
+kanal: en  # Wojak Past Files
+title: "The 1939 Munich beer hall speech Hitler cut short"
+
+music: kanal
+
+scenes:
+  # 1) KANCA — A (sol), yardimci rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Hitler cuts his speech short,\nfog is coming"
+
+  # 2) B (sag): itiraz
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "But he usually talks\ntwo hours"
+
+  # 3) A: saat tohumu
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "He is done at 9:07"
+
+  - type: card
+    duration: 1.5
+    text: "13 minutes later"
+
+  # 5) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, something exploded\nwhere he stood?"
+
+  # 6) KANIT 1 — Elser yer plakasi (Burgerbraukeller sitesi)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 — son kare: 9 Kasim 1939 salon enkazi
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The 1939 Munich beer hall speech Hitler cut short
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww2, georgelser]
+
+pinned_comment: |
+  The Bürgerbräukeller assassination attempt was a failed attack on Adolf Hitler, carried out on 8 November 1939 at a beer hall in Munich by a lone carpenter, Georg Elser. Hitler spoke there every year to mark the 1923 Beer Hall Putsch. Elser, a 36-year-old cabinet-maker, spent more than thirty nights hidden in the hall, hollowing out the pillar behind the speaker's lectern and fitting it with an explosive device and a clock.
+
+  That evening Hitler began speaking at about 8 p.m., half an hour earlier than usual, and cut his speech short. Fog was forecast, so he decided to return to Berlin that night by train instead of flying the next morning. He left the hall at about 9:07 p.m. At 9:20 the device went off as timed. The ceiling came down, eight people lost their lives and about 63 were injured. Elser had already been arrested near the Swiss border at Konstanz, at about 8:45 p.m.
+
+  Hitler learned of the explosion that night, at Nuremberg. Under Gestapo interrogation Elser insisted he had acted alone. After more than five years in custody, mostly at Sachsenhausen, he was moved to Dachau and shot there on 9 April 1945, weeks before the war ended.
+
+  The background is a similar Munich beer hall, not the Bürgerbräukeller itself. The first evidence frame is the memorial plate at the site; the last is a photo of the wrecked hall from 9 November 1939. The dialogue is imagined.
+
+  What if Hitler had stayed 13 more minutes?
+
+credits: "Hofbräuhaus Festsaal, Munich (postcard, early 20th century; publisher unknown, public domain, PD-anon-expired), Wikimedia Commons (cropped to a square, brightened, colors muted, softened); Bürgerbräukeller-elser (the original uploader Iki at German Wikipedia, 2006, CC BY-SA 3.0, http://creativecommons.org/licenses/by-sa/3.0/), Wikimedia Commons (cropped, contrast adjusted, enlarged); Bundesarchiv Bild 183-E12329, München, Bürgerbräukeller, Sprengstoffanschlag (Wagner, 1939, CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), Deutsches Bundesarchiv via Wikimedia Commons (converted to grayscale, contrast adjusted, enlarged)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a reporter and a hall attendant); the dialogue is invented and is not a documented quote. Hitler and the victims are not shown or voiced. Documented: Hitler began early and cut the speech short because fog was forecast, left at about 9:07 p.m., the explosion at 9:20 p.m., Elser's arrest at Konstanz at about 8:45 p.m. (Bundesarchiv, Landeszentrale Baden-Württemberg / Gedenkstätte Deutscher Widerstand, Historisches Lexikon Bayerns, Georg-Elser-Arbeitskreis, Wikipedia)."
+  - "**Background is a similar hall:** the Bürgerbräukeller interior has no free-licensed photo, so the background is the Hofbräuhaus Festsaal in Munich (a postcard); it says so in the pinned comment."
+  - "**Left out on purpose:** the exact end time of the speech (sources give 9:00 to 9:07), the 'eight minutes' version (Smithsonian), the six-day timer claim (Nazi-era press), victim names, and conspiracy theories (a staged Nazi plot, British intelligence), which historians reject."
+  - "Suggested first comment: 'It was staged by the Nazis!' Answer: a postwar rumour repeated by Martin Niemöller; Anton Hoch's 1969 study of the Gestapo interrogation record found no evidence for it, and the Bundesarchiv describes Elser as acting alone."
+  - "Elser's 1939 Gestapo photo (Landesarchiv NRW, CC0) was considered and left out: only 413x555 px, too soft for a full-width frame."
+
+sources:
+  - "Bundesarchiv, Vernehmungsprotokoll des Georg Elser (bomb at about 21:20, 8 killed, Elser arrested about 20:45 before the blast, pillar behind the lectern, 30+ nights, acted alone): https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/vernehmungsprotokoll-des-georg-elser/ ; Landeszentrale für politische Bildung BW, Georg-Elser-Dossier (21:20 exactly as planned, 63 injured): https://www.lpb-bw.de/georg-elser-dossier ; GDW Berlin (arrest at Konstanz that evening, Dachau 9 April 1945): https://www.gdw-berlin.de/angebote/ausstellungen/ausstellung/view-aus/139-ich-habe-den-krieg-verhindern-wollen-georg-elser-und-das-attentat-vom-8-november-1939"
+  - "Historisches Lexikon Bayerns, Bürgerbräu-Attentat (left the room at 21:07, fog forecast so train, train due 21:32, eight killed, 63 injured): https://www.historisches-lexikon-bayerns.de/Lexikon/B%C3%BCrgerbr%C3%A4u-Attentat,_8._November_1939 ; Georg-Elser-Arbeitskreis, Renz (speech began 20:00, half an hour earlier than usual, left 21:07, train 21:31): https://www.georg-elser-arbeitskreis.de/texts/renz9.htm ; Wikipedia, Georg Elser (fog forecast, private train, 13 minutes, learned at Nuremberg, Hoch 1969): https://en.wikipedia.org/wiki/Georg_Elser"
+  - "georg-elser.de (shot at Dachau 9 April 1945; lectern buried in rubble): https://www.georg-elser.de/en/interrogations-imprisonment-and-death/murder-in-dachau-concentration-camp ; Evans, The Third Reich at War (news reached Hitler at Nuremberg): https://erenow.org/ww/thethirdreichatwarrichardevans/6.php"
+  - "GÖRSEL img/arka.jpg — 'AK - München - Hofbräuhaus - Festsaal - 1910.jpg', Hofbräuhaus Festsaal postcard, {{PD-anon-expired}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:AK_-_M%C3%BCnchen_-_Hofbr%C3%A4uhaus_-_Festsaal_-_1910.jpg . Değişiklik: 500x500 kirpim (iç mekan, kenar, beyaz çerçeve ve tavanın çoğu dışarıda), 1080'e (2,16x), gama 0,7, renk 0,72, blur 2,2"
+  - "GÖRSEL img/ev_1.jpg — 'Bürgerbräukeller-elser.jpg', the original uploader Iki at German Wikipedia (2006), CC BY-SA 3.0 (ham sayfa: GFDL migration=relicense, araç KABUL): https://commons.wikimedia.org/wiki/File:B%C3%BCrgerbr%C3%A4ukeller-elser.jpg . Değişiklik: 930x682 kirpim (kaldırım taşı şeridi dışarıda), 1080x793'e (1,16x), otomatik kontrast, hafif keskinleştirme"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Bundesarchiv Bild 183-E12329, München, Bürgerbräukeller, Sprengstoffanschlag.jpg', Wagner, 9 Kasım 1939, CC BY-SA 3.0 de (ham şablon cc-by-sa-3.0-de|attribution=Bundesarchiv): https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E12329,_M%C3%BCnchen,_B%C3%BCrgerbr%C3%A4ukeller,_Sprengstoffanschlag.jpg . Değişiklik: gri tona çevrildi, kontrast, 1080x797'ye (1,35x), kırpım yok"

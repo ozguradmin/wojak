@@ -123,6 +123,10 @@
   "faces": "right",
   "file": "episodes/en-roosevelt-bullet-speech/chars/a_sakin.png"
  },
+ "11d39e51b00076a05cadc785d750c3e47b947420": {
+  "faces": "right",
+  "file": "episodes/en-elser-1939/chars/a_sakin.png"
+ },
  "12531b0a71ff26741bbe2fd936377c1b8fb790f6": {
   "faces": "left",
   "file": "episodes/en-ghost-army/chars/b_sakin.png"
@@ -470,6 +474,10 @@
  "4c5e8c01a94c322854ffb777e43769933e2eb8cc": {
   "faces": "right",
   "file": "episodes/dumlupinar-denizaltisi-1953/chars/denizci_sakin.png"
+ },
+ "4c873cad1126a915259f25bdd4b0d8a36f63a79b": {
+  "faces": "right",
+  "file": "episodes/en-elser-1939/chars/b_sok.png"
  },
  "4caddae08abb83b3e14419a7a76eacdfe11e529e": {
   "faces": "right",
@@ -1042,6 +1050,10 @@
  "a0cc99f9cb2c5ac781fbd6a6ca8262e515e17a49": {
   "faces": "right",
   "file": "episodes/en-dancing-plague-1518/chars/a_sakin.png"
+ },
+ "a12641a46abee1e6989ebab18780bad8f386bcfc": {
+  "faces": "right",
+  "file": "episodes/en-elser-1939/chars/b_sakin.png"
  },
  "a190fc6df44aab0654c05fd28b8c2dcf90de6fe6": {
   "faces": "right",
