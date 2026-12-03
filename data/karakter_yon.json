@@ -123,6 +123,10 @@
   "faces": "right",
   "file": "episodes/en-roosevelt-bullet-speech/chars/a_sakin.png"
  },
+ "11a31436f89c3b194feed3877b7201e911eed241": {
+  "faces": "right",
+  "file": "episodes/en-pascal-b-manhole/chars/a_sakin.png"
+ },
  "11d39e51b00076a05cadc785d750c3e47b947420": {
   "faces": "right",
   "file": "episodes/en-elser-1939/chars/a_sakin.png"
@@ -871,6 +875,10 @@
   "faces": "right",
   "file": "episodes/kiz-kulesi-efsanesi/chars/imparator_bizans_sepet.png"
  },
+ "83dbe2ab64cd843497ce601ade7a742d976e68f4": {
+  "faces": "right",
+  "file": "episodes/en-pascal-b-manhole/chars/b_sakin.png"
+ },
  "84c0bef356366c49e2df7db3328f38c5e56b9c2c": {
   "faces": "right",
   "file": "episodes/hipodrom-nika-532/chars/uyaran_terli.png"
@@ -922,6 +930,10 @@
  "8eb0e58c44eba67374904b779a6b6b0e4c8cd6bf": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/anlatici_fark.png"
+ },
+ "8fc4f830a032b58eeeb92fcbbee5559acc351d75": {
+  "faces": "right",
+  "file": "episodes/en-pascal-b-manhole/chars/b_sok.png"
  },
  "9012f4d035a8580253cdc25f1ca00f568b072bfd": {
   "faces": "right",
