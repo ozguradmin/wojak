@@ -107,6 +107,10 @@
   "faces": "front",
   "file": "assets/kit/klasik/hickiriyor.png"
  },
+ "0e03c95b382d2064ea9475f128200d51beba22a8": {
+  "faces": "left",
+  "file": "episodes/klaros-kehanet-suyu/chars/germanicus_sok.png"
+ },
  "0e4d61475617d0db409b7332ec0f8efc319125eb": {
   "faces": "right",
   "file": "episodes/bodrum-mozole-1522/chars/komutan.png"
@@ -182,6 +186,10 @@
  "1e4e3f0ae3c57e92f1b987f79950a4940fccb5e3": {
   "faces": "right",
   "file": "episodes/hosap-kalesi-usta/chars/usta_sakin.png"
+ },
+ "2077bd39bfc5b5fb9f846fc69eeb8dacb1a0efb0": {
+  "faces": "left",
+  "file": "episodes/klaros-kehanet-suyu/chars/germanicus_sakin.png"
  },
  "207fdc64df6a928e637bba9a8a786aed5c3ce3f3": {
   "faces": "right",
@@ -610,6 +618,10 @@
  "5ea6f254badb2e7ae0ace53b1ee703663fbe78ff": {
   "faces": "right",
   "file": "assets/kit/bizans_prenses/korku.png"
+ },
+ "5f069fb5e4a6e4b6ef4bf41f7512492e6cd8c2b5": {
+  "faces": "left",
+  "file": "episodes/klaros-kehanet-suyu/chars/kahin_sakin.png"
  },
  "5f9a4c8ad1f713af07b4150e23dff1b4c5839309": {
   "faces": "right",
