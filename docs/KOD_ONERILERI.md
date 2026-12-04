@@ -98,3 +98,6 @@
 - `wojak/denetim.py::_texts`: yaml'da sayı olarak yazılan hashtag (`[Ankara, 1963]`) `" ".join(ep.hashtags)`te TypeError ile `check`'i düşürüyor; `episode.py` hashtag'leri str'ye çevirsin (28.11, ankara-ulus-ucak-1963).
 - `wojak teslim`/`render`: `paylasim.md` başlığındaki karakter sayıları (Instagram, sabit yorum, TikTok) `metinler/*.txt` dosyalarının gerçek uzunluğundan ~130 karakter düşük çıkıyor (29.11, hosap-kalesi-usta: 1692/1171/1762 yazdı, dosyalar 1825/1274/1897); sayımı yazılan dosyadan yap.
 - `wojak/censor.py`: "kan" kuralı ekli biçimleri (kanı, kanının, kanıymış, kanlı) kaçırıyor, "kanıt"ı ayırarak kök + ek eşleşmesi yapılsın (02.12, mardin-kasimiye-kan-izi takipçi MUST'ı).
+- `tests/test_muzik.py::test_klasik_varsa_eski_ses`: sonuç git geçmişine bağlı (tr'nin önceki bölümü klasikse `müzik sırası` uyarısı çıkıyor, `hazirla.sh` FAIL veriyor); testte son bölüm sorgusunu `monkeypatch` ile boşalt (04.12, en-opana-radar-1941).
+- `wojak/config.py:79` en kanalı `default_tags` her konuya `#mystery` ve `#truestory` koyuyor (TikTok metni); Pearl Harbor gibi gizem olmayan konuda izleyici hakemi SHOULD verdi; hashtag'ler `episode.yaml` `hashtags`'ten gelsin ya da konuya göre seçilsin (04.12, en-opana-radar-1941).
+- `wojak teslim`: video 13,95 sn iken `paylasim.md` "14,0 sn" yazıyor (görsel hakem tur 2, 04.12).

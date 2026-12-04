@@ -1,0 +1,105 @@
+# 7 Aralik 1941, Opana Point (Oahu, Hawaii): iki er SCR-270 radarinda 07:02'de kuzeyden gelen buyuk bir ucak formasyonu gorur; Fort Shafter Information Center'daki Tegmen Tyler (egitiminin 2. gunu) \"Don't worry about it\" der, B-17 bekleniyordur; saldirinin ilk dalgasi ~07:55. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (NPS Opana Mobile Radar Site, NPS Pearl Harbor Attack, Wikipedia Radar warning of Pearl Harbor attack, AP 5.12.1999 Dunford, AP/Gazette 25.2.2010, HeraldNet 26.2.2010, Navy Court of Inquiry Tyler ifadesi (ibiblio), Britannica, Army CyberCoE).
+# CANLANDIRMA: karakterler kurgu (A = radar operatoru er rolu, B = nobetci tegmen rolu); isim verilmedi; replikler belgeli soz degildir. Belgeli: Tyler'in \"don't worry about it\" sozu ve B-17 gerekcesi (AP 1999).
+#   Videoda yok (celiskili/tek kaynak): mesafe (132 / 137 mil), cagri saati (7:06 / 7:15 / 7:20), B-17 sayisi (6 / 12), KGMB radyosu yon bulma (tek kaynak, AP 1999), vardiya uzama nedeni (kamyon, kaynaksiz), "cleared" tarihi (1942 / 1944).
+#   Kisi kontrolu: Lockard ö. 2012, Elliott ö. 2003, Tyler ö. 2010, McDonald ö. 1994 (hepsi son 10 yildan once; videoda isimsiz).
+# Karakterler: A (sol) = hf:5_Doomer/13611 'American GI' (kask, sakal; chars/uret.py -> a_sakin.png); B (sag) = hf:5_Bloomer/3664 'US Soldier' (garnizon kepi; 101st Airborne yamasi, madalya, parasutcu rozeti silindi, binbasi yapragi -> gumus 1. tegmen cubugu; b_sakin.png, b_sok.png = ters kose, ayni kutu).
+# Arka plan: Kaiwi State Scenic Shoreline (Oahu kiyisi, CC BY-SA 4.0, modern ama yapisiz); Opana'nin kendisi degil (metinde ve ek_maddeler'de yazili). Tur 1 gorsel hakemi B&W Pearl Harbor 1941 havadan fotografini reddetti (doygunluk 0).
+id: en-opana-radar-1941
+kanal: en  # Wojak Past Files
+title: "Pearl Harbor: the radar blip an officer waved off"
+
+music: kanal
+
+scenes:
+  # 1) KANCA — A (sol), radar operatoru rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Sir, radar shows tons of planes\nheading for Hawaii"
+
+  # 2) B (sag): gecistirme (belgeli soz)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Don't worry about it,\nprobably the B-17s"
+
+  # 3) A: israr (Lockard ifadesi: gordugu en buyuk iz)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "But I've never seen so many"
+
+  - type: card
+    duration: 1.5
+    text: "Less than an hour later"
+
+  # 5) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, those weren't\nour B-17s?"
+
+  # 6) KANIT 1 — SCR-270 radar kurulumu (Opana'dakiyle ayni model)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 — son kare: Opana istasyonunun 7 Aralik 1941 orijinal plot kagidi
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Pearl Harbor: the radar blip an officer waved off
+  The full story is in the pinned comment 👇
+
+hashtags: [pearlharbor, ww2, history]
+
+pinned_comment: |
+  The Opana radar warning was an incident on December 7, 1941, at a mobile radar station on the north shore of Oahu, Hawaii, remembered as one of the most famous missed warnings before the attack on Pearl Harbor.
+
+  Two Army privates, Joseph Lockard and George Elliott, were running an SCR-270 radar at Opana Point. Their shift should have ended at 7:00 a.m., but the station was still running. At 7:02 a.m. the screen showed a huge formation of aircraft more than 130 miles out, coming in from the north.
+
+  They phoned the Information Center at Fort Shafter, where few people were on duty. The officer there, Lieutenant Kermit Tyler, was on duty at the center for only the second time. Tyler later said he believed the blips were B-17 bombers expected from the mainland that morning, and, in his own words, told the operators not to worry about it.
+
+  The Japanese attack began at about 7:55 a.m. Some of those B-17s really did arrive that morning and landed during the fighting, and some came under American fire. Tyler was not punished, and investigators later placed much of the blame on the top commanders in Hawaii.
+
+  The background is a modern photo of the Oahu coast, not the Opana site. The first evidence frame shows an SCR-270 set, the same model as at Opana, and the last is the label of the station's original radar plot. The characters and dialogue are imagined.
+
+  What would you have done with that call?
+
+credits: "Kaiwi State Scenic Shoreline 05 (Farragutful, 2018, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0), Wikimedia Commons (cropped to a square, colors muted, softened); SCR-270-set-up (Harold Zahl, U.S. Army Signal Corps, public domain), Wikimedia Commons (cropped, contrast adjusted, enlarged); Opana Radar Original Plot Dec 7, 1941 (U.S. Army Privates Joseph Lockard and George Elliott, plus others, 1941, via the National Park Service, public domain), Wikimedia Commons (cropped, contrast adjusted, enlarged)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a radar operator and a duty officer) and are not named; the dialogue is invented and is not a documented quote. Documented: the radar contact at 7:02 a.m., the call to the Fort Shafter Information Center, Tyler's own words 'don't worry about it, it's probably the B-17s coming in' (AP, 5 December 1999), the attack at about 7:55 a.m. (National Park Service, Britannica, AP)."
+  - "**Background is a similar place, not Opana:** no free-licensed 1941 photo of the Opana site was found (a free 1941 aerial of Pearl Harbor exists but is black and white, and the visual judge rejected it); the background is a modern photo of the Oahu coast (Kaiwi shoreline, no buildings or people). The first evidence frame is an SCR-270 set of the same model; the last frame is the label of the original Opana plot."
+  - "**Left out on purpose:** distance (132 or 137 miles), the exact time of the phone call (7:06, 7:15 or 7:20), the number of B-17s (six or twelve), the claim that radio station KGMB was broadcasting music for the bombers to home in on (single source), why the shift ran long (unsourced), and the date Tyler was cleared (1942 or 1944 in different sources)."
+  - "Suggested first comment: 'Tyler was blamed unfairly, it was only his second time on duty.' Answer: investigators placed much of the blame on the top commanders, and Tyler was not punished (AP, 1999). If 'FDR knew' comes up: the inquiries found no evidence of that; the warning failed because of how the center was run. Tyler's first watch was the Wednesday before (Navy Court testimony), so 'second day' in some sources means second watch."
+  - "Costume note: the officer wojak's cap badge, sleeve patch and medals were removed (they belonged to later units), and the major's leaf was changed to a silver first-lieutenant bar; the enlisted wojak wears a plain helmet."
+
+sources:
+  - "National Park Service, Opana Mobile Radar Site (Opana not shut down at 7:00, contact at 7:02, formation from the north, Tyler second time on duty / second day of training depending on source, thought it was B-17s): https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm ; Wikipedia, Radar warning of Pearl Harbor attack (7:02, shift 4-7 a.m., 'Don't worry about it', Information Center at Fort Shafter, McDonald d. 1994): https://en.wikipedia.org/wiki/Radar_warning_of_Pearl_Harbor_attack"
+  - "AP (Dunford), 5 Dec 1999 ('I told him don't worry about it, it's probably the B-17s coming in'; call about 7:15, 40 minutes before the attack; B-17s landed under friendly fire; 1944 committee blamed top commanders): https://radomes.org/museum/APPearlHarbor.html ; AP obituary in The Gazette, 25 Feb 2010 (Tyler d. 23 Jan 2010, same quote): https://www.thegazette.com/2010/02/25/iowa-native-who-dismissed-pearl-harbor-reports-dies-said-dont-worry-about-it-when-told-of-big-radar-blip ; HeraldNet, 26 Feb 2010: https://www.heraldnet.com/news/dont-worry-about-it-was-bad-advice-at-pearl-harbor/"
+  - "Navy Court of Inquiry, Tyler testimony (call about 7:15, only officer present, second assignment): http://www.ibiblio.org/pha/myths/radar/tyler_4.html ; NPS, The Pearl Harbor Attack (first wave 7:55 a.m.): https://www.nps.gov/articles/pearlattackww2.htm ; Britannica, Pearl Harbor attack (first dive-bomber 7:55): https://www.britannica.com/event/Pearl-Harbor-attack ; Army CyberCoE, Lockard (132 miles): https://cybercoe.army.mil/AC/WWII/LOCKARD.html ; Wikipedia, Boeing B-17 Flying Fortress (twelve B-17s arrived 7 December 1941): https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress"
+  - "Ölüm yılları (sert filtre): Lockard 2 Kas 2012 (Find a Grave 133325997; Monmouth Timeline), Elliott 20 Ara 2003 (Honolulu Advertiser 24.12.2003; NPR 26.12.2003), Tyler 23 Oca 2010 (AP/Gazette 25.2.2010; Wikipedia), McDonald 7 Ağu 1994 (Wikipedia; Find a Grave 19552403)"
+  - "GÖRSEL img/arka.jpg — 'Kaiwi State Scenic Shoreline 05.jpg', Farragutful (2018, Own work), CC BY-SA 4.0 (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Kaiwi_State_Scenic_Shoreline_05.jpg . Değişiklik: 1440x1440 kare kırpım, 1080'e küçültme, renk 0,35, parlaklık 0,97, blur 3,0"
+  - "GÖRSEL img/ev_1.jpg — 'SCR-270-set-up.jpg', Harold Zahl, US Army Signal Corps (monmouth.army.mil), PD-USGov-Military-Army: https://commons.wikimedia.org/wiki/File:SCR-270-set-up.jpg . Değişiklik: 960x720 kırpım, otomatik kontrast, 1080x810'a (1,125x), hafif keskinleştirme"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Opana Radar Original Plot Dec 7, 1941.jpg', US Army Privates Lockard and Elliott plus others, kaynak NPS, PD-USGov-Military-Army: https://commons.wikimedia.org/wiki/File:Opana_Radar_Original_Plot_Dec_7,_1941.jpg . Değişiklik: etiket şeridi 750x373 kırpım, otomatik kontrast, 1080x537'ye (1,44x)"

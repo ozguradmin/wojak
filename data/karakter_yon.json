@@ -411,6 +411,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kelsey_sakin.png"
  },
+ "4267e09b72b9256edb9a6fec006655d63dc829a6": {
+  "faces": "left",
+  "file": "episodes/en-opana-radar-1941/chars/b_sakin.png"
+ },
  "42bae1c5422264144a711f9480bf0f054612f4ec": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/anlatici_terli.png"
@@ -1183,6 +1187,10 @@
   "faces": "right",
   "file": "episodes/hope-elmasi-posta-1958/chars/b_memur.png"
  },
+ "b55c7bf8d694b766ab0246eab8411e8fad792324": {
+  "faces": "left",
+  "file": "episodes/en-opana-radar-1941/chars/b_sok.png"
+ },
  "b58414dc2ab115334ba8c25a9539b08df400c64d": {
   "faces": "left",
   "file": "episodes/en-abbott-golf-1900/chars/a_sakin.png"
@@ -1414,6 +1422,10 @@
  "df521b49eeece2939ff55f15980ddc62883197c5": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/sheskin_sakin.png"
+ },
+ "e075d94278a01b86dce443c92bd200c629ac5d57": {
+  "faces": "right",
+  "file": "episodes/en-opana-radar-1941/chars/a_sakin.png"
  },
  "e0dc6eab85bdbd8e238a2ea80025ba70c22054df": {
   "faces": "right",
