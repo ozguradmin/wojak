@@ -147,6 +147,10 @@
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/terli.png"
  },
+ "14bd4f8fb8450cedc9c3e0f029aeb20c7ca1d5b9": {
+  "faces": "right",
+  "file": "episodes/sumela-gomulen-ikona/chars/kesis_sakin.png"
+ },
  "15e3033d8408709a966711ee8607b42f15f14ab7": {
   "faces": "right",
   "file": "episodes/dumlupinar-denizaltisi-1953/chars/subay_sok.png"
@@ -686,6 +690,10 @@
  "6a380fa2967f1ab25ffb231cbdb85527eab25885": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/lenz_fark.png"
+ },
+ "6a3e85365151dd80f42bf9891201cd5ca3810b5f": {
+  "faces": "right",
+  "file": "episodes/sumela-gomulen-ikona/chars/asker_sok.png"
  },
  "6a97ff83850cb7485f152a457b33ab60b3c37770": {
   "faces": "right",
@@ -1566,6 +1574,10 @@
  "f83d8a6e0ed686012c4f9605c278cb6962de2033": {
   "faces": "left",
   "file": "episodes/antakya-kharonion-veba/chars/telestes.png"
+ },
+ "f8e393b565039850d5528f0bcdaff8cfad4d53fa": {
+  "faces": "right",
+  "file": "episodes/sumela-gomulen-ikona/chars/asker_sakin.png"
  },
  "f95194a389835c71a4aa7f23f72e0c17c5764f7c": {
   "faces": "right",
