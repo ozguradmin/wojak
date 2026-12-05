@@ -339,6 +339,10 @@
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/sakin.png"
  },
+ "36c735ecaa7dce3c6157ac163412699854098b17": {
+  "faces": "left",
+  "file": "episodes/en-nazi-saboteur-fbi/chars/a_sakin.png"
+ },
  "3890f244e8ddd008b8ae4b68b16d152135e8e3ee": {
   "faces": "right",
   "file": "episodes/hope-elmasi-posta-1958/chars/a_kuyumcu.png"
@@ -658,6 +662,10 @@
  "62da4359940bc315755ea69f1fb51b5331e2983c": {
   "faces": "right",
   "file": "episodes\\ayasofya-viking-yazisi\\chars\\muhafiz_sakin.png"
+ },
+ "62da48f14cd2f795c64489aa962c36c4db3a5772": {
+  "faces": "right",
+  "file": "episodes/en-nazi-saboteur-fbi/chars/b_sakin.png"
  },
  "63e57287048f9d4891c4da5279f062d06fbb1956": {
   "faces": "right",
@@ -1562,6 +1570,10 @@
  "f55bd366499e4b93b630d4c9ad3e1dca3db9611d": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/anlatici_v2_mutlu.png"
+ },
+ "f58e93e3c776106ca18715cf10d3e9fa9882c4cf": {
+  "faces": "left",
+  "file": "episodes/en-nazi-saboteur-fbi/chars/a_sok.png"
  },
  "f60b83caaa5a377e6d97444ac196ccac89876ef1": {
   "faces": "right",

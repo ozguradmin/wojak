@@ -1,0 +1,106 @@
+# Operation Pastorius (Haziran 1942): Alman sabotajci George Dasch FBI'a teslim olur; New York ofisi onu ciddiye almaz, Washington'da operasyonun nakdini masaya yigar; sonra Hoover tutuklamalari FBI basarisi diye duyurur, Dasch icin ad anilmaz. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (FBI.gov, Wikipedia Pastorius/Dasch/Burger, Smithsonian 2016, HistoryNet, American Heritage 1970/2007, Warfare History Network, Long Island Herald 2017, Boston Globe 2011).
+# CANLANDIRMA: karakterler kurgu (A = teslim olan sabotajci rolu, B = FBI gorevlisi rolu); replikler belgeli soz degildir. Gorevli adi verilmedi (Traynor/McWhorter dogrulanamadi).
+#   Videoda yok (celiskili/tek kaynak): nakdin tam tutari (82.000-84.000$), parayi alan kisi (Ladd mi Traynor mu), New York telefon tarihi (14/15 Haziran), rusvet tutari (300$ teklif / 260$ verilen).
+#   Kisi kontrolu: Dasch ö. 1991 (bazi kaynaklar 1992), Cullen ö. 2011, Burger ö. 1975, Hoover ö. 1972, Ladd ö. 1960; hepsi son 10 yildan once.
+# Karakterler: A (sol) = hf:5_Front_Wojak/13380 'Businessman Wojak' (kafa tepesi kapatildi, zeytin gomlek beyaza boyandi; chars/uret.py -> a_sakin.png, a_sok.png = ters kose, ayni kutu); B (sag) = hf:5_Tired_Wojak/10397 'Tired businessman with smoking cigarette' (b_sakin.png).
+# GÜNCEL (tur 2; başlık tur 2 sonrası 'didn't believe at first' yapıldı): kanit 1 = JAG memorandumu, kanit 2 (son kare) = Dasch'in FBI vesikaligi (PD-USGov-FBI); el yazisi not cikarildi (Burger'e aitti).
+# Arka plan: Adalet Bakanligi binasi 5. kat lobisi (Highsmith, PD); 1942'de FBI genel merkezi bu binadaydi (aslinda yer: Washington). Kanit 1: NARA dava dosyasindaki el yazisi cezaevi notu; kanit 2: ayni dosyada ABD Ordusu JAG memorandumu (20 Ekim 1947).
+id: en-nazi-saboteur-fbi
+kanal: en  # Wojak Past Files
+title: "The Nazi saboteur the FBI didn't believe at first"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), teslim olan sabotajci rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "I'm a Nazi saboteur\nand I'm turning myself in"
+
+  # 2) B (sag): gecistirme (New York'taki ilk telefonun belgeli tepkisi: kaçık sanildi)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Sure pal\nand I'm Napoleon"
+
+  # 3) A: kanit
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Then what's this\nbag of cash?"
+
+  - type: card
+    duration: 1.5
+    text: "Years later"
+
+  # 5) TERS KOSE — A, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sok.png, side: left, height: 0.50}
+    text: "Wait, why am I\nstill locked up?"
+
+  # 6) KANIT 1 — JAG memorandumu (20 Ekim 1947)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — George Dasch'in FBI vesikaligi (Haziran 1942)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The Nazi saboteur the FBI didn't believe at first
+  The full story is in the pinned comment 👇
+
+hashtags: [ww2, history, fbi]
+
+pinned_comment: |
+  Operation Pastorius was a failed German sabotage mission in June 1942, remembered as the plot that collapsed because two of its own agents turned on it.
+
+  Eight German agents were landed from submarines: four at Amagansett, Long Island, just after midnight on June 13, and four in Florida days later. On the Long Island beach, an unarmed Coast Guard seaman, John Cullen, met the team leader, George Dasch, who handed him a $260 bribe. Cullen reported it anyway.
+
+  Dasch had decided to betray the mission. Within a day or two of landing he phoned the FBI's New York office, and the agent reportedly took him for a crank. So he went to Washington and, on June 19, reportedly emptied a bag of roughly $82,000 to $84,000 in cash at FBI headquarters. All eight men were arrested by June 27.
+
+  Several accounts say J. Edgar Hoover announced the arrests as an FBI success without mentioning Dasch. A military commission sentenced all eight to execution. Six were executed in August 1942. President Roosevelt commuted Dasch's sentence to 30 years and Ernest Burger's to life, and in 1948 President Truman granted both clemency on condition that they be deported to Germany.
+
+  The characters and dialogue are imagined. The background is a modern photo of the Justice Department Building, where the FBI had its headquarters in 1942. The frames show a 1947 Army memo on clemency for Dasch and Burger, and Dasch's FBI mugshot.
+
+  Would you have believed him?
+
+credits: "Interior, fifth floor lobby, Department of Justice Building (Carol M. Highsmith, 2007, public domain), Library of Congress via Wikimedia Commons (cropped to a square, colors muted, softened); Army memorandum JAGJ 1946/1139, 20 October 1947: (Court Martial Case 334178 (German Saboteurs)) 1942 Saboteurs Case, Dasch & Burger Correspondence, Part 3, page 40 (U.S. Army, Office of the Judge Advocate General, public domain), National Archives via DPLA and Wikimedia Commons (cropped, grayscale, contrast adjusted); George John Dasch FBI mugshot, 1942 (Federal Bureau of Investigation, public domain), Wikimedia Commons (enlarged, contrast adjusted)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a saboteur turning himself in and an FBI official); the dialogue is invented and is not a documented quote. Documented: Dasch phoned the FBI's New York office and was not believed (Wikipedia, Warfare History Network), went to Washington around June 19 with the operation's cash (FBI.gov, American Heritage, HistoryNet, Wikipedia), and was later sentenced to death and then to 30 years before the 1948 clemency (FBI.gov, Wikipedia). The first scene is imagined at FBI headquarters, which in 1942 was in the Department of Justice Building shown in the background (a modern photo of the lobby)."
+  - "**Left out on purpose:** the exact cash total (sources give $82,000 to $84,000), who received him in Washington (Ladd or Traynor, sources differ), the date of the New York call (June 14 or 15), the bribe amount (offered $300 vs $260 handed over), Dasch's death year (1991 or 1992), the saboteurs' execution details."
+  - "**Mugshot:** FBI photograph of Dasch (the placard shows 1942; the same photo is on FBI.gov's Nazi saboteurs page); identity checked against the second Commons copy of the FBI image. The memorandum names both Dasch and Burger."
+  - "Suggested first comment: 'Dasch was no hero, he planned the sabotage.' Answer: yes, he landed as the team leader with the cash, and the military commission still sentenced him to death before the sentence was commuted (FBI.gov); historians disagree about his motives, and the video does not claim to know them."
+  - "No real person is named on screen; Hoover appears only in the story text."
+
+sources:
+  - "FBI.gov, Nazi Saboteurs and George Dasch (landing at Amagansett about 12:10 a.m. June 13, 1942; Cullen unarmed; $260 bribe; all eight arrested by June 27; sentences: Dasch 30 years, Burger life, six executed Aug 8; clemency and deportation 1948): https://www.fbi.gov/history/famous-cases/nazi-saboteurs-and-george-dasch ; Wikipedia, Operation Pastorius (call to NY office doubted, train to Washington, cash shown to FBI, Hoover made no mention of him): https://en.wikipedia.org/wiki/Operation_Pastorius"
+  - "Smithsonian Magazine, 28 Jun 2016 (Cullen 21 and unarmed, bribe, FBI took the credit): https://www.smithsonianmag.com/history/inside-story-how-nazi-plot-sabotage-us-war-effort-was-foiled-180959594/ ; HistoryNet, German Saboteurs Invade America in 1942 (Dasch dumped the money; Hoover's memo to FDR; sentences): https://historynet.com/world-war-ii-german-saboteurs-invade-america-in-1942/"
+  - "Warfare History Network, 15 Feb 2023 (NY agent dismissed Dasch as a crank; money on the table in Washington; Hoover kept Dasch's role secret): https://warfarehistorynetwork.com/article/fbi-director-j-edgar-hoover-and-the-nazi-saboteur/ ; American Heritage, 'The Spies Who Came In From The Sea' (April 1970; June 19 call to FBI) and 2007 article (bribe $260): https://www.americanheritage.com/spies-who-came-sea ; https://www.americanheritage.com/content/nazi-saboteurs-land-long-island ; Long Island Herald, 16 Jun 2017 (June 27 announcement, FBI took the credit): https://www.liherald.com/stories/a-true-long-island-war-story-75-years-ago,92861"
+  - "Ölüm yılları (sert filtre): Cullen 29 Ağu 2011 (Boston Globe obit 8.9.2011; Bend Bulletin 3.9.2011), Hoover 2 May 1972 (History.com; FBI.gov), Burger 9 Eki 1975 (Wikipedia), Dasch 1991/1992 (Wikipedia, Find a Grave / WHN), Ladd 1960 (Wikipedia)"
+  - "GÖRSEL img/arka.jpg — 'Interior, fifth floor lobby, Department of Justice Building, Washington, D.C LCCN2010718993.tiff', Carol M. Highsmith (2007), {{PD-Highsmith}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Interior,_fifth_floor_lobby,_Department_of_Justice_Building,_Washington,_D.C_LCCN2010718993.tiff . Değişiklik: 1440x1442 kare kırpım, 1080'e küçültme, renk 0,93, parlaklık 0,93, blur 1,7"
+  - "GÖRSEL img/ev_1.jpg — '(Court Martial Case 334178 (German Saboteurs)) 1942 Saboteurs Case, Dasch & Burger Correspondence, Part 3 - DPLA - 8512601f49ead09fca1f2f150f16eb86 (page 40).jpg' (JAGJ 1946/1139, 20 Ekim 1947, 'Extension of Clemency to Ernest Peter Burger and George John Dasch, German Saboteurs'), NARA / Dept of the Army JAG, {{PD-US}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:(Court_Martial_Case_334178_(German_Saboteurs))_1942_Saboteurs_Case,_Dasch_%26_Burger_Correspondence,_Part_3_-_DPLA_-_8512601f49ead09fca1f2f150f16eb86_(page_40).jpg . Değişiklik: üst kırpım 1370x717 -> 1080x565, gri tonlama, autocontrast, hafif keskinleştirme"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'WP George John Dasch.jpg', Federal Bureau of Investigation, New York (1942), {{PD-USGov-FBI}} (ham sayfa kontrol edildi; aynı yüz 'George John Dasch.jpg', kaynak fbi.gov nazi-saboteurs sayfası): https://commons.wikimedia.org/wiki/File:WP_George_John_Dasch.jpg . Değişiklik: 620x413 -> 1080x719 (1,74x), gri tonlama, autocontrast, keskinleştirme"
