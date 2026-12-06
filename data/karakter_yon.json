@@ -275,6 +275,10 @@
   "faces": "right",
   "file": "episodes/en-mechanical-turk/chars/a_sakin.png"
  },
+ "2cd241e9b344a808aa8945473b5afbe85eb33994": {
+  "faces": "right",
+  "file": "episodes/cendere-dorduncu-sutun/chars/lejyoner_sakin.png"
+ },
  "2ce5cff30f5ec209f8e433e71d39cddf455990c1": {
   "faces": "right",
   "file": "episodes/en-lustig-eiffel-tower/chars/b_sok.png"
@@ -386,6 +390,10 @@
  "3cb3d5f754ab48d7e1087ba9a8d8c291c2b6f6dd": {
   "faces": "right",
   "file": "episodes/van-depremi-azra-bebek/chars/anne_hijab_kaynak.png"
+ },
+ "3d26aaaf3e19f96892275dff3a7b00f0b400fca0": {
+  "faces": "right",
+  "file": "episodes/cendere-dorduncu-sutun/chars/yardimci_sakin.png"
  },
  "3d7e09bde97cb3e0f5d135ce6a0f9378bcf219e5": {
   "faces": "right",
@@ -854,6 +862,10 @@
  "7acf9a9259bbb57dd483b30ceea719addd059dc1": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/tek_gozyasi.png"
+ },
+ "7b2d999ea814c9c272f35c0821385c05dec6c1c4": {
+  "faces": "right",
+  "file": "episodes/cendere-dorduncu-sutun/chars/lejyoner_sok.png"
  },
  "7b9db2757999c8985f20b0e27674c237359f3120": {
   "faces": "right",
