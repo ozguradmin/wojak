@@ -1,0 +1,106 @@
+# Erik Brandt, 27 Ocak 1939: Chamberlain'in Nobel Barış Ödülü adaylığına hiciv olarak Hitler'i aday gösterir; Isveç'te ciddiye alınır, 1 Şubat 1939'da adaylığı geri çeker. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/en-nobel-hitler-olgular.md (Nobel aday arşivi 1939 9-1, Nobel Barış Merkezi 2021, Snopes, Lead Stories, Wikipedia, İsveç basını bengt_nilsson/ligator).
+# Konu seçimi: §5 tablosu RAPOR.md'de. Sert filtre: Brandt ö. 1955, Hitler ö. 1945, Chamberlain ö. 1940; adı verilmeyen 12 İsveçli milletvekili yazılmadı.
+# CANLANDIRMA: karakterler kurgu (A = Brandt rolü, B = meslektaş rolü); replikler belgeli söz değildir. Belgeli: adaylık, tarih, Chamberlain adaylığına tepki olduğu (Brandt'ın kendi açıklaması), geri çekme, Nobel arşivi yorumu.
+# Videoda yok (çelişkili/tek kaynak): Komite tepkisi (bulunamadı), tehdit (tek kaynak), Brandt'ın Riksdag'a giriş yolu, mektup tarihi tutarsızlığı (26/27 Ocak).
+# Karakterler: A (sol) = hf:5_Smugjak/962 'Wojak With Suit HD' (gözler yeniden çizildi, bebekler sağda; a_sok.png = ters köşe, aynı kutu); B (sağ) = hf:5_Doomer/13708 'Depressed Office Worker' (yeşil gömlek kremaya boyandı). chars/uret.py.
+# Arka plan: Hötorget, Stockholm, 1937 (renkli dönem fotoğrafı; aynı şehir, olay Riksdag'da/Stockholm'de geçti). Kanıt 1: Chamberlain, Heston, 30.9.1938 (Münih sonrası; aday gösterilme nedeni). Kanıt 2 (son kare): arşiv kaydının yeniden üretimi.
+id: en-nobel-hitler
+kanal: en  # Wojak Past Files
+title: "In 1939, a Swede nominated Hitler for the Nobel Peace Prize"
+
+music: ironik
+
+scenes:
+  # 1) KANCA — A (sol), Brandt rolü
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "I'm nominating Hitler\nfor the Nobel Peace Prize"
+
+  # 2) B (sağ): uyarı
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Are you out of your mind"
+
+  # 3) A: geçiştirme (hiciv gerekçesi: Chamberlain adaylığı)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "It's satire aimed at\nChamberlain's nomination"
+
+  - type: card
+    duration: 1.5
+    text: "Days later"
+
+  # 5) TERS KÖŞE — A, aynı kutu, yüz varyantı
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/a_sok.png, side: left, height: 0.50}
+    text: "Wait, they think\nI'm serious"
+
+  # 6) KANIT 1 — Chamberlain, Heston, 30 Eylül 1938
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — Nobel aday arşivi kaydı (yeniden üretim)
+  - type: evidence
+    duration: 2.0
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  In 1939, a Swede nominated Hitler for the Nobel Peace Prize
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww2, nobelprize]
+
+pinned_comment: |
+  Erik Brandt's nomination of Adolf Hitler for the 1939 Nobel Peace Prize is a satirical move that sits in the prize's official nomination archive.
+
+  On 24 January 1939, twelve Swedish members of parliament nominated British Prime Minister Neville Chamberlain for the prize, citing the Munich Agreement of September 1938. Three days later, Erik Brandt, a Swedish Social Democrat and outspoken anti-Nazi, sent a letter to the Norwegian Nobel Committee nominating Hitler instead.
+
+  Brandt later said it was irony, a way to shame Hitler as an enemy of peace and to mock the Chamberlain nomination. Many people did not read it that way. Left-wing groups in Sweden reportedly called him insane and a traitor, and some of his lectures were cancelled.
+
+  On 1 February 1939, the nomination was withdrawn. The Nobel archive says Brandt never intended it to be taken seriously. The Nobel Peace Prize was not awarded in 1939, or in the four years that followed. Brandt passed away in 1955.
+
+  The characters and dialogue are imagined. The background is a 1937 color photo of Hötorget market in Stockholm. The first photo after the dialogue shows Chamberlain at Heston Aerodrome after Munich, on 30 September 1938. The final frame is a recreation; the quote is from the Nobel Prize nomination archive, record 1939 9-1.
+
+  Would you have gotten the joke?
+
+credits: "Hoetorget Stockholm 1937 (Gunnar Herbert Lundh, 1937, public domain), Wikimedia Commons (cropped to a square, softened); MunichAgreement (Ministry of Information official photographer, 30 September 1938, public domain), Wikimedia Commons (cropped, converted to grayscale, contrast adjusted); final frame is a recreation of the Nobel Prize nomination archive record 1939 9-1 (quote verbatim, no image used)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a Swedish politician and a colleague); the dialogue is invented and is not a documented quote. Documented: Brandt nominated Hitler on 27 January 1939, said it was irony aimed at the Chamberlain nomination, and the nomination was withdrawn on 1 February 1939 (Nobel archive 1939 9-1, Nobel Peace Center, Snopes, Lead Stories)."
+  - "**Final frame is a recreation:** typed record card made by us, not a scan. The Comments text is verbatim from the Nobel Prize nomination archive entry 1939 9-1 (nobelprize.org). It carries no logo of the Nobel Foundation."
+  - "**Left out on purpose:** the Nobel Committee's reaction (none found), threats against Brandt (single source), how Brandt entered the parliament, the 26/27 January date mismatch, names of the twelve nominators of Chamberlain."
+  - "Suggested first comment: 'He was an anti-Nazi, it was satire.' Answer: yes, and the video says so. The point is that much of the Swedish public read it literally."
+  - "No Hitler portrait or Nazi imagery is shown."
+
+sources:
+  - "Nobel Prize nomination archive, Peace 1939 9-1 (Hitler; nominator E.G.C. Brandt; withdrawn 1 Feb 1939; 'never intended his submission to be taken seriously'; verbatim text on the final frame): https://www.nobelprize.org/nomination/archive/show.php?id=3243"
+  - "Nobel Peace Center (Oslo), Asle Sveen, 'Hitler as a Nobel Laureate?', 29 Jan 2021 (Chamberlain nominated by twelve Swedish MPs on 24 Jan 1939 after Munich; Brandt's letter 27 Jan; irony; reaction; withdrawal): https://www.nobelpeacecenter.org/en/news/hitler-as-a-nobel-laureate"
+  - "Snopes, 'Was Hitler Nominated for the Nobel Peace Prize?' (satire, withdrawn, lectures cancelled): https://www.snopes.com/fact-check/hitler-nominated-nobel-peace-prize/ ; Lead Stories, 30 Oct 2024 (not serious, withdrawn five days after): https://leadstories.com/hoax-alert/2024/10/fact-check-1939-nobel-peace-prize-nomination-for-hitler-was-not-serious-effort.html"
+  - "Nobel Prize, Facts on the Nobel Peace Prize (not awarded 1939-1943): https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-peace-prize/ ; Wikipedia, Erik Gottfrid Christian Brandt (died 22 Oct 1955; letter text): https://en.wikipedia.org/wiki/Erik_Gottfrid_Christian_Brandt"
+  - "Ölüm yılları (sert filtre): Brandt 1955 (Nobel arşivi person record id 1285; Wikipedia), Hitler 1945 (Nobel arşivi), Chamberlain 9 Kas 1940 (Wikipedia)"
+  - "GÖRSEL img/arka.jpg — 'Hoetorget Stockholm 1937.jpg', Gunnar Herbert Lundh, 1937, kamu malı ({{PD-Sweden-photo}}, 1969 öncesi İsveç fotoğrafı; ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Hoetorget_Stockholm_1937.jpg . Değişiklik: 906x906 kare kırpım, 1080'e, renk 1,12 (özgün doygun kalır), parlaklık 0,95, blur 2,8"
+  - "GÖRSEL img/ev_1.jpg — 'MunichAgreement.jpg', Ministry of Information official photographer, 30 Eylül 1938 (Heston), IWM D 2239, {{PD-UKGov}}{{PD-US-1996}} (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:MunichAgreement.jpg . Değişiklik: 1920 px sürümden 1020x654 sık kırpım (Chamberlain ve kâğıt), gri tonlama, autocontrast, 1080x692'ye (1,06x)"
+  - "GÖRSEL img/ev_2.jpg (son kare) — kendi ürettiğimiz kayıt kartı (episodes/en-nobel-hitler/gorsel.py); söz Nobel aday arşivi 1939 9-1 Comments alanından birebir: https://www.nobelprize.org/nomination/archive/show.php?id=3243 . Logo/marka yok. Serbest arşiv görseli aranan yerler: Commons, Internet Archive (Brandt mektubu taraması ve arşiv kaydı görüntüsü bulunamadı)"

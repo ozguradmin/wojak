@@ -199,6 +199,10 @@
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/tek_gozyasi.png"
  },
+ "211724a501a1df364e1fd5c49dbc72709e234d45": {
+  "faces": "right",
+  "file": "episodes/en-nobel-hitler/chars/a_sakin.png"
+ },
  "211f1a7debd89927a18719000ba0d178c099ddf3": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/kaygili.png"
@@ -571,6 +575,10 @@
   "faces": "right",
   "file": "episodes/en-pig-war/chars/b_sakin.png"
  },
+ "544b62a3c56be9060a1fee38833a9ea43981634b": {
+  "faces": "right",
+  "file": "episodes/en-nobel-hitler/chars/a_sok.png"
+ },
  "548b7fdb3e12a46f298bf502844d415ad0dc6844": {
   "faces": "right",
   "file": "assets/kit/kurtarmaci_klasik/sakin.png"
@@ -598,6 +606,10 @@
  "579767910c65c2d956f4210f1aa7604acce68c9f": {
   "faces": "right",
   "file": "episodes/anemas-zindani-1376/chars/imparator_sok.png"
+ },
+ "57f1810ad9b34315ba8759017ad671cb294a21ba": {
+  "faces": "right",
+  "file": "episodes/en-nobel-hitler/chars/a_sok.png"
  },
  "5839d392312aa4400827ff3047df477833b85b6e": {
   "faces": "right",
@@ -1235,6 +1247,10 @@
   "faces": "right",
   "file": "episodes/yeralti-camii-karakoy/chars/dervis_sakin.png"
  },
+ "b677c8ca016d9e416a064b55288423c54c602b8a": {
+  "faces": "left",
+  "file": "episodes/en-nobel-hitler/chars/b_sakin.png"
+ },
  "b74600a78a78ea055a83f8a5cfc02a70506809f5": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/kaygili.png"
@@ -1250,6 +1266,10 @@
  "b9194f4eb5c26e1f1b24deed586b848506f581d0": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/lenz_v2_fark.png"
+ },
+ "b91c59c1c84940a497869c50cfc4a1590d9d3ba8": {
+  "faces": "left",
+  "file": "episodes/en-nobel-hitler/chars/b_sakin.png"
  },
  "b95827343f713b54276b9a08cd1ba99893087dc3": {
   "faces": "right",
@@ -1410,6 +1430,10 @@
  "d6ec4088f4211898e17a94d19ff4207fa7c24846": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/lenz_telefon.png"
+ },
+ "d720e9723277c11d12fb122804ac7b308c525c72": {
+  "faces": "right",
+  "file": "episodes/en-nobel-hitler/chars/a_sakin.png"
  },
  "d77d046cdb6aebf0154c90d6caee83a47be6224e": {
   "faces": "right",
@@ -1614,6 +1638,10 @@
  "fa6aaa340e2129855cab08d1d14abb0f3bf9cc5d": {
   "faces": "right",
   "file": "episodes/hierapolis-cehennem-kapisi/chars/gezgin_sakin.png"
+ },
+ "fb7e3aa90af9275ffac71f53469707b3b01c3c62": {
+  "faces": "left",
+  "file": "episodes/en-nobel-hitler/chars/b_sakin.png"
  },
  "fc0c59fd2bb68cfd12c85070b412dc89427a2086": {
   "faces": "right",
