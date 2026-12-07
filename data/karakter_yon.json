@@ -1127,6 +1127,10 @@
   "faces": "right",
   "file": "episodes/saricicek-meteoru-2015/chars/yasli_sakin.png"
  },
+ "a1f453bf42ca88592ef3d2882902677c664c8b75": {
+  "faces": "right",
+  "file": "episodes/gevher-nesibe-sifahane/chars/gevher_kaygi.png"
+ },
  "a20f8a28f443ad6466d659a984b9ad1fe71f9d19": {
   "faces": "right",
   "file": "episodes/en-bat-bomb/chars/a_sakin.png"
@@ -1306,6 +1310,10 @@
  "bfaa856bf5a852e406be406c2297ff1b4f8b1de1": {
   "faces": "right",
   "file": "episodes/en-dancing-plague-1518/chars/b_sok.png"
+ },
+ "c02aace40fc27a8a4a8aa4c34e8ac8f85ae5d79b": {
+  "faces": "right",
+  "file": "episodes/gevher-nesibe-sifahane/chars/gevher_hasta.png"
  },
  "c10770bef1763276ec23ed719cd083163f327335": {
   "faces": "right",
@@ -1654,6 +1662,10 @@
  "fd7fa07bde669f031d6b6570444c63f01426772e": {
   "faces": "right",
   "file": "episodes/sokullu-son-dua-1579/chars/adam_sakin.png"
+ },
+ "fe2fb775cb74d6aef89402dcb9e234452ceabe8c": {
+  "faces": "left",
+  "file": "episodes/gevher-nesibe-sifahane/chars/sultan_sakin.png"
  },
  "fe342ddcde5a2308240e4a52818e7374c57568d8": {
   "faces": "right",
