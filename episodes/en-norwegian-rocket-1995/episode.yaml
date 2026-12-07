@@ -1,0 +1,107 @@
+# 25 Ocak 1995: Norveç'ten fırlatılan bilimsel roket (Black Brant XII) Rus radarında ABD denizaltı füzesi sanılır; Yeltsin'e nükleer bavul (Cheget) verilir. Norveç haftalar önce bildirmişti, bildirim radar ekibine ulaşmamıştı. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular-norwegian-rocket.md (Smithsonian 2025, PBS FRONTLINE, Arms Control Center 2022, Nuclear Museum/AHF, UCS 2015, Russia Matters 2020, Bulletin 2026, NTI 2026, FAS).
+# CANLANDIRMA: A = radar subayı rolü, B = devlet başkanı rolü (kurgu, gerçek kişi çizimi değil); replikler belgeli söz değildir.
+# Sert filtre: Yeltsin ö. 2007; adı geçen yaşayan kişi videoda/metinde yok (Grachev, Kolesnikov, Norveçli bilim insanları anılmadı).
+# Videoda yok (çelişkili/tek kaynak): Yeltsin'in "little black case" sözü (tek kaynak, Pry 1999), kesin dakika (4/5/8/10), tehlike düzeyi (tartışmalı), fırlatma saati, roketin kademe sayısı.
+# Karakterler: A (sol) = hf:5_Doomer/13644 (bere rozeti kapatıldı, dosya sola bakar, motor aynalar); B (sağ) = hf:5_Front_Wojak/13380 (gözlüklü, takım; b_sok.png = ters köşe, aynı kutu). chars/uret.py.
+# Arka plan: Kremlin ve Moskova (A.Savin, CC BY-SA 3.0). Kanıt 1: Yeltsin, Federal Meclis, 16.2.1995 (CC BY 4.0, duma.gov.ru). Kanıt 2 (son kare): NASA Black Brant XII fırlatması (2021, Wallops; aynı roket türü, olayın kendi fotoğrafı değil).
+id: en-norwegian-rocket-1995
+kanal: en  # Wojak Past Files
+title: "A Norwegian rocket put Yeltsin's nuclear briefcase on alert"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), radar subayı rolü
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Mr President, a missile\nlaunched from Norway"
+
+  # 2) B (sağ): soru
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Could it be an\nAmerican Trident?"
+
+  # 3) A: bavul
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Yes sir, take the\nnuclear briefcase"
+
+  - type: card
+    duration: 1.5
+    text: "Minutes later"
+
+  # 5) TERS KÖŞE — B, aynı kutu, yüz varyantı
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, didn't Norway warn us\nabout a science rocket?"
+
+  # 6) KANIT 1 — Yeltsin, Federal Meclis, 16 Şubat 1995
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — Black Brant XII fırlatması (NASA)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  A Norwegian rocket put Yeltsin's nuclear briefcase on alert
+  The full story is in the pinned comment 👇
+
+hashtags: [coldwar, history, nuclear]
+
+pinned_comment: |
+  The Norwegian rocket incident was a false alarm on 25 January 1995 that briefly put Russia's nuclear command on alert.
+
+  That morning, a Norwegian-American team launched a Black Brant XII research rocket from Andøya, in northern Norway, to study the northern lights over Svalbard. On Russian early-warning radar, its flight reportedly looked like a US submarine-launched Trident missile. Russian officers had about ten minutes to decide how to respond. The alert was reportedly passed up to Boris Yeltsin, who was handed the Cheget, the Russian nuclear briefcase. Sources call it the only known activation of a nuclear briefcase over a possible attack, though some experts dispute how far the alert went.
+
+  No launch order was given. The rocket fell into the sea near Spitsbergen about 24 minutes after launch, and Russian forces stood down.
+
+  Norway had notified dozens of countries, including Russia, weeks in advance. The notice never reached the radar crews, and why remains unclear. Historians disagree about the danger: some call it the most dangerous moment of the nuclear age, others say it was exaggerated.
+
+  The characters and dialogue are imagined. The background is a 2012 photo of the Kremlin. The first photo is Yeltsin's address to the Federal Assembly on 16 February 1995. The final frame is a NASA Black Brant XII launch in 2021, the same rocket type, not the 1995 launch.
+
+  Which detail surprised you most?
+
+credits: "Moscow 05-2012 Kremlin 22 (A.Savin, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/), https://commons.wikimedia.org/wiki/File:Moscow_05-2012_Kremlin_22.jpg (cropped, softened, colors adjusted; this adaptation is shared under CC BY-SA 3.0); Yeltsin Presidential Address to the Federal Assembly (1995-02-16) (N.E. Malysheva, duma.gov.ru, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/), https://commons.wikimedia.org/wiki/File:Yeltsin_Presidential_Address_to_the_Federal_Assembly_(1995-02-16).jpg (cropped); NASA Black Brant XII KiNet-X launch (NASA Wallops/Terry Zaperach, public domain), https://commons.wikimedia.org/wiki/File:NASA_Black_Brant_XII_KiNet-X_launch.jpg (cropped)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a radar officer and a head of state); the dialogue is invented and is not a documented quote. Documented: the 25 January 1995 launch from Andøya, Russian radar reading it as a Trident-type missile, about ten minutes to decide, the alert reportedly passed up to Yeltsin, who was handed the briefcase (sources dispute how far it went), no launch order, the fall near Spitsbergen, Norway's advance notice that never reached the radar crews (Smithsonian 2025, PBS FRONTLINE, Arms Control Center, Nuclear Museum)."
+  - "**Final frame is not the 1995 launch:** it is a NASA Black Brant XII launch from Wallops (2021), the same rocket type. No photo of the Andøya launch under a free licence was found (searched Commons)."
+  - "**Left out on purpose:** Yeltsin's 'little black case' quote (traced to Pry 1999; the viewer judge says AP carried it on 26 Jan 1995, not verified by us), exact minute counts (sources give 4, 5, 8 and 10), how dangerous it was (contested), named officers."
+  - "Suggested first comment: 'Actually it was never close, they knew in minutes.' Answer: some Russian experts agree (Podvig, Dvorkin via Russia Matters); others call it the most dangerous moment of the nuclear age (Pry). The video does not claim a danger level."
+  - "No graphic content; no living private person is named or shown."
+
+sources:
+  - "Smithsonian Magazine, 'When Russian Radar Mistook a Norwegian Scientific Rocket for a U.S. Missile', 25 Jan 2025 (date, Andøya, Black Brant XII, northern lights over Svalbard, notice to dozens of countries never reached crews, ~10 minutes, briefcase, fell near Spitsbergen ~24 min): https://www.smithsonianmag.com/smart-news/when-russian-radar-mistook-a-norwegian-scientific-rocket-for-a-us-missile-the-world-narrowly-avoided-nuclear-war-180985836/"
+  - "PBS FRONTLINE, 'The Norwegian Rocket Incident' (Trident-like profile, stages like warheads, no one told the radar crew, 10 minutes, briefcases, forces stood down): https://www.pbs.org/wgbh/pages/frontline/shows/russia/closecall/"
+  - "Center for Arms Control and Non-Proliferation, 'The Norwegian Rocket Incident (The Black Brant Scare)', 14 Oct 2022 (Olenegorsk radar, Trident II, notice never received, Yeltsin/Grachev/Kolesnikov briefcases): https://armscontrolcenter.org/the-norwegian-rocket-incident-the-black-brant-scare/"
+  - "Nuclear Museum (AHF), 'Nuclear Close Calls: The Norwegian Rocket Incident' (only known activation; notice; Pry quote): https://ahf.nuclearmuseum.org/ahf/history/nuclear-close-calls-norwegian-rocket-incident/"
+  - "FAS, Strategic Command and Control (Cheget held by Yeltsin, Grachev, Kolesnikov): https://fas.org/nuke/guide/russia/c3i/index.html ; Russia Matters, 30 Jan 2020 (contested danger: Pry vs Podvig/Dvorkin): https://www.russiamatters.org/blog/week-history-rocket-launch-didnt-start-nuclear-war-russia"
+  - "Ölüm yılı (sert filtre): Yeltsin 2007 (Wikipedia). Videoda ya da metinde adı geçen yaşayan kişi yok."
+  - "GÖRSEL img/arka.jpg — 'Moscow 05-2012 Kremlin 22.jpg', A.Savin, 28 Mayıs 2012, CC BY-SA 3.0 (ham sayfa şablonu doğrulandı, araştırmacı): https://commons.wikimedia.org/wiki/File:Moscow_05-2012_Kremlin_22.jpg . Değişiklik: 808x808 kare kırpım, 1080'e, renk, parlaklık, blur"
+  - "GÖRSEL img/ev_1.jpg — 'Yeltsin Presidential Address to the Federal Assembly (1995-02-16).jpg', N.E. Malysheva, kaynak duma.gov.ru, CC BY 4.0 (Commons extmetadata; Duma sitesi CC BY 4.0 beyanı): https://commons.wikimedia.org/wiki/File:Yeltsin_Presidential_Address_to_the_Federal_Assembly_(1995-02-16).jpg . Değişiklik: 880x598 kırpım, 1080 genişliğe (1,23x)"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'NASA Black Brant XII KiNet-X launch.jpg', NASA Wallops/Terry Zaperach, 16 Mayıs 2021, {{PD-USGov-NASA}} (ham sayfa doğrulandı): https://commons.wikimedia.org/wiki/File:NASA_Black_Brant_XII_KiNet-X_launch.jpg . Değişiklik: 1280x967 kırpım, 1080 genişliğe. Andøya fırlatması serbest lisanslı bulunamadı (Commons: Andøya rocket launch, Andoya rocket range, northern lights Norway rocket)"

@@ -43,6 +43,10 @@
   "faces": "right",
   "file": "episodes/piri-reis-haritasi-1929/chars/b_bilgin.png"
  },
+ "04371226ee3774e0381322544c9177aad635addd": {
+  "faces": "left",
+  "file": "episodes/en-norwegian-rocket-1995/chars/b_sok.png"
+ },
  "049816cb64bec63d1069c0d89450c8d289ccbaa2": {
   "faces": "right",
   "file": "episodes/en-apollo-moon-disaster/chars/b_sok.png"
@@ -506,6 +510,10 @@
  "4b0a3598c148e0a16b3bf805fdba10086db813e3": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915_biyikli/gulumsuyor.png"
+ },
+ "4c00e53fdd6b57b2d5495377201aa62d2d82cc14": {
+  "faces": "left",
+  "file": "episodes/en-norwegian-rocket-1995/chars/b_sakin.png"
  },
  "4c5e8c01a94c322854ffb777e43769933e2eb8cc": {
   "faces": "right",
@@ -1134,6 +1142,10 @@
  "a20f8a28f443ad6466d659a984b9ad1fe71f9d19": {
   "faces": "right",
   "file": "episodes/en-bat-bomb/chars/a_sakin.png"
+ },
+ "a609ad77d6ab715f58b73fbf2541b6e7faf82476": {
+  "faces": "right",
+  "file": "episodes/en-norwegian-rocket-1995/chars/a_sakin.png"
  },
  "a654ed98c2ed7752d72ed9cd1668864348719972": {
   "faces": "right",
