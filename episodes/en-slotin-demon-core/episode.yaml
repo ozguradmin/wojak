@@ -1,0 +1,114 @@
+# 21 May 1946: Los Alamos'ta fizikci Louis Slotin iki berilyum yarimkureyi tornavidayla aralik tutarak plutonyum cekirdegi ("demon core") kritikligine yaklastirir; tornavida kayar, mavi parilti. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/slotin-olgu.md (Wikipedia Demon core + Louis Slotin, Atomic Heritage Foundation, APS News 2014, ScienceAlert 2018, Canada's History 2023, OSTI LA-7121-H).
+# CANLANDIRMA: A = gozlemci fizikci/teknisyen rolu, B = deneyi yapan fizikci rolu (kurgu; gercek kisi cizimi degil); replikler belgeli soz degildir.
+# Sert filtre: olaydaki 8 kisinin hepsi en gec 2001'de oldu; videoda/metinde yalniz Slotin anilir (ö. 1946), gozlemci adi yok. Cocuk yok, grafik yok.
+# Videoda yok (celiskili/tek kaynak): Omega/Pajarito Site ayrimi, Bikini kullanimi (celiskili), Fermi uyarisi, Feynman atfi, isi hissi, "Well, that does it".
+# Karakterler: A (sol) = wl:grey_suit_wojak (a_sok = ters kose, ayni kutu); B (sag) = wl:suit_wojak (papyon, yelek). chars/uret.py.
+# Arka plan: Fuller Lodge, Los Alamos (HABS/LoC, Walter Smalling, 1933, PD; hafif sicak ton). Kanit 1: kendi cizdigimiz kurulum semasi (kanit.py). Kanit 2 (son kare): LA-687 raporu kapaginin yeniden cizimi (baslik/kurum/tarih gercek kapaktan birebir).
+# Not: LANL 1962 yeniden canlandirma fotograflari (Commons PD-USGov-DOE) kullanilmadi: LANL Flickr kopyasi CC BY-NC-ND, federal yazarlik belgesiz = lisans supheli. Gercek DOE memosu (31.7.1981) denendi, telefonda okunmadigi icin son kare yapilmadi.
+id: en-slotin-demon-core
+kanal: en  # Wojak Past Files
+title: "Los Alamos, 1946: a plutonium core and a screwdriver"
+
+music: kanal
+
+scenes:
+  # 1) KANCA — A (sol), gozlemci rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Is a screwdriver really\nkeeping that plutonium safe?"
+
+  # 2) B (sag): deneyi yapan fizikci rolu
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Relax, I've done this\na dozen times"
+
+  # 3) A: soru
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "And if it slips?"
+
+  - type: card
+    duration: 1.5
+    text: "Seconds later"
+
+  # 5) TERS KOSE — A, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sok.png, side: left, height: 0.50}
+    text: "Wait, why's the air\nglowing blue?"
+
+  # 6) KANIT 1 — kurulum semasi (kendi cizimimiz): tornavida + iki yari kabuk + cekirdek
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — LA-687 kapagi (yeniden cizim): "Radiation Doses in the Pajarito Accident of May 21, 1946"
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Los Alamos, 1946: a plutonium core and a screwdriver
+  The final frame is a recreation; the title is from Los Alamos Scientific Laboratory report LA-687, 26 May 1948.
+  The full story is in the pinned comment 👇
+
+hashtags: [history, nuclear, manhattanproject]
+
+pinned_comment: |
+  The characters and dialogue are imagined, and the last frame is our recreation of the report's title page (LA-687).
+
+  The Slotin accident was a criticality accident on 21 May 1946 at Los Alamos, New Mexico. Physicist Louis Slotin was running an experiment nicknamed "tickling the dragon's tail" on a plutonium core that was later called the "demon core."
+
+  Slotin held a beryllium half-shell over the core and kept it from closing with a screwdriver. The screwdriver slipped, the shell dropped, and the core went supercritical with a flash of blue light. Slotin knocked the top half away with his hand, ending the reaction in a fraction of a second. Seven other men were in the room.
+
+  He received a dose estimated at roughly 1,000 rad, though later estimates vary, and passed away nine days later, on 30 May. The same core had already been involved in a fatal accident in August 1945, when physicist Harry Daghlian dropped a tungsten carbide brick onto it. Afterwards, Los Alamos ended hands-on experiments like this and moved them to remote-controlled equipment. The core was melted down later in 1946.
+
+  Reportedly, Slotin had run this demonstration almost a dozen times before.
+
+  The first evidence frame is our own simplified schematic. The title page text is the report's own; the background is a 1933 survey photo of Fuller Lodge in Los Alamos.
+
+  Did the blue flash surprise you more than the screwdriver?
+
+credits: "FRONT - Fuller Lodge, Central and Twentieth Streets, Los Alamos (Walter Smalling, HABS, Library of Congress, 1933, public domain; cropped, softened, warm-toned), via Wikimedia Commons; set-up schematic drawn by the channel; the final frame is a recreation by the channel of the title page of report LA-687 (Los Alamos Scientific Laboratory, 26 May 1948)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (an observer and the physicist running the test); the dialogue is invented and is not a documented quote. Documented: 21 May 1946, Los Alamos, two beryllium half-shells around a plutonium core held apart with a screwdriver, the slip and the blue flash, seven other men in the room (Wikipedia, Atomic Heritage Foundation, ScienceAlert, Canada's History; APS News says six), Slotin passed away nine days later (Wikipedia, Atomic Heritage Foundation, APS News, ScienceAlert, Canada's History)."
+  - "**Evidence frames are not photos of the 1946 accident** (none free-licensed in our search). Frame 1 is our own simplified schematic of the set-up. The final frame is our recreation of the title page of Los Alamos report LA-687 (26 May 1948): lab name, date, report number and title are copied from the real cover; no author names. The 1962 Los Alamos reenactment photos on Commons were not used: the lab's Flickr copy is CC BY-NC-ND and a federal author is not documented."
+  - "**Left out on purpose:** the exact site name (Omega vs Pajarito sources differ), whether the core was used at Bikini (sources disagree), Fermi's warning and Feynman's phrase (single-source), the heat sensation, observers' names."
+  - "Suggested first comment: 'Actually Harry Daghlian was the first victim of that core.' Answer: yes, he died 25 days after an August 1945 accident; the pinned text says so."
+  - "No graphic content; no living private person is named or shown."
+
+sources:
+  - "Wikipedia, 'Demon core' (21 May 1946, 8 people in room, screwdriver gap, supercritical flash, Slotin flipped the shell, Daghlian 1945, melted down summer 1946): https://en.wikipedia.org/wiki/Demon_core"
+  - "Wikipedia, 'Louis Slotin' (nicknamed experiment, two half-spheres of beryllium, seven colleagues, died nine days later on 30 May, hands-on work ended): https://en.wikipedia.org/wiki/Louis_Slotin"
+  - "Atomic Heritage Foundation, 'The Death of Louis Slotin' (seven others, passing away May 30, 1946, core melted and recast): https://ahf.nuclearmuseum.org/death-louis-slotin/"
+  - "Atomic Heritage Foundation, 'Atomic Accidents' (nearly 1,000 rads; Daghlian 25 days; remote operation afterwards): https://ahf.nuclearmuseum.org/ahf/history/atomic-accidents/"
+  - "APS News, 'May 21, 1946: Louis Slotin Becomes Second Victim of Demon Core' (2014; flash of blue light, nine days): https://www.aps.org/publications/apsnews/201405/physicshistory.cfm"
+  - "ScienceAlert, Dockrill, 26 Apr 2018 (screwdriver slipped, blue flash, seven others in the room): https://www.sciencealert.com/the-chilling-story-of-the-demon-core-and-the-scientists-who-became-its-victims"
+  - "Canada's History, 'Dr. Louis Slotin and The Invisible Killer' (2023; 3:20 P.M. Tuesday, Pajarito Canyon): https://www.canadashistory.ca/explore/science-technology/dr-louis-slotin-and-the-invisible-killer"
+  - "Ölüm yılları (sert filtre): Slotin 1946, Graves 1965, Cieslicki 1965, Young 1975, Schreiber 1998, Kline 2001 (Wikipedia Demon core); videoda ve metinde yalniz Slotin ve Daghlian anilir."
+  - "GÖRSEL img/arka.jpg — 'FRONT - Fuller Lodge, Central and Twentieth Streets, Los Alamos ... HABS NM,32-LOSAL,1-1.tif', Walter Smalling, HABS/Library of Congress, PD-USGov-NPS: https://commons.wikimedia.org/wiki/File:FRONT_-_Fuller_Lodge,_Central_and_Twentieth_Streets,_Los_Alamos,_Los_Alamos_County,_NM_HABS_NM,32-LOSAL,1-1.tif . Değişiklik: film kenarı atıldı, kare kırpım, blur"
+  - "GÖRSEL img/ev_1.jpg — kendi çizimimiz (episodes/en-slotin-demon-core/kanit.py); olgu: iki berilyum yarı kabuk, plütonyum çekirdek, tornavida aralığı (Wikipedia Demon core, ScienceAlert, APS News). Telif sorunu yok (özgün çizim, Inter fontu SIL OFL)"
+  - "GÖRSEL img/ev_2.jpg (son kare) — LA-687 kapağının YENİDEN ÇİZİMİ (kanit.py, Liberation Mono SIL OFL). Metin gerçek kapaktan: 'LOS ALAMOS SCIENTIFIC LABORATORY of the UNIVERSITY OF CALIFORNIA', 'May 26, 1948', 'LA-687', 'This document consists of 55 pages', 'RADIATION DOSES IN THE PAJARITO ACCIDENT OF MAY 21, 1946', damgalar UNCLASSIFIED ve PUBLICLY RELEASABLE. Kaynaklar: ORAU kopyası https://orau.org/health-physics-museum/files/library/accidents/pajarito.pdf (kapak sayfası) ve ABD Enerji Bakanlığı 31 Temmuz 1981 memosu (aynı PDF s.2: 'Radiation Doses in the Pajarito Accident of May 21, 1946 - LA-687 is unclassified'); NYT 1989 (Welsome) raporu aynı başlıkla anar: http://www.americanhealthstudies.org/nyt.1989.html"
+  - "Aranan ve kullanılmayan görseller: Commons 'Slotin accident mockup-2.jpg', 'Tickling the Dragons Tail.jpg', 'The demon core.jpg' (1962 LANL yeniden canlandırma; Commons PD-USGov-DOE etiketli ama Commons ham sayfası LANL Flickr kopyasının CC BY-NC-ND olduğunu söylüyor, federal yazarlık belgesiz); 'Slotin criticality map.png' (LA-687 Fig. 4, yüklenici raporu, risk orta); 'Demon core plutonium experiment.svg' (CC0 ama çizgi film üslubu, 'Plutonium cookbook' kitabı; uygunsuz); Trinity 1945 plütonyum çekirdek fotoğrafı (federal PD, ama olayın nesnesi değil)"

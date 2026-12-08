@@ -101,3 +101,5 @@
 - `tests/test_muzik.py::test_klasik_varsa_eski_ses`: sonuç git geçmişine bağlı (tr'nin önceki bölümü klasikse `müzik sırası` uyarısı çıkıyor, `hazirla.sh` FAIL veriyor); testte son bölüm sorgusunu `monkeypatch` ile boşalt (04.12, en-opana-radar-1941).
 - `wojak/config.py:79` en kanalı `default_tags` her konuya `#mystery` ve `#truestory` koyuyor (TikTok metni); Pearl Harbor gibi gizem olmayan konuda izleyici hakemi SHOULD verdi; hashtag'ler `episode.yaml` `hashtags`'ten gelsin ya da konuya göre seçilsin (04.12, en-opana-radar-1941).
 - `wojak teslim`: video 13,95 sn iken `paylasim.md` "14,0 sn" yazıyor (görsel hakem tur 2, 04.12).
+- `wojak/compose.py` kareleri: diyalog/kapak karelerinin alt 8 px'inde arka plan siyaha doğru koyulaşıyor (blur siyah bandı karıştırıyor; 73 orijinalin medyanında yok); blur kırpımdan sonra uygulanmalı (08.12, en-slotin-demon-core, görsel hakem SHOULD).
+- `wojak yon`/`facing.py`: aynı PNG her yeniden üretimde yeni sha1 girdisi bırakıyor (karakter_yon.json'da bölüm başına 5-8 eski girdi); yeniden kayıtta aynı dosya yolunun eski girdisi silinsin (08.12, en-slotin-demon-core).

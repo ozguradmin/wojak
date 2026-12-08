@@ -235,6 +235,10 @@
   "faces": "right",
   "file": "episodes/balikli-ayazma-1453/chars/genc_kesis_sakin.png"
  },
+ "27f89d231f3a803f3d96833e3fd884c2da994c47": {
+  "faces": "right",
+  "file": "episodes/en-slotin-demon-core/chars/a_sok.png"
+ },
  "28365e0a4d32b291f30d4b5643df7bff2e5dc025": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/terli.png"
@@ -326,6 +330,10 @@
  "30db62d81b2f0691364361e06b71dfafa352e56a": {
   "faces": "right",
   "file": "episodes/ankara-elci-vagonlari/chars/a_diplomat_sok.png"
+ },
+ "3183759cb1fa2f8469e2d0fe033a6a54a7c54d33": {
+  "faces": "right",
+  "file": "episodes/en-slotin-demon-core/chars/b_sakin.png"
  },
  "3336125c88491e3e0ede365d5ebef926c88a1400": {
   "faces": "right",
@@ -886,6 +894,10 @@
  "7b2d999ea814c9c272f35c0821385c05dec6c1c4": {
   "faces": "right",
   "file": "episodes/cendere-dorduncu-sutun/chars/lejyoner_sok.png"
+ },
+ "7b6ecf09b8ca9dac8b3bc3f8d3dc9422da442666": {
+  "faces": "right",
+  "file": "episodes/en-slotin-demon-core/chars/a_sakin.png"
  },
  "7b9db2757999c8985f20b0e27674c237359f3120": {
   "faces": "right",
