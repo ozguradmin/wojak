@@ -35,6 +35,10 @@
   "faces": "left",
   "file": "episodes/alanya-adam-atacagi/chars/asker.png"
  },
+ "028471ae5e72d7515573ca0a92024eb7dfec6f62": {
+  "faces": "right",
+  "file": "episodes/en-cromwell-posthumous/chars/b_sakin.png"
+ },
  "038779a9961c833463196e5f84f8bbaaa681aa30": {
   "faces": "right",
   "file": "episodes/balikli-ayazma-1453/chars/kesis_sok.png"
@@ -194,6 +198,10 @@
  "1e4e3f0ae3c57e92f1b987f79950a4940fccb5e3": {
   "faces": "right",
   "file": "episodes/hosap-kalesi-usta/chars/usta_sakin.png"
+ },
+ "1fec08c10466ce68e144c0fdebb0423d776ef1f0": {
+  "faces": "left",
+  "file": "episodes/en-cromwell-posthumous/chars/a_sok.png"
  },
  "2077bd39bfc5b5fb9f846fc69eeb8dacb1a0efb0": {
   "faces": "left",
@@ -611,6 +619,10 @@
   "faces": "right",
   "file": "episodes/en-lustig-eiffel-tower/chars/b_sakin.png"
  },
+ "56219e6237274cda5b3936a2239b820f8ba7b3f9": {
+  "faces": "left",
+  "file": "episodes/en-cromwell-posthumous/chars/a_sakin.png"
+ },
  "565587e5d5896778d12ffbdee1a79e69d83e44bc": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/agliyor.png"
@@ -963,6 +975,10 @@
   "faces": "right",
   "file": "episodes/kiz-kulesi-efsanesi/chars/imparator_bizans_sepet.png"
  },
+ "8363ce3a133ce3c0429812ff4cef12db5e5e78e7": {
+  "faces": "right",
+  "file": "episodes/en-cromwell-posthumous/chars/b_sakin.png"
+ },
  "83dbe2ab64cd843497ce601ade7a742d976e68f4": {
   "faces": "right",
   "file": "episodes/en-pascal-b-manhole/chars/b_sakin.png"
@@ -1038,6 +1054,10 @@
  "9078639fe85043029c0d8b72f3b4bb2b29d29ee3": {
   "faces": "right",
   "file": "episodes/hierapolis-cehennem-kapisi/chars/rahip_sakin.png"
+ },
+ "914eafabb4f35bde1ea4b1d5d829866047fc2355": {
+  "faces": "left",
+  "file": "episodes/en-cromwell-posthumous/chars/a_sakin.png"
  },
  "91c6e930fc0f23f9f785b53ecd35d4853cb191be": {
   "faces": "right",
@@ -1174,6 +1194,10 @@
  "a654ed98c2ed7752d72ed9cd1668864348719972": {
   "faces": "right",
   "file": "episodes/yerebatan-bodrum-balik/chars/gyllius_sakin.png"
+ },
+ "a6694e3ea5b7816f5a2b55532a0bd34a086bb5a0": {
+  "faces": "left",
+  "file": "episodes/en-cromwell-posthumous/chars/a_sok.png"
  },
  "a68dbee01930befd5b261262b58ee6f1fe541604": {
   "faces": "right",

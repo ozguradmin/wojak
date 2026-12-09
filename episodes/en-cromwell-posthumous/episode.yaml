@@ -1,0 +1,105 @@
+# Oliver Cromwell'in olumunden sonra idam edilmesi (30 Ocak 1661, Tyburn); basi Westminster Hall'da direkte; 1960'ta Sidney Sussex College'da gomuldu. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (RMG, Wikipedia Oliver Cromwell, Cromwell Association, Spectator 1990, Fitzwilliam Museum, Mental Floss 2019, Sidney Sussex Wikipedia, We Dig Skulls, Biometrika 1934).
+# CANLANDIRMA: karakterler kurgu (A = kraliyet gorevlisi rolu, B = mezarci rolu); replikler belgeli soz degildir, hicbir gercek kisi temsil edilmez.
+# Videoda KESIN yazilan: gomulu olma suresi (3 Eyl 1658 -> 30 Oca 1661 = 2 yil 4 ay, 'over two years'), cesedin cikarilip asilmasi, basin Westminster Hall'da direkte durmasi (en az 1684'e kadar, '300 years later' = 1661 -> 1960, 299 yil; son replik 1960 gomusunu soyler, levha dogrular), 1960 gomusu (levha).
+# Videoda YOK / hikayede 'reportedly': firtinada dusme tarihi (1685 / 1680'ler sonu / 1703), bekcinin eve goturmesi, basin kimligi (DNA yok), Cox fiyati, Wilkinson yili.
+# Kisi kontrolu: Cromwell ö. 1658, Ireton ö. 1651, Bradshaw ö. 1659, Charles II ö. 1685; hepsi 10 yildan once. Yasayan ozel kisi, cocuk, suren dava yok.
+# Karakterler: A (sol) = wojakland 'Spanish Nobleman Wojak' (chars/uret.py -> a_sakin.png, a_sok.png = ters kose, ayni kutu); B (sag) = wojakland 'Peasant Wojak' (b_sakin.png; leke/yara izleri silindi); A'nin konturu 1 px incelttildi.
+# Arka plan: Westminster Hall dis cephesi (olay yeri: basin direge takildigi bina), Nigel Thompson, CC BY-SA 2.0; sag yari kirpim (Big Ben ve lamba diregi disarida).
+id: en-cromwell-posthumous
+kanal: en  # Wojak Past Files
+title: "Oliver Cromwell was executed two years after his funeral"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), kraliyet gorevlisi rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "The king wants Oliver\nCromwell executed today"
+
+  # 2) B (sag, mezarci/isci rolu): gecistirme
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "He's been buried\nover two years"
+
+  # 3) A: emir
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Dig him up\nand hang him"
+
+  - type: card
+    duration: 1.5
+    text: "300 years later"
+
+  # 5) TERS KOSE — A, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sok.png, side: left, height: 0.50}
+    text: "Wait, his head wasn't\nburied until 1960?"
+
+  # 6) KANIT 1 — Tyburn'de asilma, Rijksmuseum gravuru
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — Sidney Sussex College gomu levhasi (1960)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 5
+cover_at: 0.5
+
+caption: |
+  Oliver Cromwell was executed two years after his funeral
+  The full story is in the pinned comment 👇
+
+hashtags: [history, cromwell, england]
+
+pinned_comment: |
+  The posthumous execution of Oliver Cromwell took place on 30 January 1661, more than two years after he passed away on 3 September 1658.
+
+  After the monarchy was restored, Parliament ordered his body removed from Westminster Abbey together with those of Henry Ireton and John Bradshaw. The date was chosen deliberately: it was the anniversary of the execution of King Charles I. The three bodies were hauled across London to Tyburn and left hanging in front of crowds for hours, and afterwards the heads were cut off.
+
+  Cromwell's head was stuck on a tall pole above Westminster Hall and stayed there for more than twenty years. Tradition says a storm eventually brought it down, and a guard reportedly took it home. From then on it passed between collectors and showmen for nearly three centuries. In 1960 a head reportedly identified as Cromwell's was buried at a secret spot in Sidney Sussex College, Cambridge, his old college.
+
+  The identification rests on measurements and portrait comparisons made in 1934, not DNA, and historians still disagree about whether the head and the Tyburn body were really his.
+
+  The characters and dialogue are imagined. The background is a modern photo of Westminster Hall. The frames show a Dutch print from around 1700 and the plaque at Sidney Sussex College.
+
+  Would you bury a head nobody could prove was his?
+
+credits: "UNESCO-listed Westminster Hall and the clocktower of 'Big Ben' - geograph.org.uk - 7814006 (Nigel Thompson, 2023, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/), Wikimedia Commons https://commons.wikimedia.org/wiki/File:UNESCO-listed_Westminster_Hall_and_the_clocktower_of_%27Big_Ben%27_-_geograph.org.uk_-_7814006.jpg (cropped, colors adjusted, blurred); Dutch print of Cromwell's body on the gallows, 1661 scene (Thomas Doesburgh, published 1692-1714, Rijksmuseum RP-P-1938-968, CC0), via Wikimedia Commons (cropped, contrast adjusted); Cromwell Head burial plaque (Doctorpete, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Cromwell_Head_burial_plaque.jpg (cropped, enlarged, sharpened)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a royal official and a gravedigger); the dialogue is invented and is not a documented quote. Documented: Cromwell died on 3 September 1658, his body was dug up and hanged at Tyburn on 30 January 1661, and his head stood on a pole above Westminster Hall until at least 1684 (Wikipedia, Cromwell Association, Fitzwilliam Museum, Spectator 1990). The head was buried at Sidney Sussex College on 25 March 1960 (plaque; Wikipedia; Mental Floss)."
+  - "**Left out on purpose:** the year the head fell (1685, late 1680s or 1703, sources differ), the sentry/guard story (appears in the text only as 'reportedly'), the head's authenticity (no DNA, historians disagree), the Cox price and the Wilkinson purchase year."
+  - "No real person is named on screen. Character B is a generic peasant wojak."
+  - "Suggested first comment: 'Actually the head fell in the Great Storm of 1703.' Answer: that storm was real, but most sources say the head came down in the late 1680s by tradition, and the exact date is unknown."
+
+sources:
+  - "Royal Museums Greenwich, How did Oliver Cromwell die? (died 3 Sep 1658; body later dug up and executed): https://www.rmg.co.uk/discover/explore/how-did-oliver-cromwell-die ; Wikipedia, Oliver Cromwell (Restoration, exhumation January 1661, execution 30 Jan 1661, head on Westminster Hall until at least 1684, buried at Sidney Sussex 1960): https://en.wikipedia.org/wiki/Oliver_Cromwell"
+  - "Cromwell Association, Cromwell's Body (Parliament's order autumn 1660; Tyburn on the anniversary of Charles I's execution; Ireton and Bradshaw; unmarked pit): https://www.olivercromwell.org/wordpress/cromwells-body/ ; The Spectator, 'The Strange Tale of Cromwell's Head', 24 Mar 1990 (Tyburn, Westminster Hall, 1960 burial, plaque text): https://archive.spectator.co.uk/article/24th-march-1990/19/the-strange-tale-of-cromwells-head"
+  - "Fitzwilliam Museum, Death Mask of Oliver Cromwell (hanged 30 Jan 1661, head on pole after 1684, buried 1960): https://fitzmuseum.cam.ac.uk/explore-our-collection/highlights/M2-1912 ; Mental Floss, The Strange Saga of Oliver Cromwell's Head, 26 Jul 2019 (20-foot pole, hanged until about four, sentry tradition, 1934 study, 1960 burial): https://www.mentalfloss.com/article/585591/oliver-cromwells-head-history"
+  - "Wikipedia, Sidney Sussex College (head interred 1960 in a secret location near the antechapel): https://en.wikipedia.org/wiki/Sidney_Sussex_College,_Cambridge ; We Dig Skulls, What Happened to Oliver Cromwell's Head? (identity rests on measurements, not DNA): https://wedigskulls.com/stories/oliver-cromwell-head/ ; Pearson & Morant, Biometrika 26(3), 1934: https://academic.oup.com/biomet/article-abstract/26/3/1/184825"
+  - "GÖRSEL img/arka.jpg — 'UNESCO-listed Westminster Hall and the clocktower of 'Big Ben' - geograph.org.uk - 7814006.jpg', Nigel Thompson (2023), CC BY-SA 2.0 (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:UNESCO-listed_Westminster_Hall_and_the_clocktower_of_%27Big_Ben%27_-_geograph.org.uk_-_7814006.jpg . Değişiklik: 700x700 kare kırpım, 1080'e büyütme, renk 1,35, parlaklık 0,82, blur 3,0"
+  - "GÖRSEL img/ev_1.jpg — Rijksmuseum RP-P-1938-968, 'Lijk van Oliver Cromwell postuum geëxecuteerd en aan de galg gehangen op 30 januari 1661' (baskı 1692-1714), CC0 (Commons şablonu CC-zero; müze kaydı: https://www.rijksmuseum.nl/en/collection/RP-P-1938-968). Değişiklik: 1090x824 kırpım -> 1080x816, autocontrast"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Cromwell Head burial plaque.jpg', Doctorpete at English Wikipedia (2006), {{PD-user-en|Doctorpete}}: https://commons.wikimedia.org/wiki/File:Cromwell_Head_burial_plaque.jpg . Değişiklik: 821x583 -> 1080x767 (1,32x), hafif keskinleştirme. Levha metni (Spectator 1990 ile aynı): 'Near to this place was buried on 25 March 1960 the head of OLIVER CROMWELL...'"
