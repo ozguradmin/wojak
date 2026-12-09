@@ -427,6 +427,10 @@
   "faces": "right",
   "file": "episodes/en-great-moon-hoax/chars/a_cok_terli.png"
  },
+ "3f9b7becf4651baf46569a3222ba263420e129df": {
+  "faces": "right",
+  "file": "episodes/kanlidivane-aslan-cukuru/chars/mahkum_sok.png"
+ },
  "40081263f97de04399895fc47a4092df0645b70b": {
   "faces": "left",
   "file": "episodes/cevri-kalfa-1808/chars/mahmud_sakin.png"
@@ -727,6 +731,10 @@
   "faces": "right",
   "file": "episodes/manisa-aglayan-kaya/chars/gezgin_sok.png"
  },
+ "68f4ecf2a5c3c5e42e48e322b0a55f8920ac8de1": {
+  "faces": "right",
+  "file": "episodes/kanlidivane-aslan-cukuru/chars/muhafiz_sakin.png"
+ },
  "6973d2c0f4c37747e15e339aa05b32cee732cc5e": {
   "faces": "right",
   "file": "episodes/en-great-moon-hoax/chars/a_sakin.png"
@@ -890,6 +898,10 @@
  "7acf9a9259bbb57dd483b30ceea719addd059dc1": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/tek_gozyasi.png"
+ },
+ "7b0675e520de1996be7dd054dd97c4dc9c4a2659": {
+  "faces": "right",
+  "file": "episodes/kanlidivane-aslan-cukuru/chars/mahkum_sakin.png"
  },
  "7b2d999ea814c9c272f35c0821385c05dec6c1c4": {
   "faces": "right",
