@@ -1,0 +1,120 @@
+# topkapi-kafes-1640 — Şubat 1640, Topkapı Sarayı şehzadeler dairesi (halk dilinde kafes/şimşirlik).
+# Belgeli çekirdek (TDV "İbrâhim", Creasy 1878 s. 259, en.wikipedia): IV. Murad ölünce hanedanın tek erkeği İbrahim,
+# padişah olduğu haberini tuzak sanıp odasından çıkmadı; ağabeyinin cesedini görünce ikna oldu.
+# Murad'ın ölüm döşeğinde İbrahim'in öldürülmesini istediği RİVAYETTİR (TDV: doğrulanamaz) -> yalnız metinde "rivayete göre".
+# Kaçınılan belgesizler: kafeste kalış süresi, "barikat", naaşın tam yeri (kapı önü/pencere/oda), "gülümsedi".
+# İskelet A-B-A-B-A: A İbrahim (sol) kanca "beni boğmaya geldiniz" -> B ağa "padişah sizsiniz" -> A "ağabeyim üç kardeşimi
+# öldürttü" (tohum) -> B "naaşını görün" -> A aynı kutu şok: "o öldüyse ben mi padişahım" -> kanıt 1 Kapıdağlı serisi
+# portresi, son kare de Jode gravürü alt yazısı (HIBRAIM IMPERATOR TVRCARVM = Türklerin imparatoru İbrahim).
+# "VLTIMVS DOMVS OTTOMANNICAE" = "Osmanlı hanesinin en sonuncusu"; neyi kastettiği belgeli değil (seri numaralaması
+# olabilir), "hayatta kalan son erkek" diye YORUMLANMAZ (takipçi hakem tur 2 MUST).
+# Arka plan Harem'deki Veliaht Dairesi (Çifte Kasırlar); metinde "İbrahim'in odası" diye iddia edilmez.
+
+id: topkapi-kafes-1640
+title: "Topkapı'da padişah olduğunu duyunca kapıyı açmayan şehzade"
+
+# Sıra (el kitabı §6): önceki tr bölümü (kanlidivane-aslan-cukuru) gizem çaldı -> klasik
+music: klasik
+
+scenes:
+  # 1) KANCA — A İbrahim (sol): ölüm korkusu, bağlamsız anlaşılır
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/ibrahim_sakin.png, side: left, height: 0.50}
+    text: "Kapıyı açmam, beni\nboğmaya geldiniz"
+
+  # 2) B saray ağası (sağ): imkânsız haber
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/aga_sakin.png, side: right, height: 0.50}
+    text: "Şehzadem, ağabeyiniz\nöldü, padişah sizsiniz"
+
+  # 3) A: tohum (ağabey üç kardeşi öldürttü -> geriye kim kaldı)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/ibrahim_sakin.png, side: left, height: 0.50}
+    text: "Yalan, ağabeyim\nüç kardeşimi de öldürttü"
+
+  # 4) B: cesedi görmesi (TDV, Creasy)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/aga_sakin.png, side: right, height: 0.50}
+    text: "Gelin, naaşını kendi\ngözünüzle görün"
+
+  # 5) TERS KÖŞE — A, aynı kutu, şok yüz: ölüm korkusuyla beklerken padişah olduğunu kavrar (tur 2: takipçi önerisi)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/ibrahim_sok.png, side: left, height: 0.50}
+    text: "Bekle, o öldüyse\nben mi padişahım"
+
+  # kanıt 1: Kapıdağlı serisi portre (SULTAN IBRAHIM KHAN); son kare: de Jode gravürü alt yazısı "HIBRAIM IMPERATOR TVRCARVM" (cevap: padişah oldu)
+  # tur 1: Creasy 1878 s. 259 son karesi telefonda okunmadığı için çıkarıldı (iki hakem MUST); yalnız kaynak
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_1.jpg]
+  - type: evidence
+    duration: 2.0
+    images: [img/kanit_2.jpg]
+
+cover_scene: 1
+cover_at: 1.0
+
+caption: |
+  Topkapı'da padişah olduğunu duyunca kapıyı açmayan şehzade
+  Olayın tamamı sabit yorumda 👇
+hashtags: [osmanlı, topkapısarayı, tarih]
+
+pinned_comment: |
+  IV. Murad'ın ölümü ve İbrahim'in tahta çıkışı, 1640 yılında İstanbul'da Topkapı Sarayı'nda yaşanan ve tahta çıkacağını duyan şehzadenin bunu tuzak sanıp odasından çıkmak istememesiyle anılan bir olaydır.
+
+  IV. Murad, saltanatı sırasında kardeşleri Bayezid, Süleyman ve Kasım'ı öldürtmüştü. Şehzadeler dairesinde, halk dilindeki adıyla kafeste tutulan en küçük kardeş İbrahim, yıllarını ölüm korkusuyla geçirdi. IV. Murad 8 Şubat 1640'ta öldüğünde İbrahim, Osmanlı hanedanının hayatta kalan tek erkek üyesiydi.
+
+  Anlatılana göre saraylılar ona padişah olduğunu bildirmeye geldiğinde İbrahim bunu ağabeyinin bir hilesi sandı ve odasından çıkmak istemedi. Annesi Kösem Sultan'ın sözleri de yetmedi; ancak ağabeyinin cesedini görünce ikna oldu ve 9 Şubat 1640'ta biat aldı. Rivayete göre IV. Murad ölüm döşeğinde İbrahim'in öldürülmesini istemiş, Kösem Sultan engel olmuştu; TDV İslâm Ansiklopedisi bu rivayeti doğrulanamaz bulur.
+
+  İbrahim 8 Ağustos 1648'de tahttan indirildi, 18 Ağustos 1648'de boğdurularak öldürüldü; Ayasofya'daki I. Mustafa Türbesi'nde yatıyor.
+
+  İlk kanıt, Kapıdağlı Konstantin'in 1800'lerin başındaki padişah serisindendir; yüz hayal ürünüdür. Son kare, Pieter de Jode'nin yayımladığı 17. yüzyıl gravürünün Latince alt yazısıdır: "Türklerin imparatoru Hibraim, Osmanlı hanesinin sonuncusu"; gravürcünün "sonuncusu" ile neyi kastettiği belgeli değil. Videodaki konuşmalar canlandırmadır.
+
+  Sence İbrahim'in korkusu yersiz miydi, yoksa o sarayda yerinde bir korku mu?
+
+credits: "Topkapı Apartments of the Crown Prince in 2017 01 2124 (Dosseman, 2017, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; kırpıldı, gama ve renk ayarlandı, bulanıklaştırıldı), Wikimedia Commons; Ibrahim I (Kapıdağlı serisi, kamu malı; kırpıldı), Wikimedia Commons; Sultan İbrahim, 17. yüzyıl gravürü (Pieter de Jode II, yayımcı; Rijksmuseum, CC0; kırpıldı, alta kâğıt payı eklendi), Wikimedia Commons"
+ai_generated: false
+
+ek_maddeler:
+  - "**Video bir canlandırmadır:** saray ağası kurgu bir karakterdir, ekrandaki sözler alıntı değildir. Belgeli olan: IV. Murad'ın üç kardeşini öldürtmesi, İbrahim'in hanedanın tek erkeği olması, haberi tuzak sanıp odasından çıkmaması ve ağabeyinin cesedini görünce ikna olması (TDV, Creasy 1878)."
+  - "Arka plan Topkapı Harem'deki Veliaht Dairesi'dir (Çifte Kasırlar); İbrahim'in tutulduğu oda olduğu belgeli değil, yorumda 'burası onun odası' deme."
+  - "Yorumlarda 'Murad ölürken İbrahim'i öldürtmek istedi' gelirse: bu bir rivayettir, TDV doğrulanamaz bulur; Solakzâde ise Murad'ın İbrahim'e vasiyet edip helalleştiğini yazar. 'Kafeste 22 yıl kaldı' gelirse: kaynaklar 2 ile 23 yıl arasında farklı süreler verir."
+  - "Yorumlarda 'Deli İbrahim' alayı gelirse destekleme: bazı tarihçiler lakabın muhaliflerince yayıldığını yazar."
+  - "İlk yorum önerisi: \"Sizce kafes sistemi kardeş katlinden daha mı insaniydi?\""
+  - "Kanıtlar gerçek eserlerdir: Kapıdağlı serisi portre (kamu malı) ve Rijksmuseum'daki 17. yy. gravürü (CC0). Gravür alt yazısındaki 'VLTIMVS DOMVS OTTOMANNICAE' (Osmanlı hanesinin sonuncusu) ile neyin kastedildiği belgeli değil; İbrahim son padişah değildir, yorumda bu karışırsa düzelt. Kapıdağlı portresindeki yüz hayal ürünüdür (seri 1800'lerin başı)."
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+
+sources:
+  - "SERT FİLTRE: 1640-1648 olayları; yaşayan özel kişi, son 10 yılda ölen, çocuk, süren dava yok (araştırmacı raporu /tmp/arastirma/topkapi-kafes-olgu.md)."
+  - "IV. Murad'ın ölümü 8 Şubat 1640, öldürttüğü kardeşler: TDV 'MURAD IV': https://islamansiklopedisi.org.tr/murad-iv ; en.wikipedia 'Murad IV': https://en.wikipedia.org/wiki/Murad_IV"
+  - "İbrahim: doğum 1615, biat 9 Şubat 1640, hanedanın tek erkek vârisi, haberi tertip sanıp odasından çıkmak istememesi, cesedi gördükten sonra ikna olması, ölüm emri rivayetinin 'kesin olarak doğrulanamayan' oluşu, Solakzâde'nin karşı anlatısı: TDV 'İBRÂHİM' (Feridun Emecen): https://islamansiklopedisi.org.tr/ibrahim--padisah ; Britannica 'Ibrahim': https://www.britannica.com/biography/Ibrahim-Ottoman-sultan ; en.wikipedia 'Ibrahim of the Ottoman Empire': https://en.wikipedia.org/wiki/Ibrahim_of_the_Ottoman_Empire"
+  - "Kapıyı sürgülemesi, cellat sanması, 'sole surviving representative in male descent', naaşın gösterilmesi: Edward S. Creasy, History of the Ottoman Turks, New York: Henry Holt, 1878, s. 259: https://archive.org/details/historyofottoman01crea (sayfa görüntüsü: https://archive.org/download/historyofottoman01crea/page/n280_w2000.jpg)"
+  - "Kösem Sultan'ın cesedi gösterttiği: en.wikipedia 'Kösem Sultan': https://en.wikipedia.org/wiki/K%C3%B6sem_Sultan ; Daily Sabah, 21.01.2022: https://www.dailysabah.com/arts/portrait/mighty-sovereigns-of-the-ottoman-throne-sultan-ibrahim"
+  - "Tahttan indirilme 8 Ağustos 1648, öldürülme 18 Ağustos 1648, I. Mustafa Türbesi: TDV 'İBRÂHİM TÜRBESİ': https://islamansiklopedisi.org.tr/ibrahim-turbesi ; Britannica (died Aug. 18, 1648)"
+  - "Şehzadeler Dairesi = halk dilinde kafes/şimşirlik: TTK Osmanlı Tarih Deyimleri sözlüğü: https://sozluk.ttk.gov.tr/detay/4961 ; TDV 'ŞİMŞİRLİK': https://islamansiklopedisi.org.tr/simsirlik"
+  - "GÖRSEL img/arka.jpg — 'Topkapı Apartments of the Crown Prince in 2017 01 2124.jpg', Dosseman, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_Apartments_of_the_Crown_Prince_in_2017_01_2124.jpg. Değişiklik: 1280 px kopyadan kare kırpım (0,0,852,852; sağdaki patlak pencereler dışarıda), gama 0,68, renk 1,6; render bulanıklığı 2,2 (gorsel.py)"
+  - "GÖRSEL img/kanit_1.jpg — 'Ibrahim I.jpg', Kapıdağlı serisi (Category:Kapıdağlı series), {{PD-art}}: https://commons.wikimedia.org/wiki/File:Ibrahim_I.jpg. Değişiklik: 960 px kopyadan kırpım (0,120,960,847), 1080x816'ya ölçek"
+  - "GÖRSEL img/kanit_2.jpg (son kare) — 'Sultan İbrahim, 17. yüzyıl gravürü.jpg', Pieter de Jode II (yayımcı), Rijksmuseum RP-P-1905-4810, CC0: https://commons.wikimedia.org/wiki/File:Sultan_%C4%B0brahim,_17._y%C3%BCzy%C4%B1l_grav%C3%BCr%C3%BC.jpg. Değişiklik: 1920 px kopyadan alt kısım kırpımı (335,1529,1575,2434; eller, gürz, Latince alt yazı), 0,871 ölçek, alta alt yazı satırları arasındaki kâğıttan 28 px pay"
+  - "Kaynak (videoda değil): Creasy 1878 s. 259 sayfa görüntüsü Internet Archive historyofottoman01crea n280 (kamu malı); tur 1'de son kareydi, okunmadığı için çıkarıldı"
+  - "KARAKTERLER: chars/ibrahim_sakin.png ve ibrahim_sok.png = hezarfen-galata-ucusu/chars/hezarfen_emin ve hezarfen_sok (kanal kiti); chars/aga_sakin.png = hosap-kalesi-usta/chars/bey_sakin"
