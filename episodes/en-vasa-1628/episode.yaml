@@ -1,0 +1,108 @@
+# Vasa savas gemisi, 10 Agustos 1628, Stockholm; istikrar testi uc kosudan sonra durduruldu, gemi yine de sefere cikti. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/vasa-olgu.md (Wikipedia Vasa (ship), Vasamuseet Disaster/Inquest/Salvage, Britannica, Smithsonian 2017, Fairley PDF).
+# CANLANDIRMA: A = amiral rolu, B = kaptan rolu; replikler belgeli soz degildir, gercek kisi temsil edilmez (isim ekranda yok).
+# Videoda KESIN: 30 adam / uc kosu / test yalpa yuzunden durduruldu (Wikipedia + Britannica + VM-INQ + Fairley); kral savasta ve gemide degildi, sefer icin baski (Wikipedia + VM-INQ);
+#   10 Agustos 1628 seferi, kiyiya yakin batis, 1961 kaldirma (Vasamuseet + Britannica + Wikipedia).
+# Videoda YOK / hikayede 'reportedly': Fleming'in 'kral evde olsaydi' sozu (VM-INQ tirnakli, Wikipedia parafraz); kayip sayisi 'around 30' (30-50 araligi var, FAQ).
+# Dislanan: '20 dakikada battı', '50 kisi', kralin testi izledigi (yanlis), gemiye sonradan ikinci guverte (kanitsiz), konsey mektubu tarihi, test tarihi.
+# Kisi kontrolu: tum kisiler 1628'de yasamis tarihi kisiler; yasayan ozel kisi, cocuk, suren dava yok.
+# Karakterler: A (sol) = wojakland 'Captain Morgan Wojak' (17. yy. dalgali sac, yaka; dosya saga bakar). B (sag) = wojakland 'Spanish Nobleman Wojak' (en-cromwell-posthumous'tan b_sakin/b_sok; dosya sola bakar).
+# Arka plan: Vasa'nin kendi dumen/merdiven bolumu (Vasamuseet), metal merdiven ve spot isiklar kirpimla atildi.
+id: en-vasa-1628
+kanal: en  # Wojak Past Files
+title: "Sweden's Vasa sailed anyway after a failed stability test"
+
+music: kanal
+
+scenes:
+  # 1) KANCA — A (sol), amiral rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Will the Vasa tip if\nthirty men run across?"
+
+  # 2) B (sag, kaptan rolu): uyari
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Three runs and she's\nrolling badly"
+
+  # 3) A: gecistirme
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Sail anyway,\nthe king is waiting"
+
+  - type: card
+    duration: 1.5
+    text: "A while later"
+
+  # 5) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 3.0
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, why is she\nsinking already?"
+
+  # 6) KANIT 1 — kic aynalik, kraliyet arması
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — Vasa tam gorunum
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Sweden's Vasa sailed anyway after a failed stability test
+  The full story is in the pinned comment 👇
+
+hashtags: [history, vasa, sweden]
+
+pinned_comment: |
+  The Vasa was a Swedish warship that sank on her maiden voyage in Stockholm on 10 August 1628, about a kilometre from the dock.
+
+  King Gustavus Adolphus, who was away at war, had ordered a ship with two full decks of cannons, 64 in all, and he kept pressing for her to be ready. Earlier that summer, her captain, Söfring Hansson, arranged a stability test with Vice Admiral Klas Fleming watching. Thirty men ran from side to side across the deck. After about three runs she rolled so badly that the test was stopped, for fear she would capsize. Reportedly, Fleming said he wished the king were at home.
+
+  The Vasa sailed anyway. With her lower cannon ports open for a salute, a gust of wind heeled her over and water poured in. She went down within minutes, in front of a crowd, in about 32 metres of water. Around 30 people lost their lives, according to most accounts.
+
+  An inquest was held in September. The captain was questioned, the builders defended the design the king had approved, and in the end nobody was officially punished.
+
+  She lay on the seabed for 333 years. She was raised on 24 April 1961 and today stands remarkably well preserved in the Vasa Museum in Stockholm.
+
+  The characters and dialogue are imagined; nobody is recorded saying "sail anyway".
+
+  Who should have stopped her: the captain, the builders, or the king who kept pushing?
+
+credits: "Whipstaff in steerage compartment Vasa (Anneli Karlsson / Vasamuseet, 2022, CC BY 4.0 creativecommons.org/licenses/by/4.0), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Whipstaff_in_steerage_compartment_Vasa.jpg (cropped, colors adjusted, blurred); Vasa stern (Richardmaackphotography, 2009, CC BY 4.0 creativecommons.org/licenses/by/4.0), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Sweden,_Stockholm,_Djurg%C3%A5rden_Island,_Vasa_Museum,_Vasa_(1628),_Stern_150628-61.jpg (cropped); Vasa hull (Richardmaackphotography, 2009, CC BY 4.0 creativecommons.org/licenses/by/4.0), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Sweden,_Stockholm,_Djurg%C3%A5rden_Island,_Vasa_Museum,_Vasa_(1628)_150628-55.jpg (cropped, resized)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (an admiral and a captain); the dialogue is invented and is not a documented quote. Documented: a stability test with thirty men running side to side was stopped after about three runs (Wikipedia, Britannica, Vasa Museum, Fairley); the Vasa sank on 10 August 1628 about a kilometre from the dock; nobody was officially punished (Vasa Museum, Wikipedia, Britannica); she was raised on 24 April 1961 (Vasa Museum, Wikipedia)."
+  - "**Left out on purpose:** the 20-minute sinking time and the 50-victim figure (sources disagree), the date of the test, the date of the Council's letter, and any claim that the king watched the test (he did not). Fleming's remark appears in the text only as 'reportedly'."
+  - "No real person is named on screen. Character B is a generic nobleman wojak, reused from an earlier episode."
+  - "Suggested first comment: 'Actually it was the design, not the test.' Answer: yes, she was top-heavy and under-ballasted; the test showed it and she sailed anyway."
+
+sources:
+  - "Wikipedia, Vasa (ship) (stability test, thirty men, three runs, Fleming feared capsize, 64 guns, 10 Aug 1628, ~1,300 m, 32 m, ~30 lost, inquest 5 Sep, nobody punished, raised 1961): https://en.wikipedia.org/wiki/Vasa_(ship) ; Vasa Museum, The Inquest (test, Fleming's remark per master's testimony, pressure from the king, no one punished): https://www.vasamuseet.se/en/explore/vasa-history/inquest"
+  - "Vasa Museum, The Disaster (10 Aug 1628 a Sunday, four sails, gunports open for salute, sank within minutes, 32 m): https://www.vasamuseet.se/en/explore/vasa-history/disaster ; Encyclopaedia Britannica, Vasa (trial of 30 men, about 1,130 m, ~30 of 150 aboard lost, nobody blamed): https://www.britannica.com/topic/Vasa-warship"
+  - "Vasa Museum, The Salvage (raised Monday 24 April 1961, 333 years): https://www.vasamuseet.se/en/explore/vasa-history/salvage ; Vasa Museum FAQ (30-50 lost, 150-200 aboard): https://faq.vasamuseet.se/category/45/article/1282?lang=en ; Fairley, Why the Vasa Sank (three traversals): https://faculty.up.edu/lulay/failure/vasacasestudy.pdf"
+  - "GÖRSEL img/arka.jpg — 'Whipstaff in steerage compartment Vasa.jpg', Anneli Karlsson / Vasamuseet (2022), CC BY 4.0 (ham sayfa kontrol edildi): https://commons.wikimedia.org/wiki/File:Whipstaff_in_steerage_compartment_Vasa.jpg . Degisiklik: 850x850 kirpim, 1080'e buyutme, renk 0,62, parlaklik 1,6, blur 3,0"
+  - "GÖRSEL img/ev_1.jpg — 'Sweden, Stockholm, Djurgården Island, Vasa Museum, Vasa (1628), Stern 150628-61.jpg', Richardmaackphotography (2009), CC BY 4.0: https://commons.wikimedia.org/wiki/File:Sweden,_Stockholm,_Djurg%C3%A5rden_Island,_Vasa_Museum,_Vasa_(1628),_Stern_150628-61.jpg . Degisiklik: 1280x967 kirpim, 1080x816"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Sweden, Stockholm, Djurgården Island, Vasa Museum, Vasa (1628) 150628-55.jpg', Richardmaackphotography (2009), CC BY 4.0: https://commons.wikimedia.org/wiki/File:Sweden,_Stockholm,_Djurg%C3%A5rden_Island,_Vasa_Museum,_Vasa_(1628)_150628-55.jpg . Degisiklik: 1130x853 kirpim, 1080x815"
