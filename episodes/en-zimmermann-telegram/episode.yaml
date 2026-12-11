@@ -1,0 +1,108 @@
+# Zimmermann Telegram, 16 Ocak 1917 (Berlin -> Meksika); Zimmermann 3 Mart 1917'de basin toplantisinda inkar etmedi. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular-zimmermann.md (NARA, archives.gov Prologue 2016, CFR 2026, today-in-wwi/Tuchman, history.com, theworldwar.org, firstworldwar.com).
+# CANLANDIRMA: A = Dışişleri yetkilisi rolü, B = yardımcı rolü; replikler belgeli söz değildir, gerçek kişi ekranda adlandırılmaz.
+# Videoda KESIN: telgraf Meksika'ya ittifak + "lost territory in Texas, New Mexico, and Arizona" (NARA); İngiliz kriptologlar çözdü (NARA, Room 40); 1 Mart 1917 basında yayın (NARA, history.com);
+#   3 Mart'ta Zimmermann'ın inkar etmemesi ("I cannot deny it. It is true." CFR + Tuchman/today-in-wwi). Son kare: NYT 4 Mart 1917 ilk sayfa, "ZIMMERMANN DEFENDS ACT / Says Overtures to Mexico Were Justified as a Measure of Defense" sütunu (manşetin sol yarısı kırpımda: "BERLIN ADMITS WAR PLANS", satır sonları sağda kesik).
+# Hikayede 'reportedly' / kaçınılan: Reichstag günü (29/30 Mart -> late March), basın toplantısı günü (3 Mart çoğunluk), "Mr H = Hohler" (çıkarıldı), Zimmermann'ın sözünün Hearst muhabirine söylendiği ayrıntısı (çıkarıldı).
+# Kişi kontrolü: Zimmermann 1940, Carranza 1920, Tillman 1918'de öldü; yaşayan özel kişi, çocuk, süren dava yok.
+# Karakterler: A (sol) = en-abbott-golf-1900/b_sakin (gri sacli, biyikli, papyonlu; dosya sola bakar degil: kayitli). B (sag) = en-nobel-hitler/a_sakin + a_sok (kel, siyah ceket, papyon; ters kose yuzu hazir).
+# Arka plan: 'Berlin Unter den Linden um 1900' (Library of Congress photochrom, kamu malı); 1917'ye yakin donem Berlin gorunumu, olayin kendi yeri degil (Wilhelmstrasse/Dışişleri fotografi bulunamadi).
+id: en-zimmermann-telegram
+kanal: en  # Wojak Past Files
+title: "The Zimmermann Telegram: Germany offered Mexico Texas"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), Almanya dışişleri yetkilisi rolü
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Offer Mexico Texas\nif it fights alongside Germany"
+
+  # 2) B (sağ): uyarı
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "And if the British\nintercept it?"
+
+  # 3) A: geçiştirme (dramatik ironi: Room 40 şifreyi zaten çözüyordu)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "They can't crack\nour code"
+
+  - type: card
+    duration: 1.5
+    text: "Weeks later"
+
+  # 5) TERS KÖŞE — B, aynı kutu, yüz varyantı
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, it leaked and\nyou confirmed it?"
+
+  # 6) KANIT 1 — NARA, telgraf
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — NYT 4 Mart 1917
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The Zimmermann Telegram: Germany offered Mexico Texas
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww1, zimmermanntelegram]
+
+pinned_comment: |
+  The Zimmermann Telegram was a secret message sent by Germany's Foreign Secretary, Arthur Zimmermann, on 16 January 1917, during the First World War.
+
+  Germany was about to resume unrestricted submarine warfare, which could bring the United States into the war. The telegram, sent via the German embassy in Washington to Mexico City, proposed that if that happened, Mexico would join Germany and get help to "reconquer the lost territory in Texas, New Mexico, and Arizona".
+
+  British codebreakers in the Admiralty's Room 40 intercepted and decoded it, and Britain gave it to the American ambassador on 23 February. Newspapers published it on 1 March. Some Americans, including senators, called it a British forgery.
+
+  Then Zimmermann settled the argument. At a press conference in Berlin on 3 March (and again in the Reichstag in late March), he was asked whether he was seeking an alliance with Mexico. According to the Council on Foreign Relations, he answered: "I cannot deny it. It is true."
+
+  The United States declared war on Germany on 6 April. Mexico's president, Venustiano Carranza, formally declined the offer on 14 April. The telegram alone did not force America into the war, but it became a turning point in the debate.
+
+  The characters and dialogue are imagined; nobody is recorded saying these lines.
+
+  Would America have joined the war without it?
+
+credits: "Berlin Unter den Linden um 1900 (Library of Congress photochrom, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Berlin_Unter_den_Linden_um_1900.jpg (cropped, colors adjusted, blurred; Berlin c. 1900); Zimmermann Telegram as Received by the German Ambassador to Mexico (U.S. National Archives, NARA 302025, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Zimmermann_Telegram_as_Received_by_the_German_Ambassador_to_Mexico_-_NARA_-_302025.jpg (cropped); The New York Times, 4 March 1917, page 1 (published in the United States in 1917, public domain), scan via Internet Archive https://archive.org/details/per_new-york-times-magazine_the-new-york-times_1917-03-04_66_21589 (cropped)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a Foreign Office official and an aide); the dialogue is invented and is not a documented quote. Documented: the telegram of 16 January 1917 proposed an alliance with Mexico and 'reconquer the lost territory in Texas, New Mexico, and Arizona' (NARA); Room 40 decoded it (NARA, NSA); it was published on 1 March 1917 (NARA, History.com); on 3 March Zimmermann did not deny it, answering 'I cannot deny it. It is true.' (CFR; Tuchman via today-in-wwi)."
+  - "**Left out on purpose:** the exact date of the Reichstag speech (29 or 30 March in sources), the identity of the British agent in Mexico ('Mr H'), and which reporter asked the question. The code in the second line is invented; the fact behind it (Room 40 had broken German diplomatic codes) is documented."
+  - "The background is a Berlin street from around 1900 (the Foreign Office building was not found in free-licence photos); the final frame is the front page of The New York Times, 4 March 1917 (real scan, cropped)."
+  - "Suggested first comment: 'It was a British forgery.' Answer: Zimmermann himself confirmed it on 3 March and again in the Reichstag."
+
+sources:
+  - "NARA, Zimmermann Telegram (16 Jan 1917, Mexico offer, 'reconquer the lost territory in Texas, New Mexico, and Arizona', published 1 March, Balfour gave it to Ambassador Page 23 Feb, Page to Wilson 24 Feb): https://www.archives.gov/milestone-documents/zimmermann-telegram ; NARA Prologue, Winter 2016 (Room 40, telegraph office copy, Carranza rejects): https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram"
+  - "Council on Foreign Relations, 1 Mar 2026 (published 1 March; press conference 3 March, 'I cannot deny it. It is true.'): https://www.cfr.org/articles/remembering-the-zimmermann-telegram-and-the-u-s-entry-into-world-war-i ; today-in-wwi, 'Zimmermann Admits to His Telegram', 3 Mar 2017 (after Tuchman): https://today-in-wwi.tumblr.com"
+  - "History.com, The Secret History of the Zimmermann Telegram (published 1 March, forgery claims by isolationists): https://www.history.com/articles/zimmermann-telegram-world-war-i ; National WWI Museum, Zimmermann Telegram (Reichstag speech 29 March): https://www.theworldwar.org/learn/about-wwi/zimmermann-telegram"
+  - "Friedman & Mendelsohn, The Zimmermann Telegram of January 16, 1917 (NSA; Congressional Record: senators Tillman and Smith call it a forgery): https://archive.org/stream/41766889080599/41766889080599_djvu.txt ; Teaching American History (Carranza 14 April): https://teachingamericanhistory.org ; Constitution Center, 26 Feb 2024 (war declared 6 April, 'turning point'): https://constitutioncenter.org"
+  - "GÖRSEL img/arka.jpg — 'Berlin Unter den Linden um 1900.jpg', Detroit Publishing Co. / Library of Congress photochrom (c. 1890-1905), kamu malı: https://commons.wikimedia.org/wiki/File:Berlin_Unter_den_Linden_um_1900.jpg . Değişiklik: 1133x1133 kırpım, 1080'e küçültme, renk x1.8, parlaklık 0,8, blur 2,4"
+  - "GÖRSEL img/ev_1.jpg — 'Zimmermann Telegram as Received by the German Ambassador to Mexico - NARA - 302025.jpg', NARA, PD-USGov: https://commons.wikimedia.org/wiki/File:Zimmermann_Telegram_as_Received_by_the_German_Ambassador_to_Mexico_-_NARA_-_302025.jpg . Değişiklik: üst yarı kırpım 1920x960 -> 1080x540"
+  - "GÖRSEL img/ev_2.jpg (son kare) — The New York Times, 4 March 1917, p. 1 (Vol. LXVI No. 21,589), ABD'de 1917 yayını, kamu malı; Internet Archive taraması: https://archive.org/details/per_new-york-times-magazine_the-new-york-times_1917-03-04_66_21589 . Değişiklik: manşetin sol parçası (BERLIN ADMITS WAR PLANS) + 'ZIMMERMANN DEFENDS ACT' sütunu, kırpım 1345x697 -> 1080x560"
