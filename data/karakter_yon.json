@@ -583,6 +583,10 @@
   "faces": "right",
   "file": "episodes/en-great-moon-hoax/chars/a_agliyor.png"
  },
+ "5216f8408669a46e362800ea60ae802342e9d6ef": {
+  "faces": "left",
+  "file": "episodes/karadeniz-deli-bal/chars/asker_sok.png"
+ },
  "525c23433cd866335d43c9325f77eef4c5c8f840": {
   "faces": "right",
   "file": "episodes/en-boston-molasses-flood/chars/a_sakin.png"
@@ -678,6 +682,10 @@
  "5ce765377dbe4d49a0699b9154904165a66b1689": {
   "faces": "right",
   "file": "episodes/en-roosevelt-bullet-speech/chars/b_sakin.png"
+ },
+ "5db077f5bed5be4c375c9f9ebcdef5fcafde5fb9": {
+  "faces": "right",
+  "file": "episodes/karadeniz-deli-bal/chars/yuzbasi_sakin.png"
  },
  "5e1594f36df48eae7e34a859420ec74af0d15ecb": {
   "faces": "right",
@@ -802,6 +810,10 @@
  "6dad2cf3344f5fab652d7901b1c3e26f42f163e2": {
   "faces": "right",
   "file": "episodes/hipodrom-nika-532/chars/isyanci_sok.png"
+ },
+ "6ded23a6085f1cb25f8dd48dd416750de1fe8416": {
+  "faces": "left",
+  "file": "episodes/karadeniz-deli-bal/chars/asker_sakin.png"
  },
  "6f8ccdfb81a40c4cf6405b35392571e584766452": {
   "faces": "right",

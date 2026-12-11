@@ -1,0 +1,111 @@
+# karadeniz-deli-bal — Doğu Karadeniz'in iç dağları, MÖ 65 civarı: deli bal tuzağı (Strabon, Geographika 12.3.18).
+# Strabon'a göre Heptakometai (Yedi Köy halkı), dağlık bölgeden geçen Pompeius'un ordusunun yollarına çılgın baldan
+# karıştırılmış kaplar koydu; askerler içip aklını yitirince saldırıp üç bölüğü (three maniples) kolayca yok etti.
+# Olay tek antik kaynağa (Strabon) dayanır: metinde "Strabon'a göre". Tarih Strabon'da yok: "MÖ 65 civarında" (67-65).
+# İskelet C2fa (dramatik ironi): A asker yola bırakılmış bal kaplarını görür (kanca + tohum "bırakmışlar") -> B uyarır ->
+# A geçiştirir ("herkes içiyor") -> kart -> A aynı kutuda şok: "herkes yerde, köylüler neden koşuyor?" -> kanıt 1 orman gülü
+# (neden), son kare Strabon'un 1928 İngilizce çevirisindeki satırlar (cevap: bırakılan kaplar, içen askerler, saldırı).
+# Karakterler kurgu; uyarı ve geçiştirme Strabon'da yok (canlandırma notu ek_maddeler'de).
+
+id: karadeniz-deli-bal
+title: "Karadeniz'de Roma ordusunun yoluna bırakılan deli bal"
+
+# Sıra (el kitabı §6): önceki tr bölümü (topkapi-kafes-1640) klasik çaldı -> konuya göre: ölümle biten tuzak/facia -> kanal
+music: kanal
+
+scenes:
+  # 1) KANCA — A asker (sol): yola bırakılmış bal kapları; tohum "bırakmışlar" -> son karede "placed them in the roads"
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/asker_sakin.png, side: left, height: 0.55}
+    text: "Yüzbaşım, yola bal dolu\nkaplar bırakmışlar"
+
+  # 2) B yüzbaşı (sağ) uyarır: dağlılar düşman (Strabon: yolculara saldıran dağlılar)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/yuzbasi_sakin.png, side: right, height: 0.55}
+    text: "İçmeyin, bu dağların\nköylüleri bize düşman"
+
+  # 3) A geçiştirir (tohum "herkes içiyor" -> S4 "kimse ayakta duramıyor")
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/asker_sakin.png, side: left, height: 0.55}
+    text: "Bir şey olmaz,\nherkes içiyor"
+
+  - type: card
+    duration: 1.5
+    text: "Bir süre sonra"
+
+  # 4) TERS KÖŞE — A, aynı kutu, şok yüz: askerler yerde, dağlılar saldırıyor (Strabon: "lost their senses, they
+  #    attacked them"); takipçi hakem tur 1 MUST: pusu ekranda Türkçe söylenmeli
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/asker_sok.png, side: left, height: 0.55}
+    text: "Bekle, herkes yerde,\nköylüler neden koşuyor?"
+
+  # kanıt 1 (neden): Doğu Karadeniz'in orman gülü; son kare (cevap): Strabon 12.3.18, Loeb 1928 s. 401
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_1.jpg]
+  - type: evidence
+    duration: 2.0
+    images: [img/kanit_2.jpg]
+
+cover_scene: 1
+cover_at: 1.0
+
+caption: |
+  Karadeniz'de Roma ordusunun yoluna bırakılan deli bal
+  Olayın tamamı sabit yorumda 👇
+hashtags: [karadeniz, delibal, tarih]
+
+pinned_comment: |
+  Deli bal tuzağı, MÖ 65 civarında Doğu Karadeniz'in iç dağlarında yaşanan ve Amasyalı coğrafyacı Strabon'un kaydettiği bir pusudur. Roma komutanı Pompeius o yıllarda Pontus Kralı VI. Mithridates'in peşindeydi.
+
+  Strabon'a göre Pompeius'un ordusu Trabzon'un güneyindeki dağlık bölgeden geçerken, buranın en yabani halkı sayılan Heptakometai (Yedi Köy halkı) yollara çılgın baldan karıştırılmış kaplar koydu. Strabon tuzağı Mithridates'e değil, dağlıların kendisine bağlar. Bu bal, orman gülü çiçeklerinin nektarından gelir ve grayanotoksin adlı bir zehir taşır. Askerler karışımı içti, kısa sürede aklını yitirdi. Dağlılar o anda saldırdı ve üç manipulusu, yani yüzlerce Roma askerini, kolayca öldürdü. Olayın yılı kaynaklarda MÖ 67 ile 65 arasında değişir.
+
+  Aynı bal, yaklaşık 335 yıl önce, MÖ 400 dolaylarında Ksenofon'un On Binler ordusunu da Trabzon yakınlarında yere sermişti. Ksenofon'a göre balı yiyenlerin hiçbiri ayakta duramıyordu; ertesi gün kimse ölmemişti, üçüncü ya da dördüncü gün kalktılar. Romalılar bu kadar şanslı değildi.
+
+  Bugün Rize ve çevresinde aynı bala "deli bal" deniyor; fazla yiyenler hâlâ hastanelik oluyor.
+
+  Videonun son karesi, Strabon'un eserinin 1928'de yayımlanan İngilizce çevirisinden (H. L. Jones, s. 401) bu olayın anlatıldığı satırlardır; sayfada ad "Heptacomitae" diye yazılır. Satırların serbest Türkçesi: Heptakometai, dağlık bölgeden geçen Pompeius ordusunun üç manipulusunu kesti; çılgın baldan kaplar karıştırıp yollara koydular, askerler karışımı içip aklını yitirince üstlerine saldırıp işlerini kolayca bitirdiler.
+
+  Yol kenarında sahipsiz duran o baldan sen içer miydin?
+
+credits: "Kaçkar Mountains Forest (Muhammet Canca, 2018, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; kırpıldı, renk ayarlandı, bulanıklaştırıldı); Rhododendron ponticum - Eastern Black Sea Rhododendron, Giresun 2018-08-20 01 (Zeynel Cebeci, 2018, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; kırpıldı), Wikimedia Commons; The Geography of Strabo V, çev. H. L. Jones (Loeb, 1928), s. 401, Internet Archive (kamu malı; kırpıldı, boş kâğıt kenarı uzatıldı)"
+ai_generated: false
+
+ek_maddeler:
+  - "**Video bir canlandırmadır:** asker ve yüzbaşı kurgu karakterlerdir, ekrandaki sözler alıntı değildir; uyarı ve geçiştirme Strabon'da yoktur. Belgeli olan (Strabon, Geographika 12.3.18): Heptakometai yollara çılgın baldan karıştırılmış kaplar koydu, askerler içip aklını yitirince saldırıp üç manipulusu yok etti."
+  - "Kanıtlar: önce Giresun'da çekilmiş orman gülü (Rhododendron ponticum; Zeynel Cebeci, 2018, CC BY-SA 4.0), son kare Strabon'un 1928 Loeb İngilizce çevirisinin 401. sayfası (Internet Archive taraması, ABD'de 1928 yayını kamu malı). Son kare canlandırma değil, gerçek kitap sayfasıdır: yalnız olayın cümlesi (7 satır) kırpıldı; üstteki ve alttaki boş kâğıt kenarı aynı sayfanın boş alt kenarından uzatıldı, metne dokunulmadı."
+  - "Yorumlarda 'Mithridates kurdu bu tuzağı' gelirse: Strabon tuzağı yalnız Heptakometai'ye atfeder; Mithridates'in emri modern bir varsayımdır. 'MÖ 67' gelirse: kaynaklar 67-65 arası verir, Pompeius komutayı MÖ 66'da aldı. 'Kaç asker öldü' gelirse: Strabon sayı vermez; 'üç manipulus' yüzlerce kişi eder (manipulus 60-120; kelime kohort da okunabilir, o zaman ~1.400)."
+  - "Yorumlarda 'deli bal ilaçtır' ya da 'bir kaşık bir şey yapmaz' gelirse: tıbbi yayınlar Doğu Karadeniz'de her yıl acil servise başvuran vakaları anlatır; dozu tavsiye etme, yorumda yönlendirme yapma."
+  - "İlk yorum önerisi: \"Karadenizliler, deli balı hiç tattınız mı?\""
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+
+sources:
+  - "SERT FİLTRE: MÖ 1. yüzyıl olayı; yaşayan özel kişi, son 10 yılda ölen, çocuk, süren dava yok (araştırmacı raporu /tmp/arastirma/olgular.md). Modern deli bal vakalarında yalnız adsız tıbbi yayınlar kullanıldı; haberdeki arıcının adı hiçbir dosyada yok."
+  - "Olay (Heptakometai, üç manipulus, yollara konan çılgın bal karışımı kapları, askerlerin içip aklını yitirmesi, saldırı), Heptakometai'nin Trabzon ve Pharnakia'nın üstündeki Skydises dağlarında yaşaması: Strabon, Geographika 12.3.18, çev. H. L. Jones, Loeb V (1928), s. 400-401 (IA tarama: https://archive.org/details/geographyofstrab0005hora_l1u3); aynı metin Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0198%3Abook%3D12%3Achapter%3D3%3Asection%3D18 ve LacusCurtius: https://penelope.uchicago.edu/Thayer/e/roman/texts/strabo/12c*.html"
+  - "Tarih (MÖ 65 civarı) ve olayın Pompeius'un Mithridates seferine bağlanması: A. Mayor, Greek Fire, Poison Arrows & Scorpion Bombs (2003), 'Sweet Sabotage': https://erenow.org/ancient/greek-fire-poison-arrows-scorpion-bombs/8.php ; Wikipedia 'Mad honey': https://en.wikipedia.org/wiki/Mad_honey ; 67 diyen: Topalidis, Pontos World: https://pontosworld.com/index.php/history/sam-topalidis/633-mad-honey-of-pontos"
+  - "Pompeius-Mithridates, Lykos (MÖ 66), Kolhis: Wikipedia 'Third Mithridatic War': https://en.wikipedia.org/wiki/Third_Mithridatic_War ; Appian, Mithridatic Wars (Livius): https://www.livius.org/sources/content/appian/appian-the-mithridatic-wars/appian-the-mithridatic-wars-21/"
+  - "Manipulus büyüklüğü (120 ya da 60 kişi; kelime kohort da olabilir): Britannica 'maniple': https://www.britannica.com/topic/maniple-Roman-military ; Wikipedia 'Maniple': https://en.wikipedia.org/wiki/Maniple_(military_unit) ; Jones'un dipnotu (Loeb V s. 400)"
+  - "Ksenofon, Anabasis 4.8.20-21 (Brownson çev.): https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0202%3Abook%3D4 ; MÖ 400 dolayı Trapezus: 'A Chronology Model for Xenophon's Anabasis': https://www.researchgate.net/publication/289918350_A_Chronology_Model_for_Xenophon's_Anabasis"
+  - "Deli bal, orman gülü (Rhododendron) nektarı, grayanotoksin, Doğu Karadeniz'de bugün de vakalar: Demir ve ark. 2011, ISRN Toxicology: https://pmc.ncbi.nlm.nih.gov/articles/PMC3658790/ ; Jansen ve ark. 2012, 'Grayanotoxin Poisoning: Mad Honey Disease and Beyond': https://pmc.ncbi.nlm.nih.gov/articles/PMC3404272/ ; Am J Emerg Med 2006: https://pubmed.ncbi.nlm.nih.gov/16938599/"
+  - "Strabon'un Amasyalı olduğu: Britannica 'Strabo': https://www.britannica.com/biography/Strabo ; Wikipedia 'Strabon': https://tr.wikipedia.org/wiki/Strabon"
+  - "GÖRSEL img/arka.jpg — 'Kaçkar Mountains Forest.jpg', Muhammet Canca, 2018, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Ka%C3%A7kar_Mountains_Forest.jpg. Değişiklik: 1920 px kopyadan kare kırpım (0,380,1010,1390; sağ alttaki toprak yığını ve boru dışarıda), renk 1,12, parlaklık 1,12; render bulanıklığı 2,0"
+  - "GÖRSEL img/kanit_1.jpg — 'Rhododendron ponticum - Eastern Black Sea Rhododendron, Giresun 2018-08-20 01.jpg', Zeynel Cebeci, 2018, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Rhododendron_ponticum_-_Eastern_Black_Sea_Rhododendron,_Giresun_2018-08-20_01.jpg. Değişiklik: 1920 px kopyadan kırpım (470,260,1670,1167)"
+  - "GÖRSEL img/kanit_2.jpg (son kare) — H. L. Jones (çev.), The Geography of Strabo, c. V, Loeb Classical Library, London: Heinemann / New York: Putnam, 1928, s. 401; Internet Archive geographyofstrab0005hora_l1u3, https://archive.org/download/geographyofstrab0005hora_l1u3/page/n412_w2000.jpg. ABD'de 1928 yayını: 1 Ocak 2024'ten beri kamu malı. Değişiklik: yalnız olayın cümlesi (satır 18-24) tam satırlarla kırpıldı (30,1037,1160,1380); 542 px yüksekliğe tamamlamak için üstte ve altta aynı sayfanın boş alt kenarından (30,2045,1160,2195) kâğıt şeridi, 14 px yumuşak geçiş; metin eklenmedi; autocontrast 0,5"
+  - "KARAKTERLER: wl:no_helm_roman_soldier_wojak.png (asker; çeneden/yakadan kesildi; şok varyantı chars/uret.py'de: iri göz, kalkık kaş, alında mavi çizgiler, sakal içinde O ağız, ter damlaları), HF clayshoaf/Wojaks 5_Craig/10531 'Roman Soldier Craig' (yüzbaşı). Görsel hakem tur 1 MUST'ları üzerine değiştirildi (yüz ~140 px ve iki ayrı çizim ailesi)."
