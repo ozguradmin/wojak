@@ -1,0 +1,109 @@
+# 20 Temmuz 1944, Wolfsschanze (Rastenburg), 12:42: Stauffenberg'in cantasi; bir subay (Albay Heinz Brandt) cantayi masanin kalin ayaginin ote yanina tasidi. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/en-valkyrie-olgular.md (USHMM, wolfsschanze.pl muzesi, History.com, Time/Galante, Warfare History Network, Laryngoscope 2026, der-fuehrer.org + ibiblio radyo konusmasi, Wikipedia atif zinciri).
+# CANLANDIRMA: A = kurmay subayi rolu, B = yardimci rolu; replikler belgeli soz degildir, gercek kisi ekranda adlandirilmaz (yalniz Hitler).
+# Videoda KESIN: 20 Temmuz 1944, Wolf's Lair, canta masanin altinda Hitler'in yaninda; bir subay cantayi kalin masa ayaginin ote yanina tasidi; 4 olu; Hitler hayatta kaldi.
+#   Reportedly: masa ayaginin korumasi (tek neden degil: acik pencereler + hafif baraka), ayakla itme (anlatilar ayriliyor), cok hafif yara ("burns and damaged eardrums" yazildi).
+# Kisi kontrolu: Hitler 1945, Stauffenberg 1944, Brandt 1944, Korten 1944, Schmundt 1944, Mussolini 1945: son 10 yilda olen/yasayan ozel kisi yok; Stauffenberg ailesi (cocuk/torun) anilmaz; surmekte olan dava bulunmadi.
+# Karakterler: A (sag bakar, sol) = HF clayshoaf/Wojaks 5_Oomer/14566 (kenar kepli subay; kartal amblemi silindi, sirtik agiz duz agiz yapildi; chars/uret.py). B (sag) = en-elser-1939/chars/b_sakin + b_sok (gri takimli, ters kose yuzu hazir).
+# Arka plan: bugunku Wolfsschanze bunker kalintisi (olayin gecen ahsap baraka yok); gercek yer, Commons CC BY-SA 3.0.
+# Kanit: 1) Bundesarchiv 146-1972-025-10 (yikik oda) 2) oda plani SVG (Hitler, Bomb, masa; son kare).
+id: en-valkyrie-briefcase
+kanal: en  # Wojak Past Files
+title: "The briefcase under Hitler's table that an officer moved"
+
+music: gizem
+
+scenes:
+  # 1) KANCA — A (sol)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Whose briefcase is under\nHitler's table?"
+
+  # 2) B (sag)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "No idea,\njust leave it"
+
+  # 3) A: gecistirme (dramatik ironi)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "It's in my way,\nbehind this leg"
+
+  - type: card
+    duration: 1.5
+    text: "Minutes later"
+
+  # 5) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, that leg saved\nHitler's life?"
+
+  # 6) KANIT 1 — Bundesarchiv, yikik oda
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — oda plani
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The briefcase under Hitler's table that an officer moved
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww2, operationvalkyrie]
+
+pinned_comment: |
+  The July 20 plot was an attempt by German army officers to assassinate Adolf Hitler at the Wolf's Lair, his headquarters near Rastenburg in East Prussia (now Poland), on July 20, 1944.
+
+  Colonel Claus von Stauffenberg carried a briefcase holding an explosive device into the midday briefing. The meeting was held in a wooden hut rather than the concrete bunker (sources cite repair work in the bunker and the summer heat). Stauffenberg put the briefcase under the heavy oak map table, close to Hitler, then left, saying he had a phone call to make.
+
+  Colonel Heinz Brandt, an officer standing at the table, found the briefcase in his way and moved it to the other side of a thick table support.
+
+  At 12:42 p.m. the device exploded. A stenographer did not survive the blast, and Brandt and two generals, Günther Korten and Rudolf Schmundt, later lost their lives from their injuries. Hitler survived with burns, a temporarily paralyzed arm and damaged eardrums. That afternoon he showed Benito Mussolini the wrecked room.
+
+  Historians credit the table support with shielding him, but the open windows and the flimsy hut also mattered. In a radio address that night, Hitler said he took his survival as confirmation of a mission from Providence. Stauffenberg was shot that night.
+
+  The characters and dialogue are imagined; nobody is recorded saying these lines.
+
+  Was it the table leg, the open windows, or plain luck?
+
+credits: "Wolfsschanze bunker (Przemek Pietrak, 2018, CC BY-SA 3.0), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Wolfsschanze_bunker.jpg (cropped, colors adjusted, blurred; bunker ruin today); Bundesarchiv Bild 146-1972-025-10, Hitler-Attentat, 20. Juli 1944 (Bundesarchiv, unknown author, CC BY-SA 3.0 de), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-025-10,_Hitler-Attentat,_20._Juli_1944.jpg (enlarged to fit); 20 July plot Wolfsschanze conference (Sandstorm de, 2024, after a sketch in Ueberschär 2004, CC BY-SA 4.0), Wikimedia Commons https://commons.wikimedia.org/wiki/File:20_July_plot_Wolfsschanze_conference.svg (cropped, simplified)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (two staff officers); the dialogue is invented and is not a documented quote. Documented: on 20 July 1944 a briefcase left by Stauffenberg stood under the conference table near Hitler; Colonel Heinz Brandt moved it to the other side of a thick table support (Wikipedia/Heinz Brandt, History.com, USHMM); the table support reportedly shielded Hitler (USHMM, the Wolf's Lair museum); four people lost their lives; Hitler survived."
+  - "**Left out on purpose:** the exact timing of Hitler's radio speech (about midnight in some sources, 1 a.m. in others), and any mention of Stauffenberg's family. The shield effect is not claimed to be the only cause: the museum and historians also cite open windows and the flimsy hut."
+  - "The background is a modern photo of a bunker ruin at the Wolf's Lair; the meeting itself took place in a wooden hut that no longer stands. The first evidence frame is a Bundesarchiv photo of the wrecked room (caption: Hitler-Attentat, 20 July 1944); the final frame is a plan of the conference room, redrawn by a Wikimedia user, with the bomb and Hitler positions."
+  - "Suggested first comment: 'Actually the open windows saved him, not the table leg.' Answer: both are cited; the pinned story says so."
+
+sources:
+  - "USHMM, The July 20, 1944, Plot to Assassinate Adolf Hitler (briefcase under the table, moved 'coincidentally' under the heavy support of the table leg; Hitler survived): https://encyclopedia.ushmm.org/content/en/article/the-july-20-1944-plot-to-assassinate-adolf-hitler ; Wolf's Lair museum, Assassination attempt (wooden hut instead of bunker, heavy oak table and open windows weakened the blast; Mussolini met the same day): https://wolfsschanze.pl/en/assassination-attempt/"
+  - "History.com, July Plot (12:42 p.m., Stauffenberg left for a phone call, one killed instantly and three mortally wounded, Hitler gave Mussolini a tour of the site): https://www.history.com/articles/july-plot ; History.com This Day in History, 20 July (Brandt moved the briefcase farther from Hitler; temporary paralysis of one arm; Providence quote): https://www.history.com/this-day-in-history/july-20/assassination-plot-against-hitler-fails"
+  - "Time, 19 July 2019, after Galante's Operation Valkyrie (unbearably hot day, meeting moved to a wooden hut with many windows): https://time.com/5629999/operation-valkyrie-july-plot/ ; Warfare History Network, The Largest Plot to Kill Hitler (open windows and flimsy walls saved Hitler's life; Hitler shows Mussolini the room): https://warfarehistorynetwork.com/article/the-largest-plot-to-kill-hitler-operation-valkyrie/"
+  - "Heinz Brandt (Oberst, found the briefcase in his way, moved it to the other side of a thick table leg; died 21 July 1944): https://en.wikipedia.org/wiki/Heinz_Brandt ; List of people killed or wounded in the 20 July plot (four dead: stenographer, Brandt, Korten, Schmundt): https://en.wikipedia.org/wiki/List_of_people_killed_or_wounded_in_the_20_July_plot ; Sky HISTORY (foot-push detail, single source): https://www.history.co.uk/article/what-if-the-von-stauffenberg-plot-had-succeeded"
+  - "Isaacson et al., Otologic Treatment of Hitler's Blast Injury, The Laryngoscope 136(8), 2026 (perforated eardrums, burns, temporarily paralyzed arm): https://doi.org/10.1002/lary.70454 ; Hitler's radio address, 20 July 1944 (Providence): https://der-fuehrer.org/reden/english/44-07-20.htm ; https://www.ibiblio.org/pha/policy/1944/1944-07-20b.html"
+  - "GÖRSEL img/arka.jpg — 'Wolfsschanze bunker.jpg', Przemek Pietrak, 2018, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Wolfsschanze_bunker.jpg . Degisiklik: 1080x1080 kirpim (1920 genislik kaynaktan), renk x0,62, parlaklik 0,92, blur"
+  - "GÖRSEL img/ev_1.jpg — 'Bundesarchiv Bild 146-1972-025-10, Hitler-Attentat, 20. Juli 1944.jpg', Bundesarchiv (yazar bilinmiyor), CC BY-SA 3.0 de: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-025-10,_Hitler-Attentat,_20._Juli_1944.jpg . Degisiklik: 787x534 -> 1080x733 buyutme (x1,37)"
+  - "GÖRSEL img/ev_2.jpg (son kare) — '20 July plot Wolfsschanze conference.svg', Sandstorm de, 2024, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:20_July_plot_Wolfsschanze_conference.svg . Degisiklik: 1280 px PNG olarak olusturuldu, 3840 px PNG olarak olusturuldu, Hitler (1) ile bomba cevresindeki 5 daire disindaki yuvarlaklar zemin rengiyle kapatildi, masa ve bomba kismi kirpildi (325x210 -> 1080x698, x3,3 vektor kaynaktan)"
