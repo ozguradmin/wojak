@@ -95,6 +95,10 @@
   "faces": "right",
   "file": "episodes/demre-noel-baba-kemik-1087/chars/denizci_sakin.png"
  },
+ "0a3c3246579793909a2dff88e43c82f1cd5a32b5": {
+  "faces": "right",
+  "file": "episodes/cemberlitas-palladion/chars/isci_sakin.png"
+ },
  "0b454bf27cc433c5273ad7c40d1ecf0d9531a345": {
   "faces": "left",
   "file": "episodes/en-caesar-pirates/chars/a_sok.png"
@@ -1574,6 +1578,10 @@
  "e1250b57f5bf7a98e2e2e02dd71d183c67ad226b": {
   "faces": "right",
   "file": "episodes/en-lustig-eiffel-tower/chars/a_sakin.png"
+ },
+ "e291a1079245a74d1b5224d6bcb2964d123bbab8": {
+  "faces": "right",
+  "file": "episodes/cemberlitas-palladion/chars/isci_sok.png"
  },
  "e31325306d386a08885ce0ab89e0d3a4b6e43177": {
   "faces": "left",
