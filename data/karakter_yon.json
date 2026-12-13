@@ -447,6 +447,10 @@
   "faces": "right",
   "file": "episodes/kanlidivane-aslan-cukuru/chars/mahkum_sok.png"
  },
+ "3fcae0e0a761a22e7a4722a09995db486d505a0a": {
+  "faces": "left",
+  "file": "episodes/herostratos-artemis-356/chars/herostratos_sakin.png"
+ },
  "40081263f97de04399895fc47a4092df0645b70b": {
   "faces": "left",
   "file": "episodes/cevri-kalfa-1808/chars/mahmud_sakin.png"
@@ -698,6 +702,10 @@
  "5ea6f254badb2e7ae0ace53b1ee703663fbe78ff": {
   "faces": "right",
   "file": "assets/kit/bizans_prenses/korku.png"
+ },
+ "5f03e93de96664045edc3844914edc1c576618ab": {
+  "faces": "left",
+  "file": "episodes/herostratos-artemis-356/chars/herostratos_sok.png"
  },
  "5f069fb5e4a6e4b6ef4bf41f7512492e6cd8c2b5": {
   "faces": "left",

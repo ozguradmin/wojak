@@ -104,3 +104,4 @@
 - `wojak/compose.py` kareleri: diyalog/kapak karelerinin alt 8 px'inde arka plan siyaha doğru koyulaşıyor (blur siyah bandı karıştırıyor; 73 orijinalin medyanında yok); blur kırpımdan sonra uygulanmalı (08.12, en-slotin-demon-core, görsel hakem SHOULD).
 - `wojak yon`/`facing.py`: aynı PNG her yeniden üretimde yeni sha1 girdisi bırakıyor (karakter_yon.json'da bölüm başına 5-8 eski girdi); yeniden kayıtta aynı dosya yolunun eski girdisi silinsin (08.12, en-slotin-demon-core).
 - `wojak/censor.py` `kanl(?=[ıi])(?!ıca)` kuralı yer adı Kanlıdivane'yi (Mersin) metinlerde "K*nlıdivane" yapıyor; Kanlıca gibi istisnaya `ıdivan` ekle (09.12, kanlidivane-aslan-cukuru).
+- `wojak/censor.py` `öl(?=[üemdsiıyl])` kuralı "ölümsüz/ölümsüzleştirmek" kelimesini "*lümsüz" yapıyor; `(?!ümsüz)` istisnası ekle (13.12, herostratos-artemis-356).
