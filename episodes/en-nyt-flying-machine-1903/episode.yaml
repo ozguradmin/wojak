@@ -1,0 +1,108 @@
+# The New York Times basyazisi "Flying Machines Which Do Not Fly" (9 Ekim 1903) ve 69 gun sonra Wright ucusu (17 Aralik 1903). Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (Wikisource NYT transkripti, Snopes 2023, Wikipedia 'Flying Machines Which Do Not Fly', NASM, Smithsonian Magazine, Baltimore Sun 2003, Wikipedia Wright Cycle Company / Henry Ford).
+# CANLANDIRMA: karakterler kurgu (A = gazete yazi isleri muduru rolu, B = muhabir rolu); replikler belgeli soz degildir, hicbir gercek kisi temsil edilmez.
+#   Belgeli: basyazi 9 Ekim 1903, baslik, "ridiculous fiasco", "in from one million to ten million years"; Wright ucusu 17 Aralik 1903; 69 gun (hesap + Snopes).
+#   Videoda YOK (celiskili/dogrulanamadi): NYT'nin Aralik 1903'te ucusu nasil haber yaptigi, duzeltme/ozur, "imkansiz dedi" (basyazi imkansiz demiyor), 8 Aralik basyazisi (yanlis viral iddia).
+#   Tur 2: Wright'lar yalniz ters kosede anilir (hakem: Ekim 1903'te Wright'larla alay ediliyor sanilmasin); B 'Langley's machine just fell in the Potomac' (7 Ekim 1903 denemesi); son replik 'bicycle mechanics' (Wright Cycle Company: satis, tamir, sinirli uretim).
+# Kisi kontrolu: Wright kardesler (Wilbur o. 1912, Orville o. 1948), Langley (o. 1906), Manly (o. 1927); basyazi yazari anonim. Yasayan ozel kisi, cocuk, suren dava yok.
+# Karakterler: A (sol) = wojakland 'Gentleman Wojak' (2x; a_sok.png = ters kose, ayni kutu); B (sag) = wojakland 'Victorian Man Wojak' (silindir sapkadaki ChrisClipArt filigrani silindi).
+# Arka plan: Newspaper Row (Park Row, New York) photochrom, Detroit Photographic Co., c. 1897-1904 (Beinecke/Yale), kamu malidir; 1903'teki gazete mahallesi.
+id: en-nyt-flying-machine-1903
+kanal: en  # Wojak Past Files
+title: "The New York Times said flight might take millions of years"
+
+music: klasik
+
+scenes:
+  # 1) KANCA — A (sol), gazete yazi isleri muduru rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.46, x: 0.25}
+    text: "Flying? Give it a million\nyears, maybe ten"
+
+  # 2) B (sag): uyari
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50, x: 0.72, y_offset: 0.03}
+    text: "Langley's machine just\nfell in the Potomac"
+
+  # 3) A: gecistirme
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.46, x: 0.25}
+    text: "Told you,\nprint it"
+
+  - type: card
+    duration: 1.5
+    text: "69 days later"
+
+  # 5) TERS KOSE — A, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sok.png, side: left, height: 0.46, x: 0.25}
+    text: "Wait, some bicycle\nmechanics just flew?"
+
+  # 6) KANIT 1 — NYT basyazisi, 9 Ekim 1903
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — Wright ilk ucus, 17 Aralik 1903
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The New York Times said flight might take millions of years
+  The full story is in the pinned comment 👇
+
+hashtags: [history, wrightbrothers, newyorktimes]
+
+pinned_comment: |
+  The editorial "Flying Machines Which Do Not Fly" ran in The New York Times on October 9, 1903, two days after Samuel Langley's Aerodrome crashed into the Potomac River on its first attempt at flight.
+
+  The editorial called the attempt a "ridiculous fiasco." Its closing paragraph argued that a flying machine "which will really fly" might be developed "in from one million to ten million years."
+
+  Langley tried again on December 8, and the Aerodrome failed again. Nine days later, on December 17, 1903, Orville and Wilbur Wright, who ran a bicycle shop in Dayton, Ohio, made four powered, controlled flights on the sand dunes near Kitty Hawk, North Carolina. The first lasted 12 seconds and covered 120 feet. The longest, flown by Wilbur, lasted 59 seconds and covered 852 feet.
+
+  Sixty-nine days separated the editorial from the flight. The editorial never mentioned the Wrights, and it did not call flight impossible. It was written about Langley's failed experiment. Few newspapers gave the Wrights' flight close attention at the time.
+
+  The characters and dialogue are imagined. The background is a photochrom of Newspaper Row in New York; the frames show the editorial's opening and John T. Daniels's photograph of the first flight.
+
+  Was the Times predicting the future, or just mocking a failed experiment?
+
+credits: "Detroit Photographic Company (0597) (Detroit Photographic Co., photochrom of Newspaper Row, New York, c. 1897-1904, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Detroit_Photographic_Company_(0597).jpg (cropped, colors adjusted, blurred); Flying Machines Which Do Not Fly (The New York Times, 9 October 1903, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Flying_Machines_Which_Do_Not_Fly.jpg (cropped, enlarged, two vertical scan seams retouched, contrast adjusted); First flight2 (John T. Daniels, 17 December 1903, Library of Congress, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:First_flight2.jpg (resized)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a newspaper editor and a reporter); the dialogue is invented and is not a documented quote. Documented: the editorial ran on 9 October 1903 and said the flying machine which will really fly might be evolved 'in from one million to ten million years'; the Wright brothers flew on 17 December 1903 (69 days later)."
+  - "**Left out on purpose:** how the Times covered the flight in December 1903 (sources conflict), any correction or apology (none found), and the claim that the Times called flight impossible (the editorial does not). The editorial never names the Wrights."
+  - "No real person is named on screen. Both characters are generic wojaks."
+  - "Suggested first comment: 'Actually the editorial was about Langley, not the Wrights.' Answer: true, and the pinned comment says so; the irony is the timing."
+
+sources:
+  - "The New York Times, 'Flying Machines Which Do Not Fly', 9 Oct 1903, p. 6 (Wikisource transcript; headline, 'ridiculous fiasco', 'in from one million to ten million years'): https://en.wikisource.org/wiki/The_New_York_Times/1903/10/9/Flying_Machines_Which_Do_Not_Fly ; Wikipedia, Flying Machines Which Do Not Fly (NYT 9 Oct 1903 p. 6, sixty-nine days after): https://en.wikipedia.org/wiki/Flying_Machines_Which_Do_Not_Fly"
+  - "Snopes, 'Did Wright Brothers Fly Same Year NYT Said Flying Machines Could Take 10M Years To Develop?' (checked TimesMachine; 69 days), 12 May 2023: https://www.snopes.com/fact-check/wright-brothers-first-flight/ ; Now I Know, 'A Million Years, Give or Take', 29 Nov 2012: https://nowiknow.com/a-million-years-give-or-take/"
+  - "Smithsonian NASM, Langley Aerodrome A (7 Oct 1903 failure): https://airandspace.si.edu/collection-objects/langley-aerodrome/nasm_A19180001000 ; Smithsonian Magazine, 'Langley's Feat--and Folly': https://www.smithsonianmag.com/history/langleys-feat-and-folly-145999254/ ; Wikipedia, Langley Aerodrome (catapult from houseboat, Manly unhurt, 8 Dec second failure): https://en.wikipedia.org/wiki/Langley_Aerodrome"
+  - "Smithsonian NASM, 1903 Wright Flyer (17 Dec 1903; first flight 12 s, 120 ft; Wilbur's longest 852 ft, 59 s): https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000 ; Wikipedia, Wright Flyer: https://en.wikipedia.org/wiki/Wright_Flyer ; Wikipedia, Claims to the first airplane flight (four flights 120, 175, 200, 852 ft): https://en.wikipedia.org/wiki/Claims_to_the_first_airplane_flight"
+  - "Wright Cycle Company, 1127 West Third St., Dayton (bicycle sales, repair, rental; 1903 workshop of the Flyer): https://en.wikipedia.org/wiki/Wright_Cycle_Company ; The Henry Ford, The Wright Brothers and the Bicycle Business: https://www.thehenryford.org/collections/explore/sets/detail/the-wright-brothers-and-the-bicycle-business"
+  - "Baltimore Sun, 'Wright Brothers flew into a newspaper fog', 14 Dec 2003 (few papers gave the flight attention; Langley failure nine days before): https://www.baltimoresun.com/2003/12/14/wright-brothers-flew-into-a-newspaper-fog/ ; Big Think, 'For years, the media ignored the Wright brothers' breakthrough flight', 19 Jun 2023: https://bigthink.com/the-past/wright-brothers-ignored/"
+  - "GÖRSEL img/arka.jpg — 'Detroit Photographic Company (0597).jpg', Detroit Photographic Co. (Beinecke Library, Yale), c. 1897-1904, Public domain (ham sayfa: PD-US): https://commons.wikimedia.org/wiki/File:Detroit_Photographic_Company_(0597).jpg . Yer: Newspaper Row, Park Row (NYPL 'Newspaper Row, New York' ve LoC det.4a18575 ayni baslikli Detroit photochrom'lari). Degisiklik: 956x956 kirpim, 1080'e buyutme, renk x0,95, parlaklik 0,84, blur"
+  - "GÖRSEL img/ev_1.jpg — 'Flying Machines Which Do Not Fly.jpg', The New York Times, 9 Oct 1903, PD-US-expired: https://commons.wikimedia.org/wiki/File:Flying_Machines_Which_Do_Not_Fly.jpg . Degisiklik: ust 812x421 kirpim -> 1080x560 (1,33x), iki dikey tarama cizgisi cv2.inpaint ile onarildi, keskinlestirme. Yalniz baslik ve ilk paragraf gorunur; 'million years' cumlesi gorselde yok"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'First flight2.jpg', John T. Daniels (Library of Congress), 17 Dec 1903, PD-US-expired: https://commons.wikimedia.org/wiki/File:First_flight2.jpg . Degisiklik: 1920 -> 1080x700 yeniden boyutlandirma"

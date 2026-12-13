@@ -563,6 +563,10 @@
   "faces": "right",
   "file": "episodes\\kasikci-elmasi\\chars\\bulan_sok.png"
  },
+ "4d5ea552653ae23efef3e6891adeda9082685739": {
+  "faces": "left",
+  "file": "episodes/en-nyt-flying-machine-1903/chars/b_sakin.png"
+ },
  "4d74384580c926c56d3dc31063cc887d9895d337": {
   "faces": "front",
   "file": "episodes/nusret-mayin-gemisi/chars/fransiz_denizci.png"
@@ -1179,6 +1183,10 @@
   "faces": "right",
   "file": "episodes/sultanahmet-alti-minare/chars/usta_sakin.png"
  },
+ "9e13124e8c106090b63615d6e47588645da4f8c4": {
+  "faces": "left",
+  "file": "episodes/en-nyt-flying-machine-1903/chars/a_sok.png"
+ },
  "9e66b305e1a9ae31447e22948f626b618a6da4b1": {
   "faces": "right",
   "file": "episodes\\hezarfen-galata-ucusu\\chars\\hezarfen_sok.png"
@@ -1762,6 +1770,10 @@
  "fd7fa07bde669f031d6b6570444c63f01426772e": {
   "faces": "right",
   "file": "episodes/sokullu-son-dua-1579/chars/adam_sakin.png"
+ },
+ "fd9346cd8828408762cb06ef800eb2689a40c3dd": {
+  "faces": "left",
+  "file": "episodes/en-nyt-flying-machine-1903/chars/a_sakin.png"
  },
  "fe2fb775cb74d6aef89402dcb9e234452ceabe8c": {
   "faces": "left",
