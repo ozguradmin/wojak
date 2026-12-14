@@ -1,0 +1,108 @@
+# Empire State Building B-25 çarpması, 28 Temmuz 1945. Betty Lou Oliver'ın asansör düşüşü. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/ESB_olgular.md (NYC Dept of Records, Guinness World Records 2023, NPR 2008, Smithsonian 2015, Time 2015, Elevator World 2026, USNI 2025, Justia 1947).
+# CANLANDIRMA: A = kurtarma görevlisi rolü, B = bina çalışanı rolü; replikler belgeli söz değildir, gerçek kişiye (Oliver, pilot) söz verilmedi.
+# Kesin: B-25 + sis + 28 Temmuz 1945 + 78-79. katlar arası (NYC Archives) + 14 ölü (3 uçakta + 11 binada); Oliver (20) ağır yaralı, başka asansöre bindirilme nedeni tıbbi bakım (Guinness, Wikipedia, Warfare History);
+#   Guinness 'longest fall survived in a lift'; 75 kat (Guinness, NYC Archives) ama 'reportedly'; hayatta kalış mekanizması 'reportedly'. Oliver 24.11.1999'da öldü (Guinness, Find a Grave, Spokesman-Review, USNI).
+# Kaçınıldı: 'fastest way down' (kaynak yok), başlangıç katı (75/79/80 çelişkili), kesin saat (9:40-9:55), fren/hava yastığı kesin hüküm, tazminat, Willig/Scannell/aile adları, 'lucky', ceset görüntüsü.
+# Kişi kontrolü: Oliver 1999, pilot Smith 1945; yaşayan özel kişi, çocuk, süren dava yok (1947 FTCA davası sonuçsuz kayıt, güncel dava yok).
+# Karakterler: A (sol) = en-acoustic-kitty/a_sakin (siyah saçlı, gri takım), B (sağ) = en-pascal-b-manhole/b_sakin+b_sok (kel, siyah takım, kırmızı kravat; ters köşe yüzü hazır). 1940lar takım elbise.
+# Arka plan: Commons 'Empire State Building lobby 20240521' (CC BY 4.0, renkli, binanın gerçek lobisi; 1945 dış görsel serbest lisansla bulunamadı). Son kare: bugünkü asansör holü (Carol M. Highsmith, kamu malı) = olayın geçtiği yapının bugünkü fotoğrafı.
+id: en-empire-state-elevator-1945
+kanal: en  # Wojak Past Files
+title: "The 1945 Empire State Building crash and the elevator"
+
+music: kanal
+
+scenes:
+  # 1) KANCA — A (sol)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "A bomber hit the\nEmpire State Building"
+
+  # 2) B (sağ)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "She's badly burned,\nget her downstairs"
+
+  # 3) A: yönlendirme (kazaen ölümcül seçim; dramatik ironi)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Put her in\nthat elevator"
+
+  - type: card
+    duration: 1.5
+    text: "Moments later"
+
+  # 5) TERS KÖŞE — B, aynı kutu, yüz varyantı
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.6
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, she fell 75 floors\nand survived?"
+
+  # 6) KANIT 1 — dumanlı kule (INP, 28 Temmuz 1945)
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) — bugünkü asansör holü (renkli)
+  - type: evidence
+    duration: 2.0
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The 1945 Empire State Building crash and the elevator
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww2, empirestatebuilding]
+
+pinned_comment: |
+  On Saturday, 28 July 1945, a US Army B-25 Mitchell bomber was flying through dense fog over Manhattan. Its pilot, Lieutenant Colonel William F. Smith Jr., was 27; he had reportedly been told that the control tower could not see the top of the Empire State Building. Shortly before 10 a.m., the bomber struck the building around the 79th floor. Fourteen people lost their lives: the three aboard the plane and eleven inside the building.
+
+  Elevator operator Betty Lou Oliver, 20, was badly burned in the crash. According to Guinness World Records, workers at the scene put her in another elevator to get her to ground level and medical care. The cables had been damaged, and the car reportedly fell about 75 stories to the basement.
+
+  She survived. She had a broken neck, back and pelvis and spent about four months in the hospital. Guinness World Records still lists her fall as the longest survived in an elevator. Compressed air in the shaft and coiled cable are reportedly what slowed the car, although accounts of its braking system conflict. Oliver passed away in 1999, aged 74.
+
+  Accounts differ on the exact floor she started from, the exact time of the crash and the floors the plane hit, so the video keeps to the commonly cited figures.
+
+  The characters and dialogue are imagined; nobody is recorded saying these lines.
+
+  Would you have stepped into that elevator?
+
+credits: "Empire State Building lobby 20240521 (by 颐园居, 2024, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; today's lobby, not the crash floor), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Empire_State_Building_lobby_20240521.jpg (cropped, colors toned down, blurred); Empire State Building on fire 1945 (International News Photos, 1945, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Empire_State_Building_on_fire_1945_by_INP.jpg (cropped); Empire State Building elevators 01 (Carol M. Highsmith, 2018, public domain; today's elevator hall), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Empire_State_Building_elevators_01.jpg (cropped)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a rescuer and a building worker); the dialogue is invented. Documented: the crash on 28 July 1945 (NYC Dept of Records), 14 deaths (NYC Dept of Records, NPR), Betty Lou Oliver placed in another elevator to be taken to ground level for care (Guinness World Records, Warfare History Network), a reported fall of about 75 stories and her survival (Guinness, NYC Dept of Records). Oliver is not shown or quoted; she passed away in 1999."
+  - "**Left out on purpose:** the floor she started from (75th, 79th or 80th in different sources), the exact time (9:40 to 9:55), the exact floors hit (78th to 80th), who put her in the elevator, braking details and any compensation. The 'fastest way down' framing is not in any source, so it is not used."
+  - "The background is the real Empire State Building lobby today (not the crash floor) (CC BY 4.0); the first photo is a 1945 press photo tagged public domain on Wikimedia Commons (not renewed), the final frame is a recent photo of the building's elevator hall (public domain, Carol M. Highsmith). A 1945 street view of the building was not found under a free licence."
+  - "Suggested first comment: 'It was the 80th floor, not 75.' Answer: sources disagree on her starting floor; about 75 stories is the figure Guinness and the NYC Dept of Records give for the fall."
+
+sources:
+  - "NYC Department of Records, The Empire State Plane Crash, July 28, 1945 (date, fog, 78th and 79th floors, 14 deaths, 75-floor fall, tower warning about visibility): https://www.archives.nyc/blog/2019/10/18/the-empire-state-plane-crash-july-28-1945"
+  - "Guinness World Records, 13 Oct 2023 (Oliver 20, burns, another elevator to ground floor, cables, about 1,000 ft, longest fall survived in an elevator): https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670"
+  - "NPR, The Day A Bomber Hit The Empire State Building, 28 Jul 2008 (fog, 3 aboard and 11 in the building, fractures): https://www.npr.org/2008/07/28/92987873/the-day-a-bomber-hit-the-empire-state-building"
+  - "Smithsonian Magazine, 30 Jul 2015 (B-25, fog, diverted from LaGuardia): https://www.smithsonianmag.com/smart-news/july-1945-b-25-bomber-crashed-empire-state-building-180956103/ ; Time, 2015 (pilot Lt Col William F. Smith Jr., 27): https://time.com/3967660/army-pilot-crash-empire-state-building/"
+  - "Warfare History Network, 27 Oct 2025 (placed with another elevator operator to reach street level): https://warfarehistorynetwork.com/article/the-b-25-empire-state-building-crash-tragedy-on-34th-street/ ; USNI Naval History, Aug 2025 (survived, passed away in 1999): https://www.usni.org/magazines/naval-history/2025/august/coast-guardsmans-heroism-empire-state-building"
+  - "Spokesman-Review, 28 Jul 2020 (passed away in 1999 in Fort Smith, Arkansas, at 74): https://www.spokesman.com/stories/2020/jul/28/1945-b-25-bomber-crashed-empire-state-building/ ; Find a Grave memorial 32384240"
+  - "GÖRSEL img/arka.jpg — 'Empire State Building lobby 20240521.jpg', 颐园居, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Empire_State_Building_lobby_20240521.jpg . Değişiklik: 1280x1280 kırpım, 1080'e küçültme, renk x0,7, parlaklık 0,95, blur 2,6"
+  - "GÖRSEL img/ev_1.jpg — 'Empire State Building on fire 1945 by INP.jpg', International News Photos, Commons: {{PD-scan|PD-US-not renewed}}: https://commons.wikimedia.org/wiki/File:Empire_State_Building_on_fire_1945_by_INP.jpg . Değişiklik: kule ucu ve duman kırpımı 1400x1050 -> 1080x810"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Empire State Building elevators 01.jpg', Carol M. Highsmith (2018), kamu malı (Commons PD / LoC 'no known restrictions'): https://commons.wikimedia.org/wiki/File:Empire_State_Building_elevators_01.jpg . Değişiklik: asansör kapıları kırpımı 1080x810 (ölçek 1:1)"
