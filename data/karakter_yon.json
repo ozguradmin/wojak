@@ -111,6 +111,10 @@
   "faces": "right",
   "file": "episodes/orban-topu-bizans/chars/imparator_sok.png"
  },
+ "0cb03eb40f4519e4e0c2c969f05716840ca539cf": {
+  "faces": "right",
+  "file": "episodes/nemrut-kral-mezari/chars/usta_sakin.png"
+ },
  "0d78e54ae872348b1e814625760bf361e284d5a4": {
   "faces": "right",
   "file": "episodes/en-dickens-staplehurst/chars/a_sakin.png"
@@ -771,6 +775,10 @@
   "faces": "right",
   "file": "episodes/manisa-aglayan-kaya/chars/gezgin_sok.png"
  },
+ "68efebf40630fa76f39e7923803aee1706695850": {
+  "faces": "right",
+  "file": "episodes/nemrut-kral-mezari/chars/isci_sakin.png"
+ },
  "68f4ecf2a5c3c5e42e48e322b0a55f8920ac8de1": {
   "faces": "right",
   "file": "episodes/kanlidivane-aslan-cukuru/chars/muhafiz_sakin.png"
@@ -978,6 +986,10 @@
  "7f4e21cf2ae472785b4dbf780f61e63ce05210ab": {
   "faces": "left",
   "file": "episodes\\kanuni-gizlenen-olum\\chars\\yeniceri_sok.png"
+ },
+ "7f7a300a77d2197b0bd943723a13179cdf2a6c3d": {
+  "faces": "right",
+  "file": "episodes/nemrut-kral-mezari/chars/isci_sok.png"
  },
  "7fad6d98086ed61c38581820969e22fe01e7ad8e": {
   "faces": "right",
