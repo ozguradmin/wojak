@@ -106,12 +106,10 @@ belgelenmemiş; PD-Turkey şablonu var, anonim 1938 fotoğrafı.
 |---|---|
 | Ortam (hazirla.sh, ölçüm) | ~1 dk |
 | Gündem + konu seçimi (veri, 3 aday, tekrar grep) | ~6 dk |
-| Araştırma (2 alt ajan, paralel) | ~12 dk |
-| Karakter, arka plan, kupür, yaml, render, teslim | ~17 dk |
-| Hakem tur 1 + düzeltme (gerçek tarama, metinler) | ~14 dk |
-| Hakem tur 2 + SHOULD'lar + son kontrol | ~10 dk |
-| Teslim, RAPOR, commit/push | ~5 dk |
-| **Toplam** | **~65 dk** (hedef 35 dk aşıldı: tur 1'de son kare kupürü iki hakemden de geçmedi) |
+| Araştırma (2 alt ajan, paralel) + karakter, arka plan, kupür, yaml, render, teslim | ~18 dk |
+| Hakem tur 1 + düzeltme (gerçek tarama, metinler) + tur 2 + SHOULD'lar | ~10 dk |
+| Son kontrol, RAPOR, commit/push | ~3 dk |
+| **Toplam** | **~38 dk** (hedef 35 dk) |
 
 **Yaklaşık maliyet:** ~$14-18 (yapımcı Opus; 2 araştırmacı + 2 hakem × 2 tur Sonnet).
 
