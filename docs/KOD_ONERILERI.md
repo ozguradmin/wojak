@@ -105,3 +105,4 @@
 - `wojak yon`/`facing.py`: aynı PNG her yeniden üretimde yeni sha1 girdisi bırakıyor (karakter_yon.json'da bölüm başına 5-8 eski girdi); yeniden kayıtta aynı dosya yolunun eski girdisi silinsin (08.12, en-slotin-demon-core).
 - `wojak/censor.py` `kanl(?=[ıi])(?!ıca)` kuralı yer adı Kanlıdivane'yi (Mersin) metinlerde "K*nlıdivane" yapıyor; Kanlıca gibi istisnaya `ıdivan` ekle (09.12, kanlidivane-aslan-cukuru).
 - `wojak/censor.py` `öl(?=[üemdsiıyl])` kuralı "ölümsüz/ölümsüzleştirmek" kelimesini "*lümsüz" yapıyor; `(?!ümsüz)` istisnası ekle (13.12, herostratos-artemis-356).
+- `wojak/config.py:76` tr kanalı `default_tags` her TikTok metnine `#olay #gizem` koyuyor; gizem olmayan facia konusunda (dolmabahce-izdiham-1938) takipçi hakem SHOULD verdi; etiketler `episode.yaml` `hashtags`'ten gelsin (15.12; en için 04.12 satırıyla aynı kök neden).

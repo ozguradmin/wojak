@@ -611,6 +611,10 @@
   "faces": "right",
   "file": "episodes\\kasikci-elmasi\\chars\\bulan_sakin.png"
  },
+ "52a638b5556cfcce22a8bedbbfa37150c98dc184": {
+  "faces": "right",
+  "file": "episodes/dolmabahce-izdiham-1938/chars/polis_sok.png"
+ },
  "533e05d009c2d7f45fa9e01048447b1f051e23b3": {
   "faces": "left",
   "file": "episodes/sokullu-son-dua-1579/chars/pasa_sakin.png"
@@ -1714,6 +1718,10 @@
  "f402963420f5070d70aad906361eaa7a86491147": {
   "faces": "front",
   "file": "episodes/en-boston-molasses-flood/chars/a_kaynak.png"
+ },
+ "f4418dcc284302291c54371e3997733f30ee0981": {
+  "faces": "right",
+  "file": "episodes/dolmabahce-izdiham-1938/chars/polis_sakin.png"
  },
  "f4afc247400801a4434e9cbb1be5d823d950919c": {
   "faces": "right",
