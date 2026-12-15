@@ -1,0 +1,104 @@
+# Lee'nin Special Orders No. 191 (Kayip Emir) belgesinin 13 Eylul 1862'de Frederick yakininda Birlik askerlerince bulunmasi; Antietam 17 Eylul 1862. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular-antietam.md (NPS Monocacy, American Battlefield Trust, Antietam on the Web / Official Records, HistoryNet, Encyclopedia Virginia, Wikipedia).
+# CANLANDIRMA: karakterler kurgu (A = Birlik askeri rolu, B = Birlik generali rolu); replikler belgeli soz degildir, hicbir gercek kisi temsil edilmez.
+#   Belgeli: emir 9 Eylul 1862 tarihli, Chilton imzali; 27th Indiana askerleri bulundu; purolara sarili; McClellan'a ayni gun ulasti; Antietam 17 Eylul, ~22.700 kayip.
+#   Videoda YOK (celiskili): purolarin sayisi (iki/uc), bulan kisi (Mitchell "genellikle"), bulunma saati, "18 saat bekledi", Lee'nin emri nasil ogrendigi, emri kimin kaybettigi.
+# Kisi kontrolu: Lee (o. 1870), McClellan (o. 1885), Chilton (o. 1879), Mitchell (o. 1868); yasayan ozel kisi, cocuk, suren dava yok.
+# Karakterler: A (sol) = wojakland 'Civil War Wojak' (2x; sirıtan agiz duz agizla degistirildi); B (sag) = wojakland 'Union Civil War General Wojak' (2x; b_sok.png = ters kose, ayni kutu).
+# Arka plan: Dunker Church, Antietam (Chris Light, CC BY-SA 4.0). Kanit 1: SO 191 kopyasi (LoC McClellan Papers). Son kare: Lee portresi (Vannerson, 1864).
+id: en-antietam-lost-order-1862
+kanal: en  # Wojak Past Files
+title: "Lee's battle plans were found wrapped around cigars"
+
+music: klasik
+
+scenes:
+  # 1) KANCA - A (sol), Birlik askeri rolu
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.47}
+    text: "Sir, Lee's plans were\nwrapped around cigars"
+
+  # 2) B (sag): dogrulama
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.47}
+    text: "Is it real? Who signed it?"
+
+  # 3) A: imza
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.47}
+    text: "Lee's chief of staff\nsigned it"
+
+  - type: card
+    duration: 1.5
+    text: "Antietam, four days later"
+
+  # 5) TERS KOSE - B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.47}
+    text: "Wait, we had Lee's plans and\nhis army survived?"
+
+  # 6) KANIT 1 - SO 191 kopyasi
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) - Lee, 1864
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Lee's battle plans were found wrapped around cigars
+  The full story is in the pinned comment 👇
+
+hashtags: [civilwar, antietam, history]
+
+pinned_comment: |
+  The Lost Order, formally Special Orders No. 191, is a Civil War episode from September 1862 in which Union soldiers found a copy of Robert E. Lee's marching orders in a field near Frederick, Maryland.
+
+  Lee had issued the order on September 9. It split his army: columns under Stonewall Jackson and others were sent to capture the Union garrison at Harpers Ferry, while Longstreet's command was ordered to Boonsboro. On September 13, soldiers of the 27th Indiana Infantry found a copy lying in the grass, reportedly wrapped around cigars. Accounts disagree on whether there were two or three cigars and on who picked it up; Corporal Barton Mitchell is usually credited. An officer recognized the handwriting and signature of Lee's chief of staff, Robert Chilton, and the paper reached General George McClellan that same day. He wrote to President Lincoln that he had "all the plans of the rebels."
+
+  Historians still debate how quickly McClellan used it. Lee's scattered army came together near Sharpsburg, and the two armies fought on September 17 at Antietam, about 22,700 casualties in a single day, the bloodiest day in American history. Lee's army survived the day.
+
+  The characters and dialogue are imagined. The background is Antietam's Dunker Church; the frames show page one of McClellan's copy of the order (Library of Congress) and Lee in 1864.
+
+  Was the Lost Order a gift to the Union, or did it just make a hard day harder?
+
+credits: "Dunker Church P2050045 (Chris Light, 2006, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Dunker_Church_P2050045.JPG (cropped, colors adjusted, blurred; adaptation under CC BY-SA 4.0); Special Orders No. 191, copy in the George Brinton McClellan Papers, Library of Congress Manuscript Division (public domain) https://www.loc.gov/resource/mss31898.mss31898-031_0229_0509/?sp=76 (cropped, contrast adjusted); Robert Edward Lee (Julian Vannerson, 1864, Library of Congress; retouched version, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Robert_Edward_Lee.jpg (cropped, resized)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a Union soldier and a Union general); the dialogue is invented and is not a documented quote. Documented: Special Orders No. 191 was dated 9 September 1862 and signed by Robert Chilton for Lee; 27th Indiana soldiers found a copy near Frederick on 13 September 1862, reportedly wrapped around cigars; it reached McClellan that day; Antietam was fought on 17 September 1862 (about 22,700 casualties)."
+  - "**Left out on purpose (sources conflict):** the number of cigars (two or three), who found it first, the hour of discovery, the 'waited 18 hours' claim, the time of McClellan's telegram, how Lee learned of the loss, who lost the order, and McClellan's 'Bobby Lee' remark (single source)."
+  - "**Frames:** evidence 1 is page one of McClellan's copy of the order, in an unknown hand (McClellan Papers, Library of Congress). The last frame is Lee photographed in 1864, not in 1862."
+  - "Suggested first comment: 'Actually McClellan's telegram says midnight, so he did not sit on it.' Answer: that is a live dispute (Official Records say noon, the Lincoln Papers copy says midnight); the video gives no hour."
+
+sources:
+  - "National Park Service, Monocacy NB, 'An Invitation to Battle: Special Orders 191' (13 Sep 1862, 27th Indiana, cigars, copy delivered to McClellan): https://www.nps.gov/mono/learn/historyculture/an-invitation-to-battle.htm ; NPS, 'Special Orders No. 191': https://www.nps.gov/mono/learn/historyculture/so191.htm"
+  - "American Battlefield Trust, 'Special Order 191: Lost and Found' (finders, Chilton signature recognized, cigars, McClellan): https://www.battlefields.org/learn/articles/special-order-191-lost-and-found ; ABT, Antietam (22,717 casualties, bloodiest single day)"
+  - "McClellan telegram to Lincoln, Official Records 19/2:281 ('all the plans of the rebels'): https://encyclopediavirginia.org/entries/telegram-from-george-b-mcclellan-to-abraham-lincoln-september-13-1862/ ; Antietam on the Web, 'McClellan Reacts to the Lost Order': https://antietam.aotw.org/exhibit.php?exhibit_id=358"
+  - "HistoryNet, Menuet, 'Corporal Barton W. Mitchell and the Lost Orders' (Colgrove 1879/1886, finders disputed, cigar count): https://historynet.com/corporal-barton-w-mitchell-and-the-lost-orders/ ; Wikipedia, Special Order 191: https://en.wikipedia.org/wiki/Special_Order_191"
+  - "NPS Antietam casualties page (22,717; range 22,700-23,000): https://www.nps.gov/anti/learn/historyculture/casualties.htm"
+  - "GÖRSEL img/arka.jpg — 'Dunker Church P2050045.JPG', Chris Light, 2006, CC BY-SA 4.0 (ham sayfa dogrulandi, commons.py bilgi): https://commons.wikimedia.org/wiki/File:Dunker_Church_P2050045.JPG . Degisiklik: kare kirpim (cit ve yol atildi), 1080'e buyutme, renk x1,7, parlaklik x0,82, blur"
+  - "GÖRSEL img/ev_1.jpg — Special Orders No. 191 kopyasi (McClellan'in kopyasi, bilinmeyen el), George Brinton McClellan Papers, Library of Congress Manuscript Division (mss31898), sayfa 76, LoC kamu malı beyani; Lee'nin 1862 emri (yazar 1870'te oldu); Wikipedia ayni sayfalari McClellan'in kopyasi olarak listeler: https://www.loc.gov/resource/mss31898.mss31898-031_0229_0509/?sp=76 . Degisiklik: ust kisim satir sinirinda kirpim (sol tarama kenari atildi), 1080'e kucultme, autocontrast"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Robert Edward Lee.jpg', Julian Vannerson, 1864, Library of Congress, Public domain, 'retouched' surum (commons.py bilgi dogruladi): https://commons.wikimedia.org/wiki/File:Robert_Edward_Lee.jpg . Degisiklik: 1280x960 kirpim -> 1080x810"

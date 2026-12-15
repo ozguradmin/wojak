@@ -1131,6 +1131,10 @@
   "faces": "right",
   "file": "episodes/cevri-kalfa-1808/chars/kalfa_kaygi.png"
  },
+ "93163cbb4624696d4ec4dd877a6c41e865919a99": {
+  "faces": "right",
+  "file": "episodes/en-antietam-lost-order-1862/chars/b_sok.png"
+ },
  "93e4276490e734bb76a62db2f27d298318b5df73": {
   "faces": "left",
   "file": "episodes/en-titanic-binoculars-key/chars/a_sok.png"
@@ -1699,6 +1703,10 @@
   "faces": "right",
   "file": "episodes/en-bat-bomb/chars/a_sok.png"
  },
+ "ee93c64300d4323858683f088b2da4ceba6afe9c": {
+  "faces": "right",
+  "file": "episodes/en-antietam-lost-order-1862/chars/a_sakin.png"
+ },
  "f141b589e21669b18b01e7d596df223a81e9b100": {
   "faces": "right",
   "file": "episodes/en-great-seal-bug/chars/b_sok.png"
@@ -1706,6 +1714,10 @@
  "f1f07d81f8931c4a6d0f11ba300195f66c22e848": {
   "faces": "right",
   "file": "episodes/en-cadaver-synod/chars/a_sakin.png"
+ },
+ "f3142c8b456549fd09614783c94cdffcde80a08c": {
+  "faces": "right",
+  "file": "episodes/en-antietam-lost-order-1862/chars/b_sakin.png"
  },
  "f34463a4232bccdeeedf1814b43b8183897985a8": {
   "faces": "right",
