@@ -167,6 +167,10 @@
   "faces": "right",
   "file": "episodes/sumela-gomulen-ikona/chars/kesis_sakin.png"
  },
+ "15993f35a0b5852cb232901fe691ff458870de06": {
+  "faces": "right",
+  "file": "episodes/en-dday-crossword-1944/chars/a_sakin.png"
+ },
  "15e3033d8408709a966711ee8607b42f15f14ab7": {
   "faces": "right",
   "file": "episodes/dumlupinar-denizaltisi-1953/chars/subay_sok.png"
@@ -382,6 +386,10 @@
  "36c735ecaa7dce3c6157ac163412699854098b17": {
   "faces": "left",
   "file": "episodes/en-nazi-saboteur-fbi/chars/a_sakin.png"
+ },
+ "37fe62790bb19cad294b3d71d14ae432933451ab": {
+  "faces": "right",
+  "file": "episodes/en-dday-crossword-1944/chars/b_sok.png"
  },
  "3890f244e8ddd008b8ae4b68b16d152135e8e3ee": {
   "faces": "right",
@@ -1414,6 +1422,10 @@
  "b95827343f713b54276b9a08cd1ba99893087dc3": {
   "faces": "right",
   "file": "episodes/dumlupinar-denizaltisi-1953/chars/subay_sakin.png"
+ },
+ "b97ecdb6b612108ae5489f600ea9872975952376": {
+  "faces": "right",
+  "file": "episodes/en-dday-crossword-1944/chars/b_sakin.png"
  },
  "ba840f1db5cbfe73a45ca26fd0fa92fa3aff2506": {
   "faces": "front",
