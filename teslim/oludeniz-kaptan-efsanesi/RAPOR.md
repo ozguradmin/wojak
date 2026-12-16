@@ -86,14 +86,14 @@ Tur 2 SHOULD'larından uygulananlar (check + kare kontrolüyle doğrulandı): o�
 |---|---|
 | Hazırlık (hazirla.sh: 4 FAIL test, bilinen test yalıtım hatası; KOD_ONERILERI'nde kayıtlı, üretimi etkilemez) | ~2 dk |
 | Gündem taraması (gundem.py + rapor) | ~3 dk |
-| Konu (istatistik, grep, 3 aday, puan tablosu) | ~8 dk |
+| Konu (istatistik, grep, 3 aday, puan tablosu) | ~7 dk |
 | Araştırma (2 paralel alt ajan: olgu, görsel) | ~9 dk |
-| Karakter + görsel + yaml + render | ~10 dk |
-| Hakem tur 1 (paralel) | ~8 dk |
-| Düzeltme 1 (+ görsel araştırmacı 2. görev: dalga, tabela) | ~12 dk |
+| Karakter + görsel + yaml + render | ~7 dk |
+| Hakem tur 1 (paralel) | ~6 dk |
+| Düzeltme 1 (+ görsel araştırmacı 2. görev: dalga, tabela) | ~10 dk |
 | Hakem tur 2 (paralel) | ~4 dk |
-| Tur 2 SHOULD'ları + teslim + commit | ~8 dk |
-| **Toplam** | **~65 dk** |
+| Tur 2 SHOULD'ları + teslim + commit | ~6 dk |
+| **Toplam (19:07-19:57)** | **~50 dk** |
 
 ## Alt ajan çağrıları ve yaklaşık maliyet
 - Araştırmacı (olgu) ×1, araştırmacı (görsel) ×2 görev, görsel hakem ×2 tur, takipçi hakem ×2 tur.
