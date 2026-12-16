@@ -583,6 +583,10 @@
   "faces": "right",
   "file": "episodes/hosap-kalesi-usta/chars/usta_sok.png"
  },
+ "4ebf3132cd5f9fa2dd852116eb28041e030e963e": {
+  "faces": "right",
+  "file": "episodes/oludeniz-kaptan-efsanesi/chars/kaptan_sok.png"
+ },
  "4fecc07e32cebde0e32f8b2c450d9e5f5927394a": {
   "faces": "left",
   "file": "episodes/en-caesar-pirates/chars/a_sok.png"
@@ -1047,6 +1051,10 @@
   "faces": "left",
   "file": "episodes/en-cardiff-giant/chars/b_sakin.png"
  },
+ "86bc91956ebac0472fc4146a8980402ead5f08d2": {
+  "faces": "right",
+  "file": "episodes/oludeniz-kaptan-efsanesi/chars/ogul_yalvaran.png"
+ },
  "878063a7831deb56deb4ca756aa6dbada4292c27": {
   "faces": "right",
   "file": "episodes/en-roanoke-croatoan/chars/b_sakin.png"
@@ -1262,6 +1270,10 @@
  "a68dbee01930befd5b261262b58ee6f1fe541604": {
   "faces": "right",
   "file": "episodes/en-great-fire-hubert/chars/b_sok.png"
+ },
+ "a723930dd2480dfb8779886c4635ee833ddf7428": {
+  "faces": "right",
+  "file": "episodes/oludeniz-kaptan-efsanesi/chars/ogul_telasli.png"
  },
  "a8013d389fa98a357c6f48392b51a07f58ff0aea": {
   "faces": "left",
@@ -1714,6 +1726,10 @@
  "f1f07d81f8931c4a6d0f11ba300195f66c22e848": {
   "faces": "right",
   "file": "episodes/en-cadaver-synod/chars/a_sakin.png"
+ },
+ "f24b4326198f7e0c55eeb8f8b7af2b83e8830a52": {
+  "faces": "right",
+  "file": "episodes/oludeniz-kaptan-efsanesi/chars/kaptan_sakin.png"
  },
  "f3142c8b456549fd09614783c94cdffcde80a08c": {
   "faces": "right",
