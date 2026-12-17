@@ -106,3 +106,4 @@
 - `wojak/censor.py` `kanl(?=[ıi])(?!ıca)` kuralı yer adı Kanlıdivane'yi (Mersin) metinlerde "K*nlıdivane" yapıyor; Kanlıca gibi istisnaya `ıdivan` ekle (09.12, kanlidivane-aslan-cukuru).
 - `wojak/censor.py` `öl(?=[üemdsiıyl])` kuralı "ölümsüz/ölümsüzleştirmek" kelimesini "*lümsüz" yapıyor; `(?!ümsüz)` istisnası ekle (13.12, herostratos-artemis-356).
 - `wojak/config.py:76` tr kanalı `default_tags` her TikTok metnine `#olay #gizem` koyuyor; gizem olmayan facia konusunda (dolmabahce-izdiham-1938) takipçi hakem SHOULD verdi; etiketler `episode.yaml` `hashtags`'ten gelsin (15.12; en için 04.12 satırıyla aynı kök neden).
+- `tools/commons.py`: `kategori "Category:<ad>"` alt komutu (categorymembers + lisans süzgeci + temas sayfası); araştırmacı yalnız `ara` ile planı bulamadı, kategori listesi buldu (17.12, bergama-kizil-avlu).

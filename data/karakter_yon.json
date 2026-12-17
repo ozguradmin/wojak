@@ -1099,6 +1099,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/anlatici_fark.png"
  },
+ "8f71004feca1ceb01ab0822371c5831199b8d3e1": {
+  "faces": "right",
+  "file": "episodes/bergama-kizil-avlu/chars/rahip_sakin.png"
+ },
  "8fc4f830a032b58eeeb92fcbbee5559acc351d75": {
   "faces": "right",
   "file": "episodes/en-pascal-b-manhole/chars/b_sok.png"
@@ -1214,6 +1218,10 @@
  "9d15b053823cdc1290e33af21ab3b55952a54385": {
   "faces": "right",
   "file": "assets/kit/kurtarmaci_klasik/cok_terli.png"
+ },
+ "9d67e533e8321a6ceceda0774e49fd5f378c2060": {
+  "faces": "right",
+  "file": "episodes/bergama-kizil-avlu/chars/rahip_sok.png"
  },
  "9d6d6b3deedcdf8239f70a338fac530653d63ac6": {
   "faces": "right",
@@ -1470,6 +1478,10 @@
  "c16f393f784e27d515cf3271f28120d3f45f3438": {
   "faces": "right",
   "file": "episodes/sultanahmet-alti-minare/chars/usta_sok.png"
+ },
+ "c29662e546f866e022dddde0899c589f072b4739": {
+  "faces": "right",
+  "file": "episodes/bergama-kizil-avlu/chars/haci_sakin.png"
  },
  "c3b30ad0ee0c993981dbb829972743f9fa75aa1e": {
   "faces": "right",
