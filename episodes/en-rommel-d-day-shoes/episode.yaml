@@ -1,0 +1,106 @@
+# Rommel, D-Day 6 Haziran 1944: Normandiya savunmasindan sorumlu Mareşal Herrlingen'de karisinin 50. dogum gunundeydi. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (Bröckermann/Bundeswehr 2021, Army of the West ch.1, Atkinson 2013, Shirer 1960, Ryan 1959/Time, Lee LRB 2025, AMS Bull. 2020).
+# CANLANDIRMA: karakterler kurgu (A = mareşal rolü, B = yaver rolü); replikler belgeli söz değildir. Belgeli: 6 Haziran 1944'te evde (Herrlingen), Lucie'nin 50. dogum gunu, Hitler'le görüşme plani,
+#   Alman hava tahmincileri "inis olasi degil" demisti (kurum/süre çelişkili -> "reportedly"), ayakkabi ayrintisi (Ryan 1959, Atkinson, Lee; tek kökten gelmis olabilir -> "reportedly").
+#   Videoda YOK (çelişkili): ayrilis tarihi (4/5 Haziran), telefon saati, dönüs saati, ayakkabi numarasi, "ayakkabi olmadi" hikayesi, Hitler görüsmesi tarihi.
+# Kisi kontrolü: Rommel (ö. 1944), Lucie (ö. 1971); yasayan özel kisi, çocuk, süren dava yok.
+# Karakterler: A (sol) = en-valkyrie-briefcase/chars/a_sakin.png (HF clayshoaf/Wojaks 5_Oomer/14566, kartal silinmis); B (sag) = en-elser-1939/chars/b_sakin + b_sok (ters köse yüzü hazir). Ayni dosyalar, yon kayitli.
+# Arka plan 1: La Roche-Guyon bahçesi (CC BY-SA 4.0); arka plan 2 (kartdan sonra, ev): Villa Lindenhof Herrlingen (CC BY-SA 3.0). Kanit 1: Bundesarchiv 101I-298-1780-27 (Mart 1944); son kare: Omaha 6.6.1944 (USCG, PD).
+id: en-rommel-d-day-shoes
+kanal: en  # Wojak Past Files
+title: "Where Was Rommel on D-Day?"
+
+music: klasik
+
+scenes:
+  # 1) KANCA - A (sol), mareşal rolu
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.47}
+    text: "No Allied landing in this\nweather, I'm going home"
+
+  # 2) B (sag): yaver
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.47}
+    text: "Sir, what's in that box?"
+
+  # 3) A: ayakkabi tohumu
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.47}
+    text: "Shoes for my\nwife's birthday"
+
+  - type: card
+    duration: 1.5
+    text: "A day or two later"
+
+  # 5) TERS KOSE - B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka2.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.47}
+    text: "Wait, the invasion started\nand we're home?"
+
+  # 6) KANIT 1 - Rommel Normandiya'da, Mart 1944
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) - Omaha, 6 Haziran 1944
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Where Was Rommel on D-Day?
+  The full story is in the pinned comment 👇
+
+hashtags: [DDay, WW2, history]
+
+pinned_comment: |
+  On the morning of June 6, 1944, Erwin Rommel, the field marshal commanding Army Group B on the Normandy front, was not at his headquarters. He had left France in the days before the landings and was at his home in Herrlingen, near Ulm. It was his wife Lucie's 50th birthday, and he also planned to see Adolf Hitler afterwards to ask for more armored divisions.
+
+  German forecasters had reportedly judged that the rough Channel weather made a landing unlikely for some time. Several accounts (Cornelius Ryan's The Longest Day, Rick Atkinson, Daniel Lee) say he had bought gray suede shoes in Paris as her present, though they may share one source.
+
+  The Allies landed that morning. Rommel learned of the invasion by telephone, drove back to France and reached his headquarters at La Roche-Guyon that evening. Sources disagree on the exact timing, but agree he was far from the coast when the landings began.
+
+  The characters and dialogue are imagined. Backgrounds: the La Roche-Guyon arboretum today (the 1944 headquarters was the nearby château) and Villa Lindenhof, the Rommel family home. Frames: Rommel with officers, March 1944 (Bundesarchiv); Omaha Beach, 6 June 1944 (U.S. Coast Guard).
+
+  Was the field marshal's absence a turning point, or just bad luck?
+
+credits: "La Roche-Guyon (France) (Philippe Alès, 2017, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:La_Roche-Guyon_(France).jpg (cropped, recolored, blurred); Villa Lindenhof (Wald-Burger8, 2015, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0), https://commons.wikimedia.org/wiki/File:Villa_Lindenhof_(Field_Marshal_Erwin_Rommel_(Desert_Fox)).jpg (cropped, recolored, blurred); Bundesarchiv Bild 101I-298-1780-27 (Scheck, 1944, CC BY-SA 3.0 de https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-298-1780-27,_Frankreich,_Erwin_Rommel_mit_Offizieren.jpg (resized); Into the Jaws of Death (Chief Photographer's Mate Robert F. Sargent, U.S. Coast Guard, 6 June 1944, public domain), https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg (cropped)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a field marshal and an aide); the dialogue is invented and is not a documented quote. Documented: on 6 June 1944 Rommel was at home in Herrlingen for his wife's 50th birthday and had planned to see Hitler; he learned of the landings by phone and was back at La Roche-Guyon that evening. German forecasters reportedly saw a landing as unlikely. The gray suede shoes bought in Paris are reported in Ryan (1959), Atkinson (2013) and Lee (2025), probably from one origin."
+  - "**Left out on purpose (sources conflict):** the departure date (June 4 or 5), the time of the phone call and of his return, the shoe size, and the date of the planned meeting with Hitler."
+  - "**Frames:** the backgrounds are today's arboretum at La Roche-Guyon (the 1944 headquarters was the nearby chateau) and Villa Lindenhof in Herrlingen, Rommel's home. Evidence 1 shows Rommel with officers in France in March 1944 (Bundesarchiv; Commons category); the last frame is Omaha Beach, 6 June 1944."
+  - "Ready answer if asked about the house: Villa Lindenhof was taken from its Jewish owners and residents before Rommel lived there (Atkinson, Lee); the video does not mention it."
+  - "Suggested first comment: 'Actually he left because of the Hitler meeting, the birthday was an excuse.' Answer: both were planned and documented; the birthday as a pretext is not supported."
+
+sources:
+  - "Bröckermann, 'Rommel's Defensive Strategy and the Battle of Normandy' (Bundeswehr Center for Military History, 2021; birthday at home on 6 June, arrival ~9:30 p.m.): https://ciia-historia-militar.iniseg.es/administracion/public/uploads/adjuntos/rommels-defensive-strategy-and-the-battle-of-normandy.pdf"
+  - "Army of the West: German Army Group B weekly reports, ch. 1 (birthday on June 6, planned Hitler meeting, requests for panzer divisions): https://erenow.org/ww/army-west-weekly-reports-german-army-group-b-normandy-west-wall/2.php"
+  - "Atkinson, The Guns at Last Light (2013) (gray suede shoes, home at Herrlingen, HQ at 9:30 p.m.): https://erenow.org/ww/gunsoflastlight/5.php ; Shirer, The Rise and Fall of the Third Reich (forecast 'at least a fortnight', Speidel's call, Rennes exercise): https://erenow.org/ww/risefallthirdreich/168.php"
+  - "Ryan, The Longest Day (1959) via Time review (gray suede shoes): https://time.com/archive/6802715/books-for-want-of-a-shoe/ ; Lee, LRB vol. 47 no. 6 (2025): https://www.lrb.co.uk/the-paper/v47/n06/daniel-lee/i-shoot-i-shoot"
+  - "Lucie Rommel born 6 June 1894 (Find a Grave, Geni, Wikidata): https://www.wikidata.org/wiki/Q11986896"
+  - "GÖRSEL img/arka.jpg — 'La Roche-Guyon (France).jpg', Philippe Alès, 2017, CC BY-SA 4.0 (commons.py bilgi): https://commons.wikimedia.org/wiki/File:La_Roche-Guyon_(France).jpg . Değişiklik: kare kırpım, renk x0,55, parlaklık x0,93, blur"
+  - "GÖRSEL img/arka2.jpg — 'Villa Lindenhof (Field Marshal Erwin Rommel (Desert Fox)).jpg', Wald-Burger8, 2015, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Villa_Lindenhof_(Field_Marshal_Erwin_Rommel_(Desert_Fox)).jpg . Değişiklik: üst bölüm kare kırpım (arabalar ve lamba dışarıda), renk x0,85, parlaklık x0,93, blur"
+  - "GÖRSEL img/ev_1.jpg — Bundesarchiv Bild 101I-298-1780-27, 'Frankreich, Erwin Rommel mit Offizieren', Scheck, 1944, CC BY-SA 3.0 de (commons.py bilgi): https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-298-1780-27,_Frankreich,_Erwin_Rommel_mit_Offizieren.jpg . Değişiklik: 1080x690'a büyütme"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Into the Jaws of Death 23-0455M edit.jpg', Robert F. Sargent, US Coast Guard, 6 Haziran 1944, ABD hükümeti eseri, kamu malı: https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg . Değişiklik: kırpım 1080x675"

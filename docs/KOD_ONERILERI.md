@@ -107,3 +107,4 @@
 - `wojak/censor.py` `öl(?=[üemdsiıyl])` kuralı "ölümsüz/ölümsüzleştirmek" kelimesini "*lümsüz" yapıyor; `(?!ümsüz)` istisnası ekle (13.12, herostratos-artemis-356).
 - `wojak/config.py:76` tr kanalı `default_tags` her TikTok metnine `#olay #gizem` koyuyor; gizem olmayan facia konusunda (dolmabahce-izdiham-1938) takipçi hakem SHOULD verdi; etiketler `episode.yaml` `hashtags`'ten gelsin (15.12; en için 04.12 satırıyla aynı kök neden).
 - `tools/commons.py`: `kategori "Category:<ad>"` alt komutu (categorymembers + lisans süzgeci + temas sayfası); araştırmacı yalnız `ara` ile planı bulamadı, kategori listesi buldu (17.12, bergama-kizil-avlu).
+- `tests/test_muzik.py` (`test_bolumde_hava_adi`, `test_onaysiz_hava_uyarir`): testler git geçmişine bağlı; tr kanalının son bölümü `gizem` çalınca "müzik sırası" uyarısı gelip 4 test düşüyor (hazirla.sh FAIL). Testlerde `denetim` müzik sırası git geçmişi sahte/boş verilsin (17.12, en-rommel-d-day-shoes).
