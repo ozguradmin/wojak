@@ -1535,6 +1535,10 @@
   "faces": "right",
   "file": "episodes/piri-reis-haritasi-1929/chars/b_bilgin_sok.png"
  },
+ "ccbb0d3418f5fdeec59fdb4941c28cb0fe52a0ec": {
+  "faces": "right",
+  "file": "episodes/yedikule-kanli-kuyu/chars/nobetci_sok.png"
+ },
  "ccf6c4381b7a2aa25b0cc9c133ef6cc1f9c8fee4": {
   "faces": "right",
   "file": "episodes/alanya-adam-atacagi/chars/mahkum_sok.png"
@@ -1746,6 +1750,10 @@
  "f141b589e21669b18b01e7d596df223a81e9b100": {
   "faces": "right",
   "file": "episodes/en-great-seal-bug/chars/b_sok.png"
+ },
+ "f151de645fb20be49aedfc1236f1b48ba1bcad2a": {
+  "faces": "right",
+  "file": "episodes/yedikule-kanli-kuyu/chars/nobetci_sakin.png"
  },
  "f1f07d81f8931c4a6d0f11ba300195f66c22e848": {
   "faces": "right",
