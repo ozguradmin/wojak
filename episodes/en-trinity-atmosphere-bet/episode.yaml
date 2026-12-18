@@ -1,0 +1,102 @@
+# 16 Temmuz 1945, Trinity test sahasi (New Mexico): fizikcilerin "atmosfer tutusur mu" bahsi. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/trinity-olgular.md (DOE/OSTI Manhattan Project history, Bethe 1991 roportaji transkripti/Horgan, LANL, Wikipedia/Rhodes, OSTI 1647180, LA-602 / Restricted Data).
+# CANLANDIRMA: A = bilim insani rolu, B = gozlemci rolu (ikisi de kurgu); replikler belgeli soz degildir, hicbir gercek kisi ekranda adlandirilmaz veya gosterilmez.
+# Videoda KESIN: Fermi test oncesi atmosferin tutusup tutusmayacagi uzerine bahis teklif etti (OSTI + Bethe anlatimi). "Yalniz New Mexico mu tum dunya mi" ayrimi OSTI + Rhodes'a dayanir (metinde atifli).
+# Kisi kontrolu: Fermi 1954, Bethe 2005, Teller 2003, Rabi 1988, Konopinski ve Marvin cok once oldu; yasayan ozel kisi, cocuk, suren dava yok. Downwinders: metinde tek cumle not.
+# Karakterler: A (sag bakar, sol) = HF clayshoaf/Wojaks 5_Oomer/14699 ("Doctor", lab onlugu + gozluk). B (sag) = wojakland 1950s_businessman_wojak (fedora, takim; b_sok ters kose yuzu chars/uret.py). Kostum donemi: 1950'ler = 1945'e yakin kabul.
+# Arka plan: Jornada del Muerto cevresindeki renkli col (Dona Ana County, CC0, 2023); 1945 sahasinin renkli serbest fotografi yok. Kanit: 1) ates topu 16 ms 2) trinitite (testin cole sapladigi cam, renkli nesne; son kare).
+id: en-trinity-atmosphere-bet
+kanal: en  # Wojak Past Files
+title: "Physicists took bets before the first atomic test"
+
+music: merak
+
+scenes:
+  # 1) KANCA — A (sol)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Anyone want to bet\nthe sky catches fire?"
+
+  # 2) B (sag)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "It's a test,\nwhat could go wrong?"
+
+  # 3) A
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Just New Mexico,\nor the whole world?"
+
+  # 4) TERS KOSE — B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.2
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, you're betting on\nthe end of the world?"
+
+  # 5) KANIT 1 — ates topu
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 6) KANIT 2 (son kare) — trinitite
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Physicists took bets before the first atomic test
+  The full story is in the pinned comment 👇
+
+hashtags: [history, ww2, trinitytest]
+
+pinned_comment: |
+  On the morning of July 16, 1945, at the Trinity site in New Mexico, hours before the first nuclear explosion in history, physicists reportedly placed bets on whether the blast would set the atmosphere on fire.
+
+  The worry had a scientific origin. During the Manhattan Project, Edward Teller raised the question of whether the heat of such an explosion could ignite the nitrogen in the air. Hans Bethe later recalled that the calculations showed it was extremely unlikely. A Los Alamos report by Emil Konopinski, Cloyd Marvin and Teller (LA-602, August 1946) later set out that conclusion in writing.
+
+  Even so, the U.S. Department of Energy's Manhattan Project history says Enrico Fermi began offering anyone listening a wager on whether the device would ignite the atmosphere and, if so, whether it would destroy only New Mexico or the whole world. Bethe recalled Fermi proposing a bet on whether the test would set the atmosphere on fire, and said maybe a few people took it.
+
+  The device released about 21 kilotons of TNT, the long-accepted figure from Los Alamos National Laboratory. The sky did not catch fire. In a separate pool on the size of the blast, Isidor Rabi reportedly guessed 18 kilotons and won. The last frame shows trinitite, the green glass formed when the heat fused the desert sand.
+
+  Fallout from Trinity also reached people living nearby; this video covers only the pre-test bet. The characters and dialogue are invented, not documented quotes.
+
+  Would you have taken the bet?
+
+credits: "Desert grassland looking across a basin to distant ranges, Doña Ana County, New Mexico (Z3lvs, 2023, CC0), Wikimedia Commons https://commons.wikimedia.org/?curid=203035762 (cropped, colors muted, blurred; southern New Mexico, not the test site); Trinity Test Fireball 16ms (Berlyn Brixner, Los Alamos National Laboratory, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg (resized); Trinitite backlight (Weirdmeister, 2017, CC BY-SA 4.0), Wikimedia Commons https://commons.wikimedia.org/?curid=64071059 (cropped, resized)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a scientist and an observer); the dialogue is invented and is not a documented quote, and no real person is named or shown on screen. Documented: before the 16 July 1945 Trinity test Enrico Fermi offered wagers on whether the atmosphere would ignite (DOE/OSTI Manhattan Project history; Bethe's 1991 interview transcript); the 'only New Mexico or the whole world' wording comes from the DOE history and Rhodes (via Wikipedia) and is given as reported."
+  - "**Left out on purpose:** who took the bet (unknown, Bethe says 'a few people'), the claim that guards asked to be relieved (single source), Compton's odds (second-hand). Fallout and downwinders get one respectful sentence in the story text and nothing in the video. Rabi's 18 kt pool win is written as 'reportedly' (Wikipedia/Rhodes; OSTI 1647180)."
+  - "The background is a colour photo of a desert basin in Dona Ana County, southern New Mexico, near the Jornada del Muerto where Trinity took place; it is not the test site (no free colour photo of the 1945 site was found). The first evidence frame is the 16 ms fireball photo by Berlyn Brixner; the last frame is a piece of trinitite, the glass the blast made from desert sand."
+  - "Suggested first comment: 'Bethe had already done the math, it was just a joke.' Answer: yes, the calculations showed ignition was very unlikely and the bet was reportedly a way to break the tension; the pinned story says the worry had been checked."
+
+sources:
+  - "U.S. DOE OSTI, Manhattan Project: The Trinity Test (Fermi offered a wager on whether the bomb would ignite the atmosphere, and if so whether it would destroy New Mexico or the world; to break the tension; 21 kt): https://www.osti.gov/opennet/manhattan-project-history/Events/1945/trinity.htm"
+  - "John Horgan, interview transcript with Hans Bethe, 1991 (Fermi proposes a bet whether the atmosphere will be set on fire, maybe a few people took it; Teller raised the idea; calculation found it extremely unlikely): https://johnhorgan.org/cross-check/oppenheimer-bethe-and-the-doomsday-hypothesis"
+  - "Wikipedia, Trinity (nuclear test), citing Rhodes 1986 (wagers on whether the atmosphere would ignite and whether it would destroy just the state or the planet; Rabi won the yield pool with 18 kt): https://en.wikipedia.org/wiki/Trinity_(nuclear_test) ; OSTI 1647180 (Rabi won the betting pool, 18 kt): https://www.osti.gov/biblio/1647180"
+  - "LANL, The Trinity test (about 21 kilotons): https://www.lanl.gov/media/publications/national-security-science/0720-the-trinity-test"
+  - "Restricted Data (Wellerstein), Cleansing thermonuclear fire (LA-602, Konopinski, Marvin, Teller, 14 Aug 1946; Fermi reportedly took bets): https://blog.nuclearsecrecy.com/2018/06/29/cleansing-thermonuclear-fire/"
+  - "Trinitite (glass formed from fused desert sand by the Trinity test): https://en.wikipedia.org/wiki/Trinitite ; Forbes, Ethan Siegel, 22 Nov 2018: https://www.forbes.com/sites/startswithabang/2018/11/22/this-is-how-humanitys-first-nuclear-explosion-created-a-new-radioactive-mineral/"
+  - "GÖRSEL img/arka.jpg — 'Desert grassland looking across a basin to distant ranges, Doña Ana County, New Mexico.jpg', Z3lvs, 2023, CC0 (ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:Desert_grassland_looking_across_a_basin_to_distant_ranges,_Do%C3%B1a_Ana_County,_New_Mexico.jpg . Degisiklik: 1420x1420 kirpim -> 1080, renk x0,62, parlaklik x0,90, blur"
+  - "GÖRSEL img/ev_1.jpg — 'Trinity Test Fireball 16ms.jpg', Berlyn Brixner / Los Alamos National Laboratory, {{PD-USGov}}: https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg . Degisiklik: 1280x863 -> 1080x728"
+  - "GÖRSEL img/ev_2.jpg (son kare) — 'Trinitite backlight.jpg', Weirdmeister, 2017, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Trinitite_backlight.jpg . Degisiklik: kirpim 1680x1035 -> 1080x665"

@@ -59,6 +59,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/temsilci_gulumsuyor_konusuyor_yari.png"
  },
+ "0576a5931b4db7ff4e7fb418eca6ada6da5ea314": {
+  "faces": "right",
+  "file": "episodes/en-trinity-atmosphere-bet/chars/a_sakin.png"
+ },
  "05aac143bd059716d310182f21558966daacb54b": {
   "faces": "right",
   "file": "episodes/edirne-sarayi-1878/chars/pasa.png"
@@ -622,6 +626,10 @@
  "525c84672fd40d5b495d247456d85441efba9fe3": {
   "faces": "right",
   "file": "episodes\\kasikci-elmasi\\chars\\bulan_sakin.png"
+ },
+ "5263473127137b2bafcc5654f89c42a137dc805e": {
+  "faces": "right",
+  "file": "episodes/en-trinity-atmosphere-bet/chars/b_sakin.png"
  },
  "52a638b5556cfcce22a8bedbbfa37150c98dc184": {
   "faces": "right",
@@ -1806,6 +1814,10 @@
  "f58e93e3c776106ca18715cf10d3e9fa9882c4cf": {
   "faces": "left",
   "file": "episodes/en-nazi-saboteur-fbi/chars/a_sok.png"
+ },
+ "f600b29f3e061ba9137909bd14f66dec1126605e": {
+  "faces": "right",
+  "file": "episodes/en-trinity-atmosphere-bet/chars/b_sok.png"
  },
  "f60b83caaa5a377e6d97444ac196ccac89876ef1": {
   "faces": "right",
