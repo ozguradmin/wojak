@@ -411,6 +411,10 @@
   "faces": "right",
   "file": "episodes/eskisehir-cinli-hamam/chars/polis_sok.png"
  },
+ "3a7a38ba5a4d40ce0a026cc9d4bdeb71fe11da20": {
+  "faces": "right",
+  "file": "episodes/en-blood-crown-jewels-1671/chars/a_sakin.png"
+ },
  "3ab328d10271b94f8d83d1e7ee603b822622f090": {
   "faces": "right",
   "file": "episodes/schliemann-sal-1873/chars/isci_sok.png"
@@ -522,6 +526,10 @@
  "46f20b9c013366045b44269afde651a08f7bedbd": {
   "faces": "left",
   "file": "assets/kit/prenses_genc/sakin.png"
+ },
+ "485b3f391243ff90614b5ef181476a3dec63eaff": {
+  "faces": "right",
+  "file": "episodes/en-blood-crown-jewels-1671/chars/b_sok.png"
  },
  "48a044fec303f81c1435d6e26236d3979e10c9dd": {
   "faces": "right",
@@ -706,6 +714,10 @@
  "5969a59aba2fb6aa741fb876c3aa3daf9afd0b29": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kaymakcalan_v2_sakin.png"
+ },
+ "59a75a55bb5aa6d8c8b39f0be9633fe6597aec02": {
+  "faces": "right",
+  "file": "episodes/en-blood-crown-jewels-1671/chars/b_sakin.png"
  },
  "59fc99a88d34fbb50653f844b99567c816553fb4": {
   "faces": "right",

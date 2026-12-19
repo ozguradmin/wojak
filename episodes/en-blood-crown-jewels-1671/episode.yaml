@@ -1,0 +1,111 @@
+# 9 Mayis 1671, Londra Kulesi: Colonel Blood'un Crown Jewels girisimi ve Kral II. Charles'in affi. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/blood-olgular.md (HRP, The National Archives, History Today, Historic UK, Evelyn gunlugu, Younghusband 1921, London Historians, Wikipedia).
+# CANLANDIRMA: A = Blood rolu (kurgu), B = Kule muhafizi rolu (kurgu); replikler belgeli soz degildir. Belgeli: Blood "yalniz Kral'a cevap veririm" tavri (reportedly), Agustos 1671 affi, yilda 500 pound gelir/arazi (reportedly).
+# Kisi kontrolu: Blood 1680, Charles II 1685, Edwards 1674; yasayan ozel kisi, suren dava yok. Olayda Blood'un oglu da vardi (yasi dogrulanamadi): videoda ve metinlerde YOK.
+# Hakem tur 1 sonrasi: replikler, baslik, arka plan kirpimi/parlakligi, hashtag guncellendi.
+# Karakterler: A (sol) = wojakland pilgrim_craig (siyah sapka, beyaz yaka; Blood'un papaz kilik hilesine gonderme). B (sag) = wojakland Medieval_Man (yasli muhafiz, zirh yelegi; b_sok ters kose yuzu chars/uret.py).
+# Arka plan: White Tower (Tower of London), CC0. Kanit: 1) Briggs 1824 tablosu 2) Charles II portresi (Lely, yaklasik 1670, taci yaninda; son kare).
+id: en-blood-crown-jewels-1671
+kanal: en  # Wojak Past Files
+title: "The man who tried to steal the Crown Jewels"
+
+music: klasik
+
+scenes:
+  # 1) KANCA - A (sol)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "I just tried to steal\nthe Crown Jewels"
+
+  # 2) B (sag)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "You'll hang for\nthis, you know"
+
+  # 3) A
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "I answer to none\nbut the king"
+
+  # 4) KART - ileri zaman
+  - type: card
+    duration: 1.5
+    text: "Months later"
+
+  # 5) TERS KOSE - B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.0
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, the king\nrewarded you?"
+
+  # 6) KANIT 1 - Briggs tablosu
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) - Charles II
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The man who tried to steal the Crown Jewels
+  The full story is in the pinned comment 👇
+
+hashtags: [crownjewels, toweroflondon, colonelblood]
+
+pinned_comment: |
+  On 9 May 1671, an Irish-born adventurer who called himself a colonel tried to steal the Crown Jewels from the Tower of London.
+
+  Weeks earlier, he had visited the Jewel House disguised as a clergyman and won the trust of its keeper, Talbot Edwards, who was in his seventies. On the day, he returned with companions, claiming to bring a "nephew" to meet the keeper's family. Instead, the men overpowered the old keeper and bound him. Edwards survived.
+
+  The colonel reportedly flattened a crown with a mallet to hide it under his cloak, and one accomplice stuffed the orb into his breeches. The alarm was raised, and the thieves were caught near the Tower's Iron Gate.
+
+  He reportedly refused to answer to anyone but the king, and Charles II is said to have questioned him in person. Instead of hanging, he was pardoned in August 1671 and reportedly given land or an income in Ireland worth about £500 a year. Nobody knows why. The diarist John Evelyn wrote that he never understood how the man came to be pardoned. Some historians suspect he was already an informer for the Crown; that is documented only after the theft.
+
+  Edwards, meanwhile, reportedly never received the full compensation he was promised.
+
+  The last frame is a portrait of Charles II, painted around 1670. The characters and dialogue are invented.
+
+  Would you have pardoned him?
+
+credits: "Exterior of the White Tower in Tower of London (SkyRose18, 2019, CC0), Wikimedia Commons https://commons.wikimedia.org/?curid=156077598 (cropped, colors muted, darkened, blurred; the White Tower, not the Jewel House); Colonel Blood Stealing the Crown Jewels (Henry Perronet Briggs, 1824, Royal Academy of Arts, public domain), Wikimedia Commons https://commons.wikimedia.org/?curid=164804081 (cropped, brightened; an 1824 painting, not a 1671 image); Portrait of Charles II (Peter Lely and workshop, c. 1670, Royal Collection Trust RCIN 401223, public domain), Wikimedia Commons https://commons.wikimedia.org/?curid=145798953 (cropped, resized)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (the thief and a Tower guard); the dialogue is invented and is not a documented quote. Documented (as reported): the thief was caught after taking the regalia from the Jewel House on 9 May 1671, refused to answer to anyone but the king, was pardoned in August 1671 and received an income or land worth about 500 pounds a year (Historic Royal Palaces, The National Archives, Historic UK)."
+  - "**Left out on purpose:** the violence against the keeper beyond one sentence, the names of Edwards's family, the accomplices and the thief's son (age unverified), the sceptre (sources disagree whether it was cut), which crown it was (sources disagree), and any single explanation for the pardon (the reason is unknown)."
+  - "The background is the White Tower, the best-known part of the Tower of London; the 1671 Jewel House stood elsewhere in the complex. The first evidence frame is an 1824 painting of the theft, not a 1671 image; the last is a c. 1670 portrait of Charles II."
+  - "Suggested first comment: 'He was the king's spy, that is why he was pardoned.' Answer: he did work as an informer afterwards (National Archives), but there is no proof of that before the theft; Evelyn wrote (an entry headed 10 May 1671 but evidently written later) that he could never understand the pardon."
+
+sources:
+  - "Historic Royal Palaces, The Crown Jewels (Tower of London; Blood's attempt in 1671, Irish lands worth 500 pounds a year): https://www.hrp.org.uk/tower-of-london/history-and-stories/the-crown-jewels/"
+  - "The National Archives, The King, the Crown and the Colonel (pardon and pension in August 1671; Blood later informer for Sir Joseph Williamson; unclear why pardoned): https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/"
+  - "History Today, Nigel Jones, Stealing the Crown Jewels, Oct 2011 (Blood questioned by Charles II, 'I would endeavour to deserve it'; Edwards' pension): https://www.historytoday.com/archive/stealing-crown-jewels"
+  - "Historic UK, The Theft of the Crown Jewels (answer to none but the king; questioning by Charles; pardon and land): https://www.historic-uk.com/HistoryUK/HistoryofEngland/The-Theft-of-the-Crown-Jewels/"
+  - "George Younghusband, The Jewel House (1921), ch. XI (parson disguise, keeper Edwards, flattened crown, orb in breeches, Iron Gate, Edwards died 1674, 500 pounds a year): https://www.gutenberg.org/cache/epub/58334/pg58334-images.html"
+  - "John Evelyn, Diary, entry of 10 May 1671 (never understood how Blood was pardoned): https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  - "London Historians, Colonel Blood and the Theft of the Crown Jewels, 9 May 2021 (companions, nephew ruse, chase; unclear details): https://londonhistorians.wordpress.com/2021/05/09/captain-blood-and-the-theft-of-the-crown-jewels/"
+  - "Wikipedia, Thomas Blood (summary; crown flattened with a mallet; pardon; land in Ireland): https://en.wikipedia.org/wiki/Thomas_Blood"
+  - "GÖRSEL img/arka.jpg - 'Exterior of the White Tower in Tower of London.jpg', SkyRose18, 2019, CC0 (commons.py bilgi): https://commons.wikimedia.org/wiki/File:Exterior_of_the_White_Tower_in_Tower_of_London.jpg . Degisiklik: 960x960 kirpim -> 1080, renk x0,60, parlaklik x0,80, blur"
+  - "GÖRSEL img/ev_1.jpg - 'Colonel Blood Stealing the Crown Jewels', Henry Perronet Briggs, 1824 (olum 1844), {{PD-Art|PD-old-auto-expired}} (ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:Henry_Perronet_Briggs_(1791-1793-1844)_-_Colonel_Blood_Stealing_the_Crown_Jewels_-_03-1325_-_Royal_Academy_of_Arts.jpg . Degisiklik: 960->1080 genislik, 816 yukseklige kirpim, parlaklik x1,25"
+  - "GÖRSEL img/ev_2.jpg (son kare) - 'Portrait of Charles II of England', Peter Lely / workshop, c. 1670, {{PD-art-old-100-expired}} (ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:Peter_Lely_-_Portrait_of_Charles_II_of_England.jpg . Degisiklik: ust kisim kirpimi 1280x967 -> 1080x816"
