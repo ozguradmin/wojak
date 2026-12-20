@@ -1679,6 +1679,10 @@
   "faces": "right",
   "file": "episodes/en-opana-radar-1941/chars/a_sakin.png"
  },
+ "e076f53f581a2da685c398b3eeaba6e3aa5f1cf4": {
+  "faces": "right",
+  "file": "episodes/assos-et-yiyen-tas/chars/usta_terli.png"
+ },
  "e0dc6eab85bdbd8e238a2ea80025ba70c22054df": {
   "faces": "right",
   "file": "episodes/en-roosevelt-bullet-speech/chars/a_sok.png"
@@ -1882,6 +1886,10 @@
  "fcb62cc249d8853528fac04717b2b86179cd5f00": {
   "faces": "right",
   "file": "episodes/kiz-kulesi-efsanesi/chars/imparator_bizans_sade.png"
+ },
+ "fd19305efde181a40e508f46b18bed12b5c130c1": {
+  "faces": "left",
+  "file": "episodes/assos-et-yiyen-tas/chars/kiz_sakin.png"
  },
  "fd7fa07bde669f031d6b6570444c63f01426772e": {
   "faces": "right",
