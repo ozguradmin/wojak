@@ -35,6 +35,10 @@
   "faces": "left",
   "file": "episodes/alanya-adam-atacagi/chars/asker.png"
  },
+ "01c45e461cb5e7ba9ca3835be3c8b0e62ca425be": {
+  "faces": "right",
+  "file": "episodes/en-ney-iron-cage-1815/chars/a_sakin.png"
+ },
  "028471ae5e72d7515573ca0a92024eb7dfec6f62": {
   "faces": "right",
   "file": "episodes/en-cromwell-posthumous/chars/b_sakin.png"
@@ -106,6 +110,10 @@
  "0b454bf27cc433c5273ad7c40d1ecf0d9531a345": {
   "faces": "left",
   "file": "episodes/en-caesar-pirates/chars/a_sok.png"
+ },
+ "0b47a2111a32a1d9c0566eef14646665e521fb66": {
+  "faces": "right",
+  "file": "episodes/en-ney-iron-cage-1815/chars/b_sakin.png"
  },
  "0c24e88be989c0dafbde5fd7befd270da1145337": {
   "faces": "right",
@@ -1087,6 +1095,10 @@
   "faces": "right",
   "file": "episodes/oludeniz-kaptan-efsanesi/chars/ogul_yalvaran.png"
  },
+ "87701d160a1f15dd3a624c1c40a8477ba6c881a7": {
+  "faces": "right",
+  "file": "episodes/en-ney-iron-cage-1815/chars/b_sakin.png"
+ },
  "878063a7831deb56deb4ca756aa6dbada4292c27": {
   "faces": "right",
   "file": "episodes/en-roanoke-croatoan/chars/b_sakin.png"
@@ -1235,6 +1247,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/lenz_ciddi.png"
  },
+ "9c0d5a3ab1487a044322e840f59cbec4366fde6f": {
+  "faces": "right",
+  "file": "episodes/en-ney-iron-cage-1815/chars/b_sok.png"
+ },
  "9c649c19d53d88a2695553247977ad923e0400e1": {
   "faces": "right",
   "file": "episodes/en-titanic-binoculars-key/chars/b_sakin.png"
@@ -1354,6 +1370,10 @@
  "ad5ee10c9118e57931767d82b6544f702ae4b528": {
   "faces": "right",
   "file": "episodes/en-jfk-coconut/chars/a_sakin.png"
+ },
+ "ae35960f8af81e9fe77818cc80e6786670961405": {
+  "faces": "right",
+  "file": "episodes/en-ney-iron-cage-1815/chars/a_sakin.png"
  },
  "ae4bba609d368cc83f3af327df9607e1f5b9c5a4": {
   "faces": "left",
@@ -1670,6 +1690,10 @@
  "dc0b136350df18d6f09e8bae41e44ed2af40f0cb": {
   "faces": "right",
   "file": "assets/kit/kurtarmaci_klasik/cok_terli.png"
+ },
+ "dd65962d9742b32ccdefe2fe0d119f78347cf512": {
+  "faces": "right",
+  "file": "episodes/en-ney-iron-cage-1815/chars/b_sok.png"
  },
  "df521b49eeece2939ff55f15980ddc62883197c5": {
   "faces": "right",

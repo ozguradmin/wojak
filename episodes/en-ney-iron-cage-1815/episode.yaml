@@ -1,0 +1,108 @@
+# 7 Mart 1815 (Paris) ve 14 Mart 1815 (Lons-le-Saunier): Mareşal Ney'in Napolyon'u "demir kafeste" getirme sözü (reportedly) ve ordusuyla ona katılması. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/en-ney-iron-cage-1815-olgular.md (Senat, Welschinger 1893, Pairs Odasi ifadeleri, The Times 1815, Wikipedia EN, Bristorian, StoryMap Yonne).
+# CANLANDIRMA: A = mares al rolu (kurgu), B = saray mensubu rolu (kurgu); replikler belgeli soz degildir. Belgeli: 7 Mart audiyansinda "iron cage" vaadi (reportedly; kelimeler tartismali), 14 Mart bildirisi, 18 Mart Auxerre.
+# Kisi kontrolu: Ney 7.12.1815, Louis XVIII 1824, Napolyon 1821; yasayan ozel kisi, suren dava, cocuk yok.
+# Karakterler: A (sol) = wojakland 1800s_soldier_wojak (shako, kirmizi-lacivert ceket); B (sag) = kutuphane 5_Brainlet/1785 (peruk, kirmizi kaftan; b_sok ters kose yuzu chars/uret.py).
+# Arka plan: Fontainebleau, Cour des Adieux (1890 photochrom, PD). Kanit: 1) Gerard portresi ~1805 2) Ney'in bildirisi (son kare).
+id: en-ney-iron-cage-1815
+kanal: en  # Wojak Past Files
+title: "A marshal reportedly vowed to bring Napoleon back in a cage"
+
+music: kanal
+
+scenes:
+  # 1) KANCA - A (sol)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "I'll bring Napoleon back\nin an iron cage"
+
+  # 2) B (sag)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "And your soldiers,\nwill they obey?"
+
+  # 3) A
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "They follow me\nanywhere"
+
+  # 4) KART - ileri zaman
+  - type: card
+    duration: 1.5
+    text: "Days later"
+
+  # 5) TERS KOSE - B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.7
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, Ney\njoined Napoleon?"
+
+  # 6) KANIT 1 - Gerard portresi
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) - Ney'in bildirisi
+  - type: evidence
+    duration: 2.0
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  A marshal reportedly vowed to bring Napoleon back in a cage
+  The full story is in the pinned comment 👇
+
+hashtags: [napoleon, marshalney, hundreddays]
+
+pinned_comment: |
+  Michel Ney was one of Napoleon's marshals, and in March 1815 he served the restored King Louis XVIII.
+
+  When Napoleon escaped from Elba and landed in France on 1 March 1815, the king sent Ney to stop him. At an audience in Paris on 7 March, Ney reportedly promised to bring Napoleon back in an iron cage. At his trial months later he said he did not remember saying it; he said only that Napoleon's venture was so reckless that, if caught, Napoleon would deserve an iron cage. The exact words are disputed.
+
+  On 14 March, at Lons-le-Saunier, Ney read his troops a proclamation declaring that the cause of the Bourbons was lost forever. On 18 March he met Napoleon at Auxerre. Napoleon entered Paris on 20 March; Louis XVIII had already left.
+
+  Ney was arrested that summer, condemned for treason by the Chamber of Peers, and shot by a firing squad in Paris on 7 December 1815.
+
+  The last frame is a framed printed copy of his proclamation. Its date line is hard to read, and sources give 13, 14 or 15 March. The characters and dialogue are invented.
+
+  Was it a plan all along, or did a single week change his mind?
+
+credits: "Marechal Ney (Francois Gerard, c. 1805, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Marechal_Ney.jpg (cropped); Ney Proclamation March 1815 (photo by Kurzon, 2010, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ney_Proclamation_March_1815.jpg (cropped to the text, contrast adjusted); Palais de Fontainebleau. La Cour des Adieux (Photoglob Co., 1890, Library of Congress LCCN2017659790, public domain), Wikimedia Commons https://commons.wikimedia.org/wiki/File:Palais_de_Fontainebleau._La_Cour_des_Adieux_LCCN2017659790.jpg (cropped, colors muted, darkened, blurred; Napoleon's farewell courtyard of 1814, not the place of the events)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a marshal and a courtier); the dialogue is invented and is not a documented quote. Documented (as reported): Ney promised Louis XVIII on 7 March 1815 to bring Napoleon back in an iron cage (his own trial testimony disputes the exact words), read a proclamation to his troops on 14 March at Lons-le-Saunier, and met Napoleon at Auxerre on 18 March (Senat de France, Welschinger 1893, The Times 1815)."
+  - "**Left out on purpose:** the troop count (sources say 6,000 or four regiments), the proclamation date (13, 14 or 15 March) and the execution scene. The first evidence frame is a c. 1805 portrait, not an image from 1815. The background is the Cour des Adieux at Fontainebleau, where Napoleon said goodbye to his Guard in April 1814; it is not where the events took place."
+  - "Suggested first comment: 'Ney never swore that, he only said Napoleon would deserve a cage.' Answer: that is Ney's own account at his trial; The Times of 1815 reported that he first denied and then acknowledged it, and the indictment says he swore it. The wording is disputed, so the title says reportedly."
+
+sources:
+  - "Senat de France, Le vol de l'Aigle et les Cent-jours (7 March audience, iron cage promise; 14 March proclamation; 18 March Auxerre): https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-proces-du-marechal-ney/le-marechal-ney/vol-de-laigle-et-cent-jours.html"
+  - "Senat de France, Proclamation lue par le marechal Ney a ses troupes le 14 mars 1815 (full text, La cause des Bourbons est a jamais perdue): https://www.senat.fr/fileadmin/cru-1797329324/import/files/fileadmin/Fichiers/Images/archives/D26/Marechal_Ney/Proclamation_lue_par_le_marechal_Ney_a_ses_troupes_le_14_mars_1815.pdf"
+  - "Henri Welschinger, Le marechal Ney 1815 (Plon, 1893), ch. I-III (audience of 7 March, Blacas report, Ney's words, Lons-le-Saunier): http://www.mediterranee-antique.fr/Auteurs/Fichiers/WXYZ/Welschinger/Ney/Ney_01.htm"
+  - "Proces du marechal Ney, Chambre des Pairs (indictment of 16 Nov 1815; Ney's testimony on the iron cage): http://marechal.ney.free.fr/Documents%20Ney/proces_ney.htm"
+  - "The Times (London), Nov 1815, trial reports (Ney first denied, then acknowledged the iron cage remark), via napoleon-series.org: https://www.napoleon-series.org/research/biographies/marshals/Ney/c_neytrial2.html"
+  - "Wikipedia EN, Michel Ney (arrest 3 Aug 1815, execution 7 Dec 1815, iron cage pledge): https://en.wikipedia.org/wiki/Michel_Ney"
+  - "Wikipedia EN, Hundred Days (landing 1 March 1815, Ney's defection, arrest): https://en.wikipedia.org/wiki/Hundred_Days"
+  - "The Bristorian, Napoleon escapes from Elba (Ney joined the Emperor at Auxerre on 18 March; Paris 20 March): https://www.thebristorian.co.uk/the-past-today/napoleonescapesfromelba"
+  - "StoryMap Yonne, Quand Napoleon traversait l'Yonne (18 March morning, meeting with Ney): https://s3.amazonaws.com/uploads.knightlab.com/storymapjs/1266b216247037c9408c0692391f9a84/quand-napoleon-traversait-lyonne/index.html"
+  - "GÖRSEL img/arka.jpg - 'Palais de Fontainebleau. La Cour des Adieux LCCN2017659790.jpg', Photoglob Co., 1890 (Library of Congress), kamu mali (commons.py bilgi, ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:Palais_de_Fontainebleau._La_Cour_des_Adieux_LCCN2017659790.jpg . Degisiklik: 875x875 kare kirpim (cerceve ve alt yazi disarida) -> 1080, renk x0,80, parlaklik x0,82, blur"
+  - "GÖRSEL img/ev_1.jpg - 'Marechal Ney.jpg', Francois Gerard, c. 1805 (olum 1837), kamu mali (ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:Marechal_Ney.jpg . Degisiklik: ust kisim kirpimi 1080x816"
+  - "GÖRSEL img/ev_2.jpg (son kare) - 'Ney Proclamation March 1815.jpg', Kurzon, 2010 (cerceveli 1815 baski bildirinin fotografi), kamu mali (ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:Ney_Proclamation_March_1815.jpg . Degisiklik: cerceve disarida, baslik ve ilk satirlara kirpim 1080x816, hafif autocontrast; satir sinirinda kirpim"
