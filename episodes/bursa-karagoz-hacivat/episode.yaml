@@ -1,0 +1,107 @@
+# bursa-karagoz-hacivat — Bursa'da anlatılan Karagöz ile Hacivat efsanesi (TDV İslâm Ansiklopedisi "Karagöz";
+# Türk Maarif Ansiklopedisi "Karagöz"; Türkiye Turizm Ansiklopedisi). Anlatılana göre Sultan Orhan zamanında Bursa'da bir
+# cami inşaatında Hacivat duvarcı, Karagöz demircidir; nükteli konuşmaları işçileri oyalar, inşaat gecikir, sultan ikisinin
+# de başını vurdurur, pişman olur; Şeyh Küşterî tasvirlerini perde arkasında oynatıp onu avutur. TDV: belge ya da kanıt yok.
+# Cami adı verilmez (Orhan Camii / Ulu Cami varyantı kronolojik olarak çelişir; Ulu Cami 1396-1399, Bayezid dönemi).
+# İskelet C2fa: A (usta) gecikmeyi söyler -> B (demirci) geçiştirir, şakaya devam -> A uyarır (baş gider) -> kart
+# -> B aynı kutu şok -> kanıt 1 Çekirge'deki Karagöz ve Hacivat anıtı (nerede), son kare deri tasvirler (kim oldukları).
+# Karakterler adsız; izleyici kim olduklarını son iki karede anlar. Konu adımı ve elenen adaylar RAPOR.md'de.
+
+id: bursa-karagoz-hacivat
+title: "Bursa efsanesi: şakasıyla cami inşaatını geciktiren iki işçi"
+
+# Sıra (el kitabı §6): önceki tr bölümü (assos-et-yiyen-tas) klasik çaldı -> konuya göre. Efsane, halk hikâyesi -> masal.
+music: masal
+
+scenes:
+  # 1) KANCA — A (sol), duvarcı ustası: padişah + cami + ölüm tehlikesi (tur 1 takipçi SHOULD 1)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.3
+    chars:
+      - {img: chars/usta_sakin.png, side: left, height: 0.50}
+    text: "Padişah camiyi soruyor,\nya fıkralar biter ya biz"
+
+  # 2) B (sağ), demirci: geçiştirir, şakaya devam (dramatik ironi)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.3
+    chars:
+      - {img: chars/demirci_sakin.png, side: right, height: 0.55}
+    text: "Bir şey olmaz usta,\nbir fıkra daha"
+
+  # 3) A: belgeli neden (TDV: işçiler nükteli konuşmalarını dinlemekten işi ihmal eder)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.3
+    chars:
+      - {img: chars/usta_sakin.png, side: left, height: 0.50}
+    text: "İşçiler bizi dinliyor,\nduvar yarım kaldı"
+
+  - type: card
+    duration: 1.5
+    text: "Bir süre sonra"
+
+  # 4) TERS KÖŞE — B, aynı kutu, şok yüz. TDV: sultan "ikisinin de başlarını vurdurmuş" (cellat canlandırma)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.3
+    chars:
+      - {img: chars/demirci_sok.png, side: right, height: 0.55}
+    text: "Bekle, cellat neden\nbize doğru geliyor"
+
+  # kanıt 1: Bursa Çekirge'deki Karagöz ve Hacivat anıtı; son kare (cevap: kim oldukları): deri Karagöz ve Hacivat tasvirleri
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_1.jpg]
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_2.jpg]
+
+cover_scene: 1
+cover_at: 1.0
+
+caption: |
+  Bursa efsanesi: şakasıyla cami inşaatını geciktiren iki işçi
+  Olayın tamamı sabit yorumda 👇
+hashtags: [bursa, efsane, tarih]
+
+pinned_comment: |
+  Karagöz ile Hacivat'ın, Bursa'da Sultan Orhan zamanında bir cami inşaatında çalışırken öldürüldüğü anlatılır. Efsaneye göre Hacivat inşaatta duvarcı, Karagöz ise demirciydi.
+
+  İkisinin nükteli atışmaları öteki işçileri işten alıkoydu ve caminin yapımı gecikti. Bunu duyan Sultan Orhan, ikisinin de başını vurdurdu, ama kısa süre sonra pişman oldu. Şeyh Küşterî, iki işçinin tasvirlerini bir perdenin arkasında oynatarak sultanı avuttu. Karagöz gölge oyununun böyle doğduğu anlatılır.
+
+  Kimi anlatımda yalnız Karagöz idam edilir, kimisinde padişah Yıldırım Bayezid'dir. Birçok anlatım camiyi Ulu Cami olarak verir; oysa Bursa Ulu Camii 1396-1399 arasında, Orhan Gazi'den sonra yapıldı. TDV İslâm Ansiklopedisi bu hikâyenin daha çok karagözcülerin kendi aralarında anlattığı bir rivayet olduğunu, belgesinin bulunmadığını ve Şeyh Küşterî'yi Karagöz'e bağlayan bir kaynak olmadığını yazar. Aynı maddeye göre gölge oyunu Osmanlı'ya büyük olasılıkla 16. yüzyılda Mısır'dan geldi. UNESCO, Karagöz'ü 2009'da İnsanlığın Somut Olmayan Kültürel Mirası listesine aldı.
+
+  Videodaki usta ve demirci canlandırmadır, sözleri alıntı değildir. Sondan bir önceki kare, Bursa Çekirge'de Karagöz Müzesi'nin karşısındaki Karagöz ve Hacivat anıtıdır; anıtın arkasında temsilî mezar taşları vardır. Son kare, British Museum'daki deri Karagöz ve Hacivat tasvirleridir. Arka plan Bursa'daki Orhan Gazi Camii'dir.
+
+  Sence bu efsane haksız bir idamın hatırası mı, yoksa halkın sevdiği iki kahramana yazdığı bir geçmiş mi?
+
+credits: "Bursa Gazi Orhan Mosque Exterior 7212-473 (Dosseman, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; kırpıldı, renk düzeltildi, bulanıklaştırıldı), Wikimedia Commons; Karagöz and Hacivat Monument 6030 (Dosseman, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; kırpıldı), Wikimedia Commons; Karagoz and Hacivat, Turkey - British Museum (Daderot, CC0; kırpıldı), Wikimedia Commons"
+ai_generated: false
+
+ek_maddeler:
+  - "**Video bir canlandırmadır:** usta ve demirci kurgu karakterlerdir, ekrandaki sözler alıntı değildir. Belgeli olan efsanenin kendisidir (TDV İslâm Ansiklopedisi 'Karagöz', Türk Maarif Ansiklopedisi): Sultan Orhan zamanında Bursa'da bir cami inşaatında Hacivat duvarcı, Karagöz demircidir; işçiler onları dinlerken inşaat gecikir, sultan ikisinin de başını vurdurur. TDV'ye göre bu rivayetin belgesi yoktur."
+  - "Yorumlarda 'Ulu Cami Orhan zamanında değil' gelirse: 'Doğru, Ulu Cami 1396-1399'da Yıldırım Bayezid döneminde yapıldı; bu yüzden videoda cami adı yok ve efsane anlatılana göre diye anılıyor. Kimi anlatımda padişah Bayezid'dir.' 'Karagöz Mısır'dan geldi' gelirse: 'Evet, TDV'ye göre gölge oyunu Osmanlı'ya büyük olasılıkla 16. yüzyılda Mısır'dan geldi; Bursa hikâyesi halk efsanesidir.'"
+  - "Son kare British Museum'daki deri Karagöz ve Hacivat tasvirleridir (Daderot, CC0); sondan bir önceki kare Bursa Çekirge'deki Karagöz ve Hacivat anıtıdır (Dosseman, CC BY-SA 4.0)."
+  - "İlk yorum önerisi: \"Bursa'da Çekirge'deki Karagöz anıtını görenler var mı?\""
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+
+sources:
+  - "SERT FİLTRE: 14. yüzyıla bağlanan halk efsanesi; yaşayan özel kişi, son 10 yılda ölen, çocuk, süren dava yok (araştırma 21.12.2026)."
+  - "Efsane (Sultan Orhan zamanı, Bursa'da bir cami; Hacivat duvarcı, Karagöz demirci; işçilerin işi ihmal etmesi; sultanın ikisinin de başlarını vurdurması; Şeyh Küşterî'nin tasvirleri oynatması; 'hiçbir belge veya kanıt yok'; 16. yy Mısır bağlantısı): TDV İslâm Ansiklopedisi 'Karagöz' https://islamansiklopedisi.org.tr/karagoz"
+  - "Aynı rivayet (Sultan Orhan, 1324-1362; 'öldürtmüş'): Türk Maarif Ansiklopedisi 'Karagöz' https://turkmaarifansiklopedisi.org.tr/karagoz ; Türkiye Turizm Ansiklopedisi 'Karagöz Hacivat' (Hacivat duvarcı, Karagöz demirci; idam; Ulu Cami Bayezid zamanında) http://turkiyeturizmansiklopedisi.com/karagoz-hacivat ; UNIMA WEPA 'Turkey' https://wepa.unima.org/en/turkey/"
+  - "Varyantlar (yalnız Karagöz idamı, Bayezid/Ulu Cami): Dergi Bursa https://www.dergibursa.com.tr/perdenin-ardindaki-karagoz-efsanesi/ ; Hürriyet Seyahat (18.12.2018) https://www.hurriyet.com.tr/seyahat/karagozun-memleketinde-bir-cevelan-41054379"
+  - "Bursa Ulu Camii 1396-1399: https://www.ulucamibursa.com/tarihce ; https://rota.bursa.com.tr/en/mekanlar/ulucami-40"
+  - "Çekirge'deki sembolik mezar (taş 1892'de belgesiz dikildi, Selim Nüzhet Gerçek'e göre): https://www.karagoz.net/bursa.htm ; Habertürk (2015) https://www.haberturk.com/kultur-sanat/haber/1117675-karagoz-fetvayla-kurtulmus ; anıt yeri: Kültür Portalı https://www.kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/karagoz-ve-hacivat-aniti"
+  - "UNESCO 2009 kaydı: https://ich.unesco.org/en/RL/karagoz-00180"
+  - "GÖRSEL img/arka.jpg — 'Bursa Gazi Orhan Mosque Exterior 7212-473.jpg', Dosseman, 2014, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Bursa_Gazi_Orhan_Mosque_Exterior_7212-473.jpg. Değişiklik: 1920 px kopyadan kare kırpım (250,0,1200,950; alttaki ziyaretçi, korkuluk, bayrak, tabela dışarıda), 1080 px, kemer altındaki 3 küçük lamba bulanık yamayla örtüldü, renk 0,72, parlaklık 1,0; render bulanıklığı 2,3"
+  - "GÖRSEL img/kanit_1.jpg — 'Karagöz and Hacivat Monument 6030.jpg', Dosseman, 2004, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Karag%C3%B6z_and_Hacivat_Monument_6030.jpg. Bursa Çekirge'deki çini rölyef anıt (Türkiye'de kalıcı kamu alanındaki eser, panorama özgürlüğü). Değişiklik: kırpım (200,0,1640,1088), 1080x816, açık gökyüzü ~%10 karartıldı"
+  - "GÖRSEL img/kanit_2.jpg (son kare) — 'Karagoz and Hacivat, Turkey - British Museum - DSC00216.jpg', Daderot, 2024, CC0: https://commons.wikimedia.org/wiki/File:Karagoz_and_Hacivat,_Turkey_-_British_Museum_-_DSC00216.jpg. Değişiklik: kırpım (0,110,1920,1561; bacaklardaki envanter yazısı dışarıda), 1080x816"
+  - "KARAKTERLER: A = wojakland 'Muslim Wojak' (muslim_wojak.png; öfkeli yüz sakinleştirildi), B = wojakland 'Muslim Wojak' (Muslim_Wojak.png; hafif gülümseme, ters köşe yüzü çizildi); chars/uret.py. Tur 1'deki Muslim 2 Wojak ve Arab Chad görsel hakem MUST'ı üzerine çıkarıldı."
+  - "Kanıt 1'in yeri: Kültür Portalı 'Karagöz ve Hacivat Anıtı' (Çekirge Caddesi kuzeyindeki park) https://www.kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/karagoz-ve-hacivat-aniti ; Karagöz Evi Müzesi sayfası (sembolik perdede çini rölyef) https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/karagoz-evi-muzesi ; kulturmirasi.com (anıtın arkasında temsilî üç mezar taşı) https://www.kulturmirasi.com/karagoz-evi-muzesi/ ; Commons dosyası 'Bursa Karagöz Museum' kategorisinde."

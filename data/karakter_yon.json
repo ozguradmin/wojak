@@ -271,6 +271,10 @@
   "faces": "right",
   "file": "episodes/balikli-ayazma-1453/chars/genc_kesis_sakin.png"
  },
+ "2712e9d3faf7864859751ba606b36903f9b418a1": {
+  "faces": "right",
+  "file": "episodes/bursa-karagoz-hacivat/chars/demirci_sakin.png"
+ },
  "27f89d231f3a803f3d96833e3fd884c2da994c47": {
   "faces": "right",
   "file": "episodes/en-slotin-demon-core/chars/a_sok.png"
@@ -671,6 +675,10 @@
   "faces": "right",
   "file": "episodes/en-nobel-hitler/chars/a_sok.png"
  },
+ "54742cab1e544c05a5e050eb295a01804ca655c3": {
+  "faces": "right",
+  "file": "episodes/bursa-karagoz-hacivat/chars/usta_sakin.png"
+ },
  "548b7fdb3e12a46f298bf502844d415ad0dc6844": {
   "faces": "right",
   "file": "assets/kit/kurtarmaci_klasik/sakin.png"
@@ -930,6 +938,10 @@
  "73dd126a3da7c095be71bca6ebf409ca158d244e": {
   "faces": "right",
   "file": "episodes/canakkale-kayip-tabur/chars/ingiliz_er_a.png"
+ },
+ "742ef3be45322342fc39ff14a15ff2d95bf8f46c": {
+  "faces": "right",
+  "file": "episodes/bursa-karagoz-hacivat/chars/demirci_sok.png"
  },
  "744a6f80ad4b44c9191bb467e704d03c6b234c0e": {
   "faces": "right",
