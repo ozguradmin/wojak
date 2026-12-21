@@ -1,0 +1,106 @@
+# 9 Kasim 1989 (Dogu Berlin): SED sozcusu Schabowski'nin basin toplantisinda yeni seyahat kuralini "as far as I know, immediately" diye aciklamasi; sinirlar ayni gece acildi. Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgu/olgular-yedek.md (Wilson Center transkript, Chronik der Mauer, Wikipedia EN x2, Berlin.de, Bundesregierung, 1989.rrchnm.org).
+# CANLANDIRMA: A = parti sozcusu rolu (kurgu), B = muhabir rolu (kurgu). Belgeli soz yalniz "As far as I know... immediately" (S3, Almanca "sofort, unverzueglich"); S1, S2 ve S5 kurgu. Ters kose (S5) muhabirde: gercek kisiye uydurma tepki yok.
+# Kisi kontrolu: Schabowski 1.11.2015'te oldu (11 yil), adi videoda yok; muhabirin kimligi tartismali, adi yok; yasayan ozel kisi, suren dava, cocuk yok.
+# Karakterler: A (sol) = wojakland spanish_businessman_wojak (gri takim); B (sag) = wojakland news_reporter_wojak (lacivert takim; b_sok.png ters kose yuzu chars/uret.py).
+# Arka plan: Berlin Duvari, Kasim 1989 (Thiemard, CC BY-SA 2.0). Kanit: 1) Bundesarchiv basin toplantisi 9.11.1989 2) Duvar'dan parca koparan insanlar, Kasim 1989 (son kare).
+id: en-berlin-wall-schabowski-1989
+kanal: en  # Wojak Past Files
+title: "How a press conference answer opened the Berlin Wall"
+
+music: klasik
+
+scenes:
+  # 1) KANCA - A (sol)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "East Germans can cross\nto the West now"
+
+  # 2) B (sag)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Starting when?"
+
+  # 3) A - belgeli soz
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "As far as I know,\nimmediately"
+
+  # 4) KART - ileri zaman
+  - type: card
+    duration: 1.5
+    text: "Hours later"
+
+  # 5) TERS KOSE - B, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 1.8
+    chars:
+      - {img: chars/b_sok.png, side: right, height: 0.50}
+    text: "Wait, the Wall\nis open?"
+
+  # 6) KANIT 1 - basin toplantisi
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) - Duvar
+  - type: evidence
+    duration: 2.0
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  How a press conference answer opened the Berlin Wall
+  The full story is in the pinned comment 👇
+
+hashtags: [berlinwall, coldwar, history]
+
+pinned_comment: |
+  The Berlin Wall's crossings opened on the night of 9 November 1989, after an answer at a live press conference in East Berlin.
+
+  East Germany's leaders had been under pressure for weeks, as thousands of citizens left the country through other states and held mass protests at home. That day the party decided on a new travel rule that would ease permanent departures and private trips abroad. The spokesman, Günter Schabowski, was handed the note shortly before the press conference and, by his own later account, had not been fully briefed on it.
+
+  Near the end of the briefing at the International Press Center, he read the rule aloud. A reporter asked when it would take effect. Schabowski hesitated, then said: "As far as I know... immediately, without delay." The leadership had not meant the change to start that swiftly.
+
+  Western news agencies reported that the border was open. East Berliners gathered at the crossings that evening, and the guards, without clear orders, let them through. By that night the crossings were open, and in the following days people began chipping off pieces of the Wall.
+
+  Schabowski passed away in 2015. Historians still disagree on how much of it was a mistake. The two characters in the video are invented roles, and only the quoted answer is documented.
+
+  Was it a slip of the tongue, or was the Wall already doomed?
+
+credits: "Bundesarchiv, Bild 183-1989-1109-030 / Lehmann, Thomas / CC-BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/), via Wikimedia Commons (scaled; taken 9 November 1989); Berlin 1989, Fall der Mauer, Chute du mur 08 and 02, Raphaël Thiémard, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons (08 scaled; 02 adapted: cropped square, colors adjusted, blurred; taken in November 1989 per the photographer; the Wall, not the press center)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a party spokesman and a reporter); the dialogue is invented except the documented answer 'as far as I know, immediately' (German: 'sofort, unverzuglich'). The reporter's reaction after the card is invented. Documented: the spokesman read the new travel rule at the 9 November 1989 press conference, was asked when it takes effect, answered as above, and the border crossings opened that night (Wilson Center transcript, Chronik der Mauer, Berlin.de, Wikipedia)."
+  - "**Left out on purpose:** the name of the reporter who asked (accounts differ), the exact hour the first crossing opened (22:45 or 23:30 in different sources), and whether the answer was a mistake or improvised; the leadership had not intended such speed (Bundesregierung). The background is the Wall in November 1989, not the press center; evidence frame 2 shows people chipping at the Wall, day not specified (November 1989)."
+  - "Suggested first comment: 'He did it on purpose.' Answer: sources describe an improvised, slightly mistaken answer; no source says it was deliberate, and the later accounts differ, so the video only shows his words."
+
+sources:
+  - "Wilson Center Digital Archive, Transcript of Schabowski's press conference 9 Nov 1989, 6:53-7:01 pm (travel rule read aloud, 'When does that go into effect?', answer): https://digitalarchive.wilsoncenter.org/document/gunter-schabowskis-press-conference-gdr-international-press-center-653-701-pm"
+  - "Chronik der Mauer (Hertle), 9 November 1989 transcript ('Das tritt nach meiner Kenntnis ... ist das sofort, unverzueglich'): https://www.chronik-der-mauer.de"
+  - "Bundesregierung, 9 November a historically significant date (leaders had not intended to let citizens leave so swiftly; Schabowski died 1 Nov 2015): https://www.bundesregierung.de/breg-en/service/archive/archive/9-november-a-historically-signficant-date-411370"
+  - "Roy Rosenzweig Center, 1989 archive item (Schabowski had only recently received the regulations and had not read them carefully): https://1989.rrchnm.org/items/show/449.html"
+  - "Wikipedia EN, Fall of the Berlin Wall (press conference, note, borders opened that night): https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  - "Wikipedia EN, Guenter Schabowski: https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+  - "Berlin.de, Opening and fall of the Berlin Wall: https://www.berlin.de/en/history/"
+  - "GÖRSEL img/arka.jpg - 'Berlin 1989, Fall der Mauer, Chute du mur 02.jpg', Raphael Thiemard, 1989-11, CC BY-SA 2.0 (commons.py bilgi): https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_02.jpg . Degisiklik: kare kirpim, renk, parlaklik, blur"
+  - "GÖRSEL img/ev_1.jpg - 'Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg', Thomas Lehmann / Bundesarchiv, 9.11.1989, CC BY-SA 3.0 de (commons.py bilgi): https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg . Degisiklik: 1080 genislige olcekleme"
+  - "GÖRSEL img/ev_2.jpg (son kare) - 'Berlin 1989, Fall der Mauer, Chute du mur 08.jpg', Raphael Thiemard, 1989-11, CC BY-SA 2.0 (commons.py bilgi): https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_08.jpg . Degisiklik: 1080 genislige olcekleme"

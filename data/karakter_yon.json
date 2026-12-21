@@ -683,6 +683,10 @@
   "faces": "right",
   "file": "assets/kit/kurtarmaci_klasik/sakin.png"
  },
+ "54a9f5b7a65bb0aad17d6fa2b8a0b830d70c486b": {
+  "faces": "right",
+  "file": "episodes/en-berlin-wall-schabowski-1989/chars/a_sakin.png"
+ },
  "54d27899e8d2d5b7c539437018fb1cc443252dda": {
   "faces": "right",
   "file": "episodes/meryem-ana-evi-1891/chars/a_sakin.png"
@@ -971,6 +975,10 @@
   "faces": "right",
   "file": "episodes/en-palomares-fisherman/chars/admiral_sakin.png"
  },
+ "7799b3f0e377f67b9b48258fb067ecef2dbb00a0": {
+  "faces": "right",
+  "file": "episodes/en-berlin-wall-schabowski-1989/chars/b_sakin.png"
+ },
  "77df180b3dc0a513c0a812d6c2ac8e22d32f0dfb": {
   "faces": "right",
   "file": "episodes/en-franz-ferdinand-wrong-turn/chars/a_sakin.png"
@@ -1002,6 +1010,10 @@
  "7901787af90bd3f44183f56fc61e260ebbfd8039": {
   "faces": "right",
   "file": "episodes/en-palomares-fisherman/chars/admiral_sok.png"
+ },
+ "79f7f6ef53efcc35bc933825297150306dd13611": {
+  "faces": "right",
+  "file": "episodes/en-berlin-wall-schabowski-1989/chars/b_sok.png"
  },
  "7a5f374eb2a248cb4e6b21f844967a5fc742f100": {
   "faces": "right",
@@ -1254,6 +1266,10 @@
  "9ab8a15e8ca35843a712ff7b563645c7085be6df": {
   "faces": "right",
   "file": "episodes/pera-palas-anahtar-1979/chars/b_gazeteci_sok.png"
+ },
+ "9b89c2a589a4e1de4264b74bf54c17650b41eb3d": {
+  "faces": "right",
+  "file": "episodes/en-berlin-wall-schabowski-1989/chars/b_sakin.png"
  },
  "9be670926a436edfd45192ea709f0fb874b5fadd": {
   "faces": "right",
@@ -1810,6 +1826,10 @@
  "ec161ae5609fcdd12b714c564d031bd46972f2d9": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/tek_gozyasi.png"
+ },
+ "ec355a059625bc55ac57a8c994c3df8b11a21039": {
+  "faces": "right",
+  "file": "episodes/en-berlin-wall-schabowski-1989/chars/b_sok.png"
  },
  "ede385aef7cf2374126f33909203e5dc53c1987f": {
   "faces": "right",
