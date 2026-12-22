@@ -1,0 +1,106 @@
+# silifke-goksu-imparator-1190 — Kutsal Roma-Germen İmparatoru I. Friedrich Barbarossa, 10 Haziran 1190'da Silifke
+# yakınında Göksu'da (Saleph) boğuldu (2. damar: tuhaf ölüm / kader ironisi, Türkiye'de geçiyor).
+# Olgular: /tmp/arastirma/olgular.md (araştırmacı). En çok belgeli neden (çağdaş "Epistola de morte Friderici", Jacques de
+# Vitry, İbnü'l-Esîr, Ermeni katolikosunun mektubu): nehri geçti, karşı kıyıda yemek yedi, sıcakta ve aylık yorgunlukla
+# serinlemek için suya girdi ve boğuldu. "Köprü/sabırsızlık" belgeli değil: kullanılmadı. Nasıl boğulduğu tartışmalı
+# (atından düşme, kalp/soğuk su): hikâye metninde "farklı anlatılır".
+# Tur 3 (tur 2: görsel 7,5, takipçi 8; MUST yok): imparator düz MS-Paint 'holy_roman_emperor_smug_wojak' tabanına geçti (yüz
+# büyük, keşişle aynı aile), arka plan sol kenarı kırpıldı. Tur 2 (iki hakem 6/6): A şövalye -> keşiş (yüz küçüktü), imparator sıkı kırpım, kanıt 1 yalnız Türkçe levha satırları,
+# başlıkta ve metinde "serinlemek" kesin hüküm değil (anlatılana göre; Tyerman zayıf bulur), "bir aydır", Ermeni ayrıntısı çıktı.
+# İskelet C2fa: A keşiş uyarır (somut tehlike: buz gibi, akıntılı nehir) -> B imparator "Bir şey olmaz", belgeli neden
+# (sıcak, serinleme) -> kart -> A aynı kutuda şok: imparator sudan çıkmadı -> kanıt 1 Göksu kıyısındaki anma taşı levhası
+# (nerede), son kare 14. yy Sächsische Weltchronik minyatürü: taçlı imparator suda (cevap).
+# Şövalye kurgu bir karakterdir; imparatorun sözü belgeli nedene dayanır, tırnaklı alıntı değildir.
+
+id: silifke-goksu-imparator-1190
+title: "Konya'yı alan Barbarossa, Silifke'de Göksu'ya girdi"
+
+# El kitabı §6 sırası `klasik` derdi (önceki tr bölümü masal), ama üretim istemi eski kanal sesini (klasik = orijinal,
+# YouTube riski) yasaklıyor ve her short'ta `kanal` istiyor: ölüm/trajedi konusu, imza vals Gölge.
+music: kanal
+
+scenes:
+  # 1) KANCA — A keşiş (sol; seferdeki din adamı, kurgu): somut tehlike; nehir "çok hızlı" (Mektup), soğuk (Ermeni katolikosunun mektubu)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/kesis_sakin.png, side: left, height: 0.55}
+    text: "İmparatorum, bu nehir buz gibi,\nakıntısı adam sürüklüyor"
+
+  # 2) B imparator (sağ): belgeli neden — sıcakta serinlemek (Mektup, Jacques de Vitry, İbnü'l-Esîr)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/imparator_sakin.png, side: right, height: 0.55}
+    text: "Bir şey olmaz, bu sıcakta\nbiraz serinleyeceğim"
+
+  - type: card
+    duration: 1.5
+    text: "Bir süre sonra"
+
+  # 3) TERS KÖŞE — A keşiş, aynı kutu, şok yüz
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.8
+    chars:
+      - {img: chars/kesis_sok.png, side: left, height: 0.55}
+    text: "Bekle, imparator neden\nhâlâ sudan çıkmadı"
+
+  # kanıt 1 (nerede): Göksu kıyısındaki anma taşının levhası; son kare (cevap): taçlı imparator suda, kıyıda bakan adamlar
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_1.jpg]
+  - type: evidence
+    duration: 2.0
+    images: [img/kanit_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Konya'yı alan Barbarossa, Silifke'de Göksu'ya girdi
+  Olayın tamamı sabit yorumda 👇
+hashtags: [silifke, göksu, tarih]
+
+pinned_comment: |
+  Barbarossa'nın Göksu'da boğulması, 1190 yılında Silifke yakınında yaşanan ve Üçüncü Haçlı Seferi'nin seyrini değiştiren ani bir ölüm olarak bilinen bir olaydır. Kutsal Roma-Germen İmparatoru I. Friedrich, İtalyancada "kızıl sakal" anlamına gelen Barbarossa lakabıyla anılır; Osmanlı denizcisi Barbaros Hayreddin Paşa ile lakap benzerliği dışında bir bağı yoktur. Yaklaşık 67 yaşındaydı ve Kudüs'e yürüyen büyük bir ordunun başındaydı.
+
+  Ordusu 18 Mayıs 1190'da Selçuklu başkenti Konya'ya girdi. Ardından Toros Dağları'nı aşıp bir kestirme yoldan Silifke ovasına indi ve Göksu kıyısına ulaştı. Ortaçağ kaynaklarında nehrin adı Saleph'tir.
+
+  10 Haziran 1190'da imparator nehri geçti. Adı bilinmeyen, büyük olasılıkla din adamı olan bir sefer katılımcısının mektubuna göre karşı kıyıda öğle yemeği yedi, bir aydır süren zahmetin ardından serinlemek için suya girdi ve boğuldu. Haçlı tarihçisi Jacques de Vitry de büyük sıcaktan söz eder. Başka anlatılara göre ise uyarılara rağmen nehri geçmeye çalışırken akıntıya kapıldı ya da soğuk suyun etkisiyle kalbi durdu. Tarihçi Christopher Tyerman serinleme anlatısını daha zayıf bulur; nasıl boğulduğu kesin bilinmez.
+
+  Ölümünden sonra ordu dağıldı ve Akka önlerine yalnızca küçük bir bölümü ulaştı. Almanya'da anlatılan efsaneye göre imparator ölmedi, Kyffhäuser Dağı'nda uyuyor. 1971'de Almanya Büyükelçiliği Göksu'ya bakan bir noktaya iki dilli bir kitabe koydu; anıt 2012'de yol genişletmesi yüzünden yeni yerine taşındı.
+
+  Son kare, 14. yüzyıldan bir Alman kroniği olan Sächsische Weltchronik'te imparatoru suda gösteren minyatürdür.
+
+  Sizce Konya'yı alan bir orduyu Göksu mu durdurdu, yoksa yolun yorgunluğu mu?
+
+credits: "Göksu vadisi: 'KilGöksu04' (Ziegler175, 2004, CC BY-SA 3.0; kırpıldı, renk ve parlaklık düzeltildi, bulanıklaştırıldı); anma taşı: 'Gedenkstein Barbarossa Göksu02' (Ingeborg Simon, 2012, CC BY-SA 3.0; kırpıldı); son kare: Sächsische Weltchronik, 'Barbaross ertrinkt im Fluss Saleph' (14. yy, Staatsbibliothek zu Berlin, kamu malı; fotoğraf: Wuselig, CC0; kırpıldı), Wikimedia Commons. CC BY-SA 3.0: creativecommons.org/licenses/by-sa/3.0"
+ai_generated: false
+
+ek_maddeler:
+  - "**Video bir canlandırmadır:** karakterler kurgu, ekrandaki sözler belgeli alıntı değildir. Belgeli olan: I. Friedrich Barbarossa 10 Haziran 1190'da Silifke yakınında Göksu'da (Saleph) boğuldu; nasıl boğulduğu tartışmalıdır (çağdaş mektuba göre serinlemek için suya girdi, başka anlatılara göre atla geçerken akıntıya kapıldı). Keşiş karakteri kurgudur, mektubu yazan din adamını temsil etmez. Arka plan Göksu vadisinden (Toroslar) bir görüntüdür, olayın tam noktası değildir."
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "İlk yorum önerisi: Bu Barbarossa, Barbaros Hayreddin Paşa değil; 1190'da Göksu'da boğulan Alman imparatoru I. Friedrich. Sizce ordu neden dağıldı?"
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+
+sources:
+  - "Ölüm tarihi, yer, belgeli neden (serinlemek için suya girdi): anonim çağdaş mektup 'Epistola de morte Friderici imperatoris', W. L. North çevirisi: https://carleton-wp-production.s3.amazonaws.com/uploads/sites/83/2019/06/Letter_on_the_Death_of_Frederick_Barbarossa.pdf"
+  - "Konya 18 Mayıs 1190, Silifke ovası, Göksu (Kalykadnos), ölüm anlatılarının farkı, ordunun dağılması: Ebru Altan, 'Haçlı Orduları'nın Anadolu'da Selçuklu Topraklarına Son Girişi', Tarih Dergisi 68 (2018), İÜ: https://iupress.istanbul.edu.tr/tr/journal/tjh/article/hacli-ordularinin-anadoluda-selcuklu-topraklarina-son-girisi-imparator-friedrich-barbarossanin-hacli-seferi-1189-1190"
+  - "10 Haziran 1190 Pazar, ölüm mekanizmasının tartışmalı olduğu, ordunun dağılması: C. Tyerman, God's War (2006), böl. 13: https://erenow.org/postclassical/godswaranewhistoryofthecrusades/16.php"
+  - "Yaş (~67), Jacques de Vitry ve İbnü'l-Esîr anlatıları, Kyffhäuser efsanesi: https://en.wikipedia.org/wiki/Frederick_Barbarossa"
+  - "Konya muharebesi 18 Mayıs 1190: https://en.wikipedia.org/wiki/Battle_of_Iconium_(1190)"
+  - "Haçlı Seferleri ansiklopedisi, 'Frederick I Barbarossa of Germany': https://erenow.org/postclassical/crusades/337.php"
+  - "Silifke anma kitabesi (1971, Almanya Büyükelçiliği; Silifke-Mut yolu 9. km): https://en.wikipedia.org/wiki/Frederick_Barbarossa_Memorial_(Silifke) ; https://www.yumuktepe.com/frederich-barbarossa-aniti-nedim-ardoga/ ; AA 2011: https://www.aa.com.tr/tr/yasam/anita-yeni-yer-araniyor/414302"
+  - "Kyffhäuser efsanesi: https://damals.de/artikel/kaiser-rotbart-im-kyffhaeuser"
+  - "GÖRSEL img/arka.jpg — 'KilGöksu04.jpg', Ziegler175, 2004, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0): https://commons.wikimedia.org/wiki/File:KilG%C3%B6ksu04.jpg. Değişiklik: sağ kısımdan kare kırpım, Color 0.95, Brightness 1.20, renderda blur 2.8 (gorsel.py)"
+  - "GÖRSEL img/kanit_1.jpg — 'Gedenkstein Barbarossa Göksu02.jpg', Ingeborg Simon, 2012, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Gedenkstein_Barbarossa_G%C3%B6ksu02.jpg. Değişiklik: özgünden (3456x4404) Türkçe 8 satırın 904x485 kırpımı, 1080x579"
+  - "GÖRSEL img/kanit_2.jpg (son kare) — 'Sächsische Weltchronik- Barbaross ertrinkt im Fluss Saleph-Crop-WUS04509.jpg', eser: Sächsische Weltchronik, Kuzey Almanya, 14. yy ilk çeyreği, Staatsbibliothek zu Berlin (Ms. germ. fol. 129), {{PD-old-100-expired}}; fotoğraf: Wuselig, {{Cc-zero}}: https://commons.wikimedia.org/wiki/File:S%C3%A4chsische_Weltchronik-_Barbaross_ertrinkt_im_Fluss_Saleph-Crop-WUS04509.jpg. Değişiklik: kırpım 1680x1120 -> 1080x720"
+  - "Karakterler: wojakland 'sad_monk_wojak' (3x büyütüldü, göz bebekleri ve ters köşe yüzü chars/uret.py), 'holy_roman_emperor_smug_wojak' (3x büyütüldü; sırıtan göz/ağız yerine sakin yüz, saç ve sakal kızıla boyandı)"
+  - "Ansbert anlatısı (uyarılara rağmen atla geçme) ve Tyerman'ın serinleme anlatısını zayıf bulması: Altan 2018 s. 25 ve Tyerman böl. 13 (yukarıda); Haçlı Seferleri ansiklopedisi (yukarıda)"
+  - "Jacques de Vitry 'büyük sıcak', İbnü'l-Esîr 'yıkanmak için indi': https://en.wikipedia.org/wiki/Frederick_Barbarossa ; Altan 2018 dn. 35 (Ermeni katolikosunun mektubu: serinlemek için suya girdi)"

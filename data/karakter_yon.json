@@ -191,6 +191,10 @@
   "faces": "right",
   "file": "episodes/demre-noel-baba-kemik-1087/chars/denizci_sok.png"
  },
+ "172d1e31b4e574c21bc95148583d7921007a50a9": {
+  "faces": "right",
+  "file": "episodes/silifke-goksu-imparator-1190/chars/kesis_sakin.png"
+ },
  "173f67dd8f5e1801fb59b653c30d06ea94a31127": {
   "faces": "right",
   "file": "episodes/en-vasa-1628/chars/a_sakin.png"
@@ -1647,6 +1651,10 @@
   "faces": "right",
   "file": "episodes/en-boston-molasses-flood/chars/b_sakin.png"
  },
+ "d3a9e1ceae90fa35ac725889a0ce35d3309a85a9": {
+  "faces": "right",
+  "file": "episodes/silifke-goksu-imparator-1190/chars/kesis_sok.png"
+ },
  "d41210ecfc9bc69f57b5789a0522226b8bcd1e21": {
   "faces": "right",
   "file": "episodes/balikli-ayazma-1453/chars/kesis_sakin.png"
@@ -1670,6 +1678,10 @@
  "d5503a7c300abfbf79165acd4752d281c46c2457": {
   "faces": "right",
   "file": "episodes/goeben-fes-1914/chars/denizci_sakin.png"
+ },
+ "d57380c56d4f9a2fb797571acb034c6b07d591c5": {
+  "faces": "right",
+  "file": "episodes/silifke-goksu-imparator-1190/chars/imparator_sakin.png"
  },
  "d6a7b4ef68c78b554f5e53024bde40516eca0bb3": {
   "faces": "right",
