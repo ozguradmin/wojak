@@ -407,6 +407,10 @@
   "faces": "left",
   "file": "episodes/en-nazi-saboteur-fbi/chars/a_sakin.png"
  },
+ "37a7290604ec1a62118d5071eddf1fe844a08c68": {
+  "faces": "left",
+  "file": "episodes/en-cicero-fake-pounds/chars/a_sok.png"
+ },
  "37fe62790bb19cad294b3d71d14ae432933451ab": {
   "faces": "right",
   "file": "episodes/en-dday-crossword-1944/chars/b_sok.png"
@@ -1434,6 +1438,10 @@
  "b0fe0c1fea5b132f023bc504e29835a110daff35": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kelsey_v2_kararli.png"
+ },
+ "b12b5e604f17ca0bfc7c16e2496a96aaaa8ab3c5": {
+  "faces": "left",
+  "file": "episodes/en-cicero-fake-pounds/chars/a_sakin.png"
  },
  "b17e7d9c922e73169efabef67faa97abb518842c": {
   "faces": "right",

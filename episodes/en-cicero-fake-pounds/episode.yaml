@@ -1,0 +1,108 @@
+# Ekim 1943 - Mart 1944 (Ankara): Ingiliz buyukelcisinin uşağı Elyesa Bazna ("Cicero") belge sattı; odemenin onemli bolumu sahte Operation Bernhard sterlini (CIA kaynakli iki metin). Wojak Past Files (kanal: en).
+# Olgu notu: /tmp/arastirma/olgular.md (Heatts/CIA 1995, Ruffner/CIA 2002, Warfare History Network, La Brujula Verde, Wikipedia EN x2, Bank of England Museum).
+# CANLANDIRMA: A = usak rolu (kurgu), B = Alman istihbarat gorevlisi rolu (kurgu). Replikler kurgu; belgeli olan: usak belge sattı, para sterlindi, bir kismi sahte Bernhard notlariydi, savastan sonra anladi.
+# Kisi kontrolu: Bazna 21.12.1970'te oldu (56 yil), buyukelci 1971; videoda isim yok (Cicero adi bile yok); Moyzisch ve sekreter adlari hicbir yerde yok. Cocuk, suren dava, yasayan ozel kisi yok.
+# Karakterler: A (sol) = wojakland bow_tie_suit_wojak (papyon, yelek; a_sok.png ters kose yuzu chars/uret.py); B (sag) = wojakland grey_suit_wojak (gri takim).
+# Arka plan: Ankara Gari (1937 yapisi, bugunku renkli foto, Gargarapalvin CC BY 4.0). Kanit: 1) Spy Museum vitrini 10 sterlin 2) 5 sterlin Bernhard sahtesi (son kare).
+id: en-cicero-fake-pounds
+kanal: en  # Wojak Past Files
+title: "The British ambassador's valet who spied for the Nazis"
+
+music: ironik
+
+scenes:
+  # 1) KANCA - A (sol)
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "I'm the British ambassador's\nvalet, want his secrets?"
+
+  # 2) B (sag)
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/b_sakin.png, side: right, height: 0.50}
+    text: "Deal, Berlin will pay in pounds"
+
+  # 3) A
+  - type: dialog
+    duration: 2.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sakin.png, side: left, height: 0.50}
+    text: "Pleasure doing business"
+
+  # 4) KART - ileri zaman
+  - type: card
+    duration: 1.5
+    text: "Some time later"
+
+  # 5) TERS KOSE - A, ayni kutu, yuz varyanti
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/a_sok.png, side: left, height: 0.50}
+    text: "Wait, the Nazis paid me\nfake pounds?"
+
+  # 6) KANIT 1 - Spy Museum vitrini
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_1.jpg]
+
+  # 7) KANIT 2 (son kare) - 5 sterlin sahtesi
+  - type: evidence
+    duration: 1.5
+    images: [img/ev_2.jpg]
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  The British ambassador's valet who spied for the Nazis
+  The full story is in the pinned comment 👇
+
+hashtags: [ww2, spies, history]
+
+pinned_comment: |
+  The Cicero affair was a Second World War spy case in Ankara, Turkey, in which the valet of Britain's ambassador sold photographed secret papers to Nazi Germany.
+
+  Elyesa Bazna, born in Pristina in 1904, was valet to Sir Hughe Knatchbull-Hugessen, Britain's ambassador to Turkey. From autumn 1943 he reportedly photographed documents from the ambassador's study, and in late October he sold the first film to German intelligence. He became known as Cicero.
+
+  He was paid in British pounds, reportedly around £300,000 in total. CIA-published accounts say that part of it was counterfeit: notes from Operation Bernhard, a Nazi forgery program first meant to flood Britain with fake money, later used to pay spies. How much was fake is disputed (about half to nearly all).
+
+  The papers mentioned the code name Overlord, but the Germans reportedly did not act on it.
+
+  After the war, a bank reportedly exposed the notes he used to pay builders for a hotel as fakes, and the plan collapsed. He was reportedly jailed for a time for passing counterfeit money, sued West Germany for compensation and lost. He passed away in Munich in 1970.
+
+  The valet and the officer in the video are invented roles, and the dialogue is fictional. The banknotes shown are Operation Bernhard forgeries, not the ones he received, and the background is a 1937 building in Ankara, not the embassy.
+
+  Was he a clever spy or just a greedy valet?
+
+credits: "Ankara Garı, Ankara (24.03.2023) 82, Gargarapalvin, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons (cropped square, colors adjusted, blurred; the station building in Ankara, photographed in 2023); Forged British Bank Note from Operation Bernhard - www.joyofmuseums.com - International Spy Museum, Joyofmuseums, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons (scaled); 5£ Bernhard forgery with watermark, Bruce C. Cooper (scan CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/; the note is public domain, PD-UKGov), via Wikimedia Commons (cropped to the front of the note, scaled)"
+
+ai_generated: false
+
+ek_maddeler:
+  - "**Dramatization:** the two characters are fictional roles (a valet and a German intelligence officer); the dialogue is invented. Documented: the British ambassador's valet in Ankara sold photographed British papers to German intelligence in 1943-44, he was paid in pounds, part of the payment was counterfeit Operation Bernhard notes, and he learned this after the war (CIA Studies in Intelligence texts by Heatts and Ruffner; Warfare History Network; Wikipedia EN)."
+  - "**Left out on purpose:** the amounts (the first payment is given as 20,000 or 5,000 pounds), the share of fake notes (about half to nearly all), who named him Cicero, and any claim that he warned the Germans about D-Day (the papers mention the code name Overlord, but the Germans reportedly did not act on it). The background is the Ankara railway station building (completed 1937) photographed in 2023, not the embassy; the evidence frames show Operation Bernhard forgeries (a 10 and a 5 pound note), not the notes he was paid with."
+  - "Suggested first comment: 'He gave the Nazis D-Day.' Answer: the papers mentioned the code name Overlord, but the Germans reportedly did not act on it and never linked it to Normandy (Heatts, CIA; Warfare History Network; La Brujula Verde); the video does not claim he gave away D-Day."
+
+sources:
+  - "Heatts, Footnote to Cicero, CIA Studies in Intelligence (valet of the British ambassador; paid in pound notes; after the war claimed real money to replace the counterfeit money the Nazis gave him): https://www.cia.gov/resources/csi/static/Footnote-to-Cicero.pdf"
+  - "Ruffner, On the Trail of Nazi Counterfeiters, CIA Studies in Intelligence 46(2) (Cicero was paid in false British currency produced by Operation Bernhard); summary: https://covertcouncil.com/documents/bernhard-studies-article/"
+  - "Warfare History Network, WWII Nazi Spies: Cicero, 18 Dec 2023 (valet hired 1943; films sold to the SD; counterfeit notes exposed by a bank; suit against West Germany dismissed): https://warfarehistorynetwork.com/article/wwii-nazi-spies-cicero/"
+  - "La Brujula Verde (English), The incredible story of Elyesa Bazna, 15 Mar 2026 (counterfeit payment, jail, Overlord not linked to Normandy by the Germans): https://www.labrujulaverde.com/en/2026/03/the-incredible-story-of-elyesa-bazna-the-spy-who-warned-the-germans-of-the-d-day-landings-and-was-paid-with-counterfeit-money/"
+  - "Wikipedia EN, Elyesa Bazna (valet, Pristina 1904, jailed for counterfeit money, died Munich 1970; cites Foreign Office Cicero Papers 2005): https://en.wikipedia.org/wiki/Elyesa_Bazna"
+  - "Bank of England Museum blog, Operation Bernhard (Nazi attempt to pay spies and buy supplies with counterfeit notes), 26 Jan 2024: https://www.bankofengland.co.uk/museum/online-collections/blog/operation-bernhard"
+  - "Wikipedia EN, Operation Bernhard: https://en.wikipedia.org/wiki/Operation_Bernhard"
+  - "GÖRSEL img/arka.jpg - 'Ankara Garı, Ankara (24.03.2023) 82.jpg', Gargarapalvin, CC BY 4.0 (commons.py bilgi --ham: self|cc-by-4.0): https://commons.wikimedia.org/wiki/File:Ankara_Gar%C4%B1,_Ankara_(24.03.2023)_82.jpg . Degisiklik: kare kirpim, renk 0.70, parlaklik 0.95, blur"
+  - "GÖRSEL img/ev_1.jpg - 'Forged British Bank Note from Operation Bernhard - www.joyofmuseums.com - International Spy Museum.jpg', Joyofmuseums, CC BY-SA 4.0 (ham: self|cc-by-sa-4.0): https://commons.wikimedia.org/wiki/File:Forged_British_Bank_Note_from_Operation_Bernhard_-_www.joyofmuseums.com_-_International_Spy_Museum.jpg . Degisiklik: 1080 genislige olcek"
+  - "GÖRSEL img/ev_2.jpg (son kare) - '5£ Bernhard forgery with watermark.jpg', Bruce C. Cooper (tarama CC BY-SA 4.0; nesne PD-UKGov) (ham sayfadan dogrulandi): https://commons.wikimedia.org/wiki/File:5%C2%A3_Bernhard_forgery_with_watermark.jpg . Degisiklik: on yuz kirpimi, 1080 genislige olcek"
