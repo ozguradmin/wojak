@@ -5,7 +5,7 @@
     python tools/commons.py madde "Adamkayalar" ["Aizanoi" ...]                   # İLK BUNU DENE: Vikipedi maddesinin görselleri
     python tools/commons.py kategori "Titus Tunnel" [-n 30]                       # arama meşgulken: kategorinin dosyaları
     python tools/commons.py bilgi "File:Harbor in Moudros, Lemnos Greece.jpg"     # lisans + atıf satırı
-    python tools/commons.py indir "File:..." episodes/<id>/img/kaynak.jpg [--genislik 1280]
+    python tools/commons.py indir "File:..." episodes/<id>/img/kaynak.jpg [--genislik 1920]
     python tools/commons.py ia-ara "Lusitania warning 1915" [-n 10]
 
 Her oturum bu yardımcıyı /tmp altında yeniden yazıyordu (docs/OGRENILENLER.md, 21-28.10.2026); dersler burada:
@@ -307,7 +307,7 @@ def _gorsel_mi(icerik: bytes) -> bool:
         or icerik[:4] in (b"II*\x00", b"MM\x00*")
 
 
-def indir(baslik: str, hedef: Path, genislik: int = 1280, b: dict | None = None) -> tuple[Path, str]:
+def indir(baslik: str, hedef: Path, genislik: int = 1920, b: dict | None = None) -> tuple[Path, str]:
     """Standart küçük resim; inmezse md5 özgün yol (gerekirse standart genişliğe küçültülür). (yol, kullanılan url)."""
     b = b or bilgi(baslik)
     w = genislik_sec(genislik, b["genislik"] or 10 ** 6)
@@ -388,7 +388,7 @@ def main(argv=None) -> None:
     p = sp.add_parser("indir", help="standart genişlikte indir; olmazsa md5 özgün yol")
     p.add_argument("dosya")
     p.add_argument("hedef")
-    p.add_argument("--genislik", type=int, choices=STANDART, default=1280)
+    p.add_argument("--genislik", type=int, choices=STANDART, default=1920)   # 24.12: tam ekran 1080x1920, 1280 küçük kalıyor
     p.add_argument("--zorla", action="store_true", help="lisans kabul değilse de indir (telifli/ klasörü için)")
     p = sp.add_parser("ia-ara", help="Internet Archive araması (kimlik, yıl, lisans/haklar, başlık)")
     p.add_argument("sorgu")

@@ -513,7 +513,7 @@ açıklamaya "Son kare canlandırmadır; söz <yayın>, <tarih>" / en: "The fina
 **Kaynak sırası.** Commons (`commons.py`) → Internet Archive (kitap/gazete taraması:
 `archive.org/download/<id>/page/n<leaf>_w2000.jpg` ya da `_w4000`; sayfa → leaf için `<id>_page_numbers.json`, metin için
 `<id>_djvu.txt`) → LOC. Openverse güvenilmez (zaman aşımı); Chronicling America/loc.gov bu ortamdan 403 verebilir.
-Commons'ta küçük resmi yalnız standart genişlikte iste (temas sayfası 330/500; kullanılacak görsel 960/1280/1920);
+Commons'ta küçük resmi yalnız standart genişlikte iste (temas sayfası 330/500; kullanılacak görsel 1920, araçta varsayılan);
 `thumbnail_unscaled` dönen yol 429'da kalır. `commons.py` bunu ve geri çekilmeyi zaten yapar.
 **En hızlı yol (23.12): `commons.py madde "<yer>" "<ikinci yer>"`.** Yerin Türkçe ve İngilizce Vikipedi maddesindeki fotoğrafları
 boyut ve lisansıyla tek seferde listeler, arama motoruna uğramaz. Beğendiğin dosyanın kategorisinde daha iyisi olabilir: sonra `kategori`.
