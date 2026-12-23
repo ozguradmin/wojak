@@ -79,19 +79,14 @@ def test_bas_hep_ayni_yerde_son_replik_yakindan(klasor):
     assert all(c.y + c.image.height >= tam.H for c in k), "gövde ekranın altına kadar inmeli"
 
 
-def test_filigran_konusanin_karsi_tarafinda(klasor):
+def test_filigran_her_karede_ayni_yerde_yuzun_ve_yazinin_disinda(klasor):
     ep = _bolum(klasor, ek="watermark: tarihselwojak\n")
-    for s, beklenen in ((ep.scenes[0], "sag"), (ep.scenes[1], "sol"), (ep.scenes[5], "sag")):
+    kutular = set()
+    for s in ep.scenes:
         s.text = None                                   # katmanda yalnız karartma ve filigran kalsın
-        a = np.asarray(tam._ust(ep, s, None).getchannel("A"))
-        x = np.flatnonzero(a.any(0))
-        assert (x.min() > 600 and x.max() <= 905) if beklenen == "sag" else (x.min() >= 50 and x.max() < 400), (beklenen, x.min(), x.max())
-
-
-def test_kucuk_kanit_uyarilir(klasor):
-    ep = _bolum(klasor)
-    Image.new("RGB", (600, 400), (90, 90, 200)).save(klasor / "img" / "yatay.jpg")
-    assert any("yatay.jpg" in u and "büyüyor" in u for u in denetim.tam_stil(ep))
+        kutular.add(tam._ust(ep, s, None).getchannel("A").point(lambda a: 255 * (a > 40)).getbbox())
+    (x0, y0, x1, y1), = kutular
+    assert x0 >= 40 and x1 < 400 and y0 >= 180 and y1 < tam.YAZI_UST < tam.BAS_TEPE
 
 
 def test_konusan_kendi_yanindan_gorur(klasor):

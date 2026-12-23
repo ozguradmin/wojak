@@ -181,7 +181,7 @@ def test_commons_kucuk_resim_olmazsa_md5_yolu(commons, monkeypatch, tmp_path):
     Image.new("RGB", (2400, 1200), "gray").save(buf, "JPEG")
     istekler = []
 
-    def sahte_get(url, params=None, timeout=60):
+    def sahte_get(url, params=None, timeout=60, deneme=None):
         istekler.append(url)
         if "/thumb/" in url:
             raise commons.CommonsHatasi("4 denemede olmadı (HTTP 429)")
@@ -193,6 +193,26 @@ def test_commons_kucuk_resim_olmazsa_md5_yolu(commons, monkeypatch, tmp_path):
     assert istekler == [commons.thumb_url("File:Ornek dosya.jpg", 1280), commons.md5_url("File:Ornek dosya.jpg")]
     assert url == commons.md5_url("File:Ornek dosya.jpg")
     assert Image.open(yol).size == (1280, 640)    # özgün iner, standart genişliğe küçültülür
+
+
+@pytest.mark.parametrize("ozgun_iniyor", [True, False])
+def test_commons_orta_boy_dosya_once_ozgunden(commons, monkeypatch, tmp_path, ozgun_iniyor):
+    """1600 px'lik dosyanın küçük resmi 1280: önce özgünü BİR kez dener, olmazsa küçük resme döner."""
+    import io
+    istekler = []
+
+    def sahte_get(url, params=None, timeout=60, deneme=None):
+        istekler.append(("thumb" if "/thumb/" in url else "özgün", deneme))
+        if "/thumb/" not in url and not ozgun_iniyor:
+            raise commons.CommonsHatasi("1 denemede olmadı (HTTP 429)")
+        buf = io.BytesIO()
+        Image.new("RGB", (1280, 853) if "/thumb/" in url else (1600, 1066), "gray").save(buf, "JPEG")
+        return _Yanit(200, buf.getvalue())
+
+    monkeypatch.setattr(commons, "_get", sahte_get)
+    yol, _ = commons.indir("File:Orta.jpg", tmp_path / "k.jpg", 1920, {"genislik": 1600, "yukseklik": 1066})
+    assert istekler == ([("özgün", 1)] if ozgun_iniyor else [("özgün", 1), ("thumb", None)])
+    assert Image.open(yol).size == ((1600, 1066) if ozgun_iniyor else (1280, 853))
 
 
 def test_commons_atif_satiri(commons):
@@ -306,6 +326,8 @@ def test_arka_plan_doygunluk_ve_netlik(tmp_path):
                        rng.integers(0, 40, (800, 800))], -1)
     u = denetim.arka_plan(bg(doygun))
     assert any("çok doygun" in x for x in u) and any("çok keskin" in x for x in u)
+    los = np.stack([rng.integers(30, 90, (800, 800)), rng.integers(10, 30, (800, 800)), rng.integers(0, 12, (800, 800))], -1)
+    assert not any("çok doygun" in x for x in denetim.arka_plan(bg(los))), "loş sıcak ışık grileştirilmez (24.12, Avanos)"
 
 
 def test_baslik_ters_koseyi_soyluyor():
@@ -431,16 +453,29 @@ def test_ses_dogrusal_kazanc_ve_gorunur_uyari(tmp_path, monkeypatch, capsys):
     assert "normalize EDİLEMEDİ" in capsys.readouterr().out
 
 
-def test_kor_okuma_puani_sizdirmaz(capsys, tmp_path):
-    from tools import kor_okuma as k
-    k.main(["--ilk", "8", "--tohum", "3"])
-    ileti = capsys.readouterr().out
-    assert ileti.startswith("You are an independent rater") and "Scale anchors" in ileti
-    assert "kör puan" not in ileti and "ölçek" not in ileti and "Dikkat" not in ileti, "okuyucu eski puanı görmemeli"
-    assert "11 rows" in ileti and ileti.count("Replikler:") == 11
-    k.main(["--ilk", "8", "--tohum", "3", "--eslesme"])
+def test_kor_okuma_puani_sizdirmaz(capsys, tmp_path, monkeypatch):
+    """Kendi küçük listesiyle: canlı KONU_HAVUZU her gün elle değişiyor, eksik bir satırı üretimi durdurmamalı."""
+    spec = importlib.util.spec_from_file_location("kor_okuma_araci", KOK / "tools" / "kor_okuma.py")
+    k = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(k)
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs/KISA_REEL_EL_KITABI.md").write_text(
+        "## 5. Konu\n\n> Read no files. You are an independent rater.\n> Scale anchors. x\n\nPuan\n", encoding="utf-8")
+    konu = ("### {0}. Yer {0} · kör puan 14,{0}\n- **Başlık:** Baş {0}\n- **Replikler:** \"Kaç!\" · \"Neden?\"\n"
+            "- **Hikâye:** Kısa {0}.\n- **Dikkat:** gizli\n\n")
+    (tmp_path / "docs/KONU_HAVUZU.md").write_text(
+        "## A0. Hazır\n\n" + "".join(konu.format(n) for n in range(1, 6)) + "### 6. Yarım · kör puan 9\n- **Başlık:** Yarım\n\n"
+        "## Kullanılanlar\n- eski\n", encoding="utf-8")
+    monkeypatch.setattr(k, "KOK", tmp_path)
+    k.main(["--tohum", "3"])
+    c = capsys.readouterr()
+    assert c.out.startswith("You are an independent rater. Scale anchors") and "konu 6 atlandı" in c.err
+    assert not any(x in c.out for x in ("kör puan", "ölçek", "Dikkat", "14,")), "okuyucu eski puanı görmemeli"
+    assert "8 rows" in c.out and c.out.count("Replikler:") == 8       # 5 konu + 3 ölçek
+    k.main(["--ilk", "2", "--eslesme"])
     es = capsys.readouterr().out.splitlines()
-    assert len(es) == 11 and sum("ölçek" in x for x in es) == 3
+    assert len(es) == 5 and sum("ölçek" in x for x in es) == 3
     (tmp_path / "a.txt").write_text('Bir başlık | "Kaç!" · "Neden?" | Kısa hikâye.\n', encoding="utf-8")
     k.main(["--no", "--ek", str(tmp_path / "a.txt")])
-    assert "Bir başlık" in capsys.readouterr().out
+    c = capsys.readouterr().out
+    assert "Bir başlık" in c and "4 rows" in c

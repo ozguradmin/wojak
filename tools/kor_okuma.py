@@ -7,8 +7,9 @@
     python tools/kor_okuma.py --no --ek aday.txt     # yalnız kendi adayların; satır: Başlık | "replik" · "replik" | Hikâye
     ... --eslesme                                    # aynı seçeneklerle kod -> konu (okuyucuya VERME)
 
-Her okumaya izlenmesi bilinen üç bölüm de karışır (`--eslesme`de "ölçek"). Ölüdeniz 12'nin altında ya da Sokullu 11'in
-üstünde çıktıysa okuma bozuktur, yeni bir okuyucuyla yinele.
+Her okumaya izlenmesi bilinen üç bölüm de karışır (`--eslesme`de "ölçek"). Sokullu öteki ikisinin ortalamasından en az 2 puan
+düşük çıkmalı; çıkmadıysa okuma bozuktur, yeni bir okuyucuyla yinele. Üçünün ortalaması 11'dir: okuyucu 12 verdiyse bütün
+puanlarından 1 düş, 10 verdiyse 1 ekle (24.12'deki dört okumada böyle oturdu).
 """
 from __future__ import annotations
 
@@ -38,6 +39,8 @@ OLCEK = [
 def istem() -> str:
     t = (KOK / "docs" / "KISA_REEL_EL_KITABI.md").read_text(encoding="utf-8")
     m = re.search(r"^> Read no files\..*?(?=\n\n)", t, re.S | re.M)
+    if not m:
+        sys.exit("HATA: el kitabı §5'te '> Read no files.' ile başlayan okuyucu istemi bulunamadı")
     return " ".join(s[1:].strip() for s in m[0].splitlines()).replace("Read no files. ", "", 1)
 
 
@@ -45,8 +48,11 @@ def konular() -> list[tuple[str, str, str, str]]:
     t = (KOK / "docs" / "KONU_HAVUZU.md").read_text(encoding="utf-8")
     cik = []
     for m in re.finditer(r"^### (\d+)\. (.+?) · kör puan[^\n]*\n(.*?)(?=\n### |\n## |\Z)", t[t.index("## A0. "):], re.S | re.M):
-        al = lambda k: re.search(rf"\*\*{k}:\*\* (.*)", m[3])[1].strip()
-        cik.append((f"{m[1]}. {m[2]}", al("Başlık"), al("Replikler"), al("Hikâye")))
+        alan = [re.search(rf"\*\*{k}:\*\* (.+)", m[3]) for k in ("Başlık", "Replikler", "Hikâye")]
+        if not all(alan):   # liste her gün elle değişiyor; bir eksik satır bütün okumayı durdurmasın
+            print(f"UYARI: konu {m[1]} atlandı ({m[2]}): Başlık, Replikler ya da Hikâye satırı yok", file=sys.stderr)
+            continue
+        cik.append((f"{m[1]}. {m[2]}", *(x[1].strip() for x in alan)))
     return cik
 
 

@@ -52,7 +52,7 @@ repliğin asıl gerekçesi yukarıdaki 2025-26 karşılaştırmasıdır. Yani ye
 | Son replik | aynı kişi, **değişmiş yüz**, %10 daha yakından | yüzü sen, yakınlığı motor |
 | Arka plan | kareye kırpılmış `arka.jpg` değil **geniş kaynak fotoğraf** (yüksekliği ≥ ~1010 px); soldaki konuşan aynı fotoğrafın solunu, sağdaki sağını görür. Başka yer istersen `focus: [x, y]` | motor, gerekirse sen |
 | Kanıt kırpımı | dikey fotoğraf ekranı doldurur; yatay fotoğraf kareye yakın kırpılıp kendi bulanık hâlinin üstüne oturur. Konu yandaysa `focus`, belge/gazete/harita ise `kirp: false` | motor, gerekirse sen |
-| Filigran | `tarihselwojak`, konuşanın karşı tarafında, y=1500; kart ve kanıtta sağda | motor |
+| Filigran | `tarihselwojak`, sol üstte (x 50, y 196), her karede aynı yerde; altta çeneye biniyordu | motor |
 | Kapak | ilk kare (`cover_scene: 1`); son repliğin yüzü daha çarpıcıysa o. Tam ekran, ek yazı yok | sen |
 | Kapalı alan | alttaki ~360 px'i ve sağ kenarı Shorts'un başlığı ve düğmeleri örter; yüz ve yazı bunun dışında kalır. `frames` komutunun `serit_telefon.jpg` çıktısında bak | motor, sen kontrol et |
 

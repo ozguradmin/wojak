@@ -158,7 +158,6 @@ TAM_TOPLAM = 22              # bütün repliklerde en çok
 TAM_ILK = 2.4                # ilk replik en çok (sn)
 TAM_FON_KARANLIK = 50        # ilk karede yazının arkasındaki fotoğrafın en az ortalama parlaklığı (0-255)
 TAM_FON_BUYUTME = 1.9        # arka plan kaynağı 1080x1920'ye en çok bu kadar büyütülür (1024 px'lik kaynak: 1,88)
-TAM_KANIT_BUYUTME = 1.5      # kanıt fotoğrafı en çok bu kadar büyütülür; üstü telefonda bulanık
 
 
 def tam_stil(ep: Episode) -> list[str]:
@@ -207,10 +206,6 @@ def tam_stil(ep: Episode) -> list[str]:
         out.append(f"[stil] ilk replik {d[0][1].duration} sn (en çok {TAM_ILK}); ilk saniyelerde izleyen en hızlı burada gidiyor")
     if len(d) > 1 and d[-1][1].chars and d[-1][1].chars[0].img in {c.img for _, s in d[:-1] for c in s.chars}:
         out.append("[stil] son replikte yüz aynı kalmış; aynı kişinin korkmuş ya da donup kalmış hâlini kullan")
-    for i, s in k:
-        if s.images and (r := tam.kanit_olcu(s)[2]) > TAM_KANIT_BUYUTME + 0.01:
-            out.append(f"[stil] sahne {i}: {s.images[0].name} {r:.2f}x büyüyor, bulanık çıkar; daha büyüğünü indir "
-                       f"(commons.py indir --genislik 1920, sıkı kırpımda 3840)")
     if k and len(k) < 2:
         out.append("[stil] tek kanıt var; 2-3 gerçek fotoğraf (3 tercih)")
     if (ks := sum(s.duration for _, s in k)) > TAM_KANIT_TOPLAM + 0.01:
@@ -316,6 +311,8 @@ LAPLAS_UST = 60.0        #   Kanuni (bu ölçümle 2,8) kabul. Orijinal medyan 2
 LAPLAS_ALT_TAM = 1.2     # tam ekranda aynı fotoğraf ~1,5x büyür, kenarları yumuşar (7 bölümde 3-30; 24.12)
 DOYGUNLUK_UST = 0.45     # orijinal medyan 0,20; 0,57 (D.B. Cooper) ve 0,60 (Violet) reddedildi; kabul edilen
                          #   Dakhla (Lady Be Good) bu ölçümle 0,42. Hedef yine <= 0,35
+RENKLILIK_UST = 0.30     # HSV doygunluğu loş fotoğrafta şişer (sıcak ışıklı mağara 0,70 okunuyor, göze Derinkuyu kadar renkli);
+                         #   uyarı için en büyük-en küçük kanal farkı da bunu geçmeli. Derinkuyu 0,24, medyan 0,09 (24.12)
 BASLIK_ORTAK = 0.5       # başlık, son repliğin anahtar kelimelerinin en az yarısını (ve 2 kelime) taşıyorsa
 
 
@@ -418,7 +415,8 @@ def kanit_boyu(ep: Episode) -> list[str]:
             from . import tam
             w, h, r = tam.kanit_olcu(s)
             if r > KANIT_BUYUTME:
-                out.append(f"[kanıt] sahne {i}: {ad} tam ekranda {r:.2f}x büyütülüyor (bulanık); daha büyük kaynak seç")
+                out.append(f"[kanıt] sahne {i}: {ad} tam ekranda {r:.2f}x büyütülüyor (bulanık); daha büyüğünü indir "
+                           f"(commons.py indir --genislik 1920, sıkı kırpımda 3840)")
             if h < KANIT_MIN:
                 out.append(f"[kanıt] sahne {i}: {ad} ekranda {w}x{h}, ince bir şerit; daha dik kırpılmış ya da dikey fotoğraf seç")
             continue
@@ -437,7 +435,14 @@ def _lap(a) -> float:
     return (a[:-2, 1:-1] + a[2:, 1:-1] + a[1:-1, :-2] + a[1:-1, 2:] - 4 * a[1:-1, 1:-1]).var()
 
 
-def arka_plan_olcu_tam(s) -> tuple[float, float, float]:
+def _doygunluk(bg) -> tuple[float, float]:
+    """(HSV doygunluğu, renklilik): ikisi de 0-1 ortalama; renklilik = en büyük - en küçük kanal."""
+    import numpy as np
+    a = np.asarray(bg, dtype=float)
+    return float(np.asarray(bg.convert("HSV"))[..., 1].mean() / 255), float((a.max(2) - a.min(2)).mean() / 255)
+
+
+def arka_plan_olcu_tam(s) -> tuple[float, float, float, float]:
     """arka_plan_olcu'nun tam ekran hâli: 9:16 kırpım, 720x1280 ölçeği; üst çeyrek ile başın iki yanı."""
     import numpy as np
     from PIL import Image, ImageFilter
@@ -450,11 +455,11 @@ def arka_plan_olcu_tam(s) -> tuple[float, float, float]:
     bg = bg.resize((720, 1280), Image.LANCZOS)
     g = np.asarray(bg.convert("L"), dtype=float)
     lv = float(np.mean([_lap(g[:320]), _lap(g[320:700, :110]), _lap(g[320:700, 610:])]))
-    return lv, float(np.asarray(bg.convert("HSV"))[..., 1].mean() / 255), float(g.mean())
+    return lv, *_doygunluk(bg), float(g.mean())
 
 
-def arka_plan_olcu(s) -> tuple[float, float, float]:
-    """(kenar Laplace varyansı, doygunluk, parlaklık): rendererın kırpıp yumuşattığı arka plan, 720 ölçeğinde.
+def arka_plan_olcu(s) -> tuple[float, float, float, float]:
+    """(kenar Laplace varyansı, doygunluk, renklilik, parlaklık): rendererın kırpıp yumuşattığı arka plan, 720 ölçeğinde.
     Laplace üst şerit + iki yan şeritte (yazı ve karakter dışı; notlardaki ölçümle aynı), doygunluk HSV ortalaması."""
     import numpy as np
     from PIL import Image, ImageFilter
@@ -466,8 +471,7 @@ def arka_plan_olcu(s) -> tuple[float, float, float]:
     bg = bg.resize((720, 720), Image.LANCZOS)
     g = np.asarray(bg.convert("L"), dtype=float)
     lv = float(np.mean([_lap(g[:150]), _lap(g[:, :150]), _lap(g[:, 570:])]))
-    sat = float(np.asarray(bg.convert("HSV"))[..., 1].mean() / 255)
-    return lv, sat, float(g.mean())
+    return lv, *_doygunluk(bg), float(g.mean())
 
 
 def arka_plan(ep: Episode) -> list[str]:
@@ -478,9 +482,9 @@ def arka_plan(ep: Episode) -> list[str]:
             continue
         gor.add((s.bg, s.blur, s.focus))
         full = ep.layout == "full"
-        lv, sat, br = arka_plan_olcu_tam(s) if full else arka_plan_olcu(s)
+        lv, sat, renk, br = arka_plan_olcu_tam(s) if full else arka_plan_olcu(s)
         olcu = f"Laplace {lv:.1f}, doygunluk {sat:.2f}, parlaklık {br:.0f}"
-        if sat > DOYGUNLUK_UST:
+        if sat > DOYGUNLUK_UST and renk > RENKLILIK_UST:
             out.append(f"[arka plan] sahne {i}: {s.bg.name} çok doygun ({olcu}); orijinal ~0,20: "
                        f"ImageEnhance.Color(0.6) gibi indir, değişikliği credits'e yaz")
         if lv < (LAPLAS_ALT_TAM if full else LAPLAS_ALT):

@@ -195,8 +195,7 @@ Replikte özel ad başa sarmayı değiştirmiyor (68'e 70), kaydırmadan izleyen
 | Mardin medresesinin duvarındaki kan izi **23** (376K) · Kanlıdivane aslan çukuru 6,7 · Sarıkız: iftirayla zirveye bırakılan kız 6,4 · Ölüdeniz: oğluna inanmayan kaptan 6,0 · Alanya: idam mahkûmuna üç taş 5,8 (248K) · Sultanahmet'in altı minaresi 4,9 · Cehennem çukuru 4,1 · kapıyı cellat sanıp açmayan şehzade 4,1 · evin sekisinin altından 62 ölü 3,8 | Silifke'de boğulan imparator 0,2 · Cendere'nin sütunu 0,2 · Sokullu'nun duası 0,2 · Hope elması 0,4 · Hannibal 0,5 · Schliemann 0,5 · Gevher Nesibe 0,5 · Hacivat ile Karagöz 0,5 · Nika isyanı 0,6 · Sardes'in askeri 0,6 · Celsus 0,6 · denizaltı, uçak ve gar faciaları 0,6-0,7 |
 
 **Kör sınama (23.12).** İzlenmeyi bilmeyen üç ayrı okuyucu 61 bölümü puanladı. Aşağıdaki iki şartı geçen ve kör puanı 13/20 ve
-üstü olan 12 bölümün medyanı **2,9 kat**: 7'si 2 katı geçti, 0,8'in altında kalan yok. Öteki bölümlerin medyanı 0,9. Tek
-okuyucuyla da sonuç aynı çıkıyor. Aday sayısı da önemli: rastgele seçilen bölüm %26, 3 adayın en yüksek puanlısı %41, **8 adayın en
+üstü olan 12 bölümün medyanı **2,9 kat**: 7'si 2 katı geçti, 0,8'in altında kalan yok. Öteki bölümlerin medyanı 0,9. Aday sayısı da önemli: rastgele seçilen bölüm %26, 3 adayın en yüksek puanlısı %41, **8 adayın en
 yüksek puanlısı %55** ihtimalle 2 katı geçiyor; tutmama ihtimali %31'den %7'ye iniyor. Bu yüzden konu 8 adaydan ve kör puanla seçilir.
 
 **İki şart (biri "hayır"sa aday düşer):**
@@ -217,17 +216,21 @@ yüksek puanlısı %55** ihtimalle 2 katı geçiyor; tutmama ihtimali %31'den %7
 
 **Günün seçimi (~4 dk):**
 1. `docs/KONU_HAVUZU.md` **§A0**'ın ilk 10 konusunu oku (komut dosyanın başında): kaynağı bulunmuş, kısa replikleri yazılmış, kör puanı
-   verilmiş konular, en yüksek puan üstte. ↻ işaretli olan seçilmeden önce kör okuyucuya bir kez verilir.
-   En üstteki kullanılmamış 8 konu bugünün adaylarıdır. Yapılmış mı diye `teslim/` klasöründe grep'le.
-2. Kendi adayın varsa (tutan bir bölümün kardeşi, mevsim, yıldönümü) repliklerini yaz ve kör okuyucuya puanlat.
+   verilmiş konular, en yüksek puan üstte. Puan üç okumanın ortalamasıdır; "(tek okuma)" yazan konu seçilmeden önce bir kez daha
+   okutulur. En üstteki kullanılmamış 8 konu bugünün adaylarıdır. Yapılmış mı diye `teslim/` klasöründe grep'le.
+2. Kendi adayın varsa (tutan bir bölümün kardeşi, mevsim, yıldönümü) repliklerini yaz, **iki ayrı** kör okuyucuya puanlat, ortalamasını
+   al. Listedeki bir konunun repliğini değiştirdiysen o da böyle.
 3. İki şartı geçenlerin **en yüksek puanlısını** seç. Aradaki fark 1 puan ve altıysa önce tutan bölümün kardeşi, sonra son 3
    bölümden farklı olan. Kendi beğenin puanı değiştirmez.
 4. 13'ü geçen aday yoksa okuyucunun "sorun" notuna göre replikleri yeniden yaz ya da yeni aday bul; sınırı düşürme.
-5. §A0'da kullanılmamış konu 10'un altına indiyse o gün 3 yeni aday daha yaz, puanlat ve listeye ekle.
+5. §A0'da 13 ve üstü, fotoğrafı hazır konu 8'in altına indiyse o gün 3 yeni aday daha yaz, puanlat ve puan sırasına göre listeye ekle.
 
 **Kör okuyucu (Wojak TR Araştırmacı'nın YENİ bir iş parçacığı, ~1 dk, araştırmadan önce).** Olgu ya da görsel araştıran iş parçacığına
-verme: hikâyeyi bilen okuyucu kör değildir. Adaylarını şu biçimde ver: kod, başlık, replikler, hikâyenin iki cümlelik özeti,
-ilk kanıt fotoğrafı. Hangisini istediğini, eski puanları ve bu bölümü anlatma. İstem (sınamada kullanılan metin):
+verme: hikâyeyi bilen okuyucu kör değildir. **İletiyi araç hazırlar:** `python tools/kor_okuma.py --no 7 --ek aday.txt --tohum 2`
+(puansız, karışık, içinde ölçek için bilinen üç bölüm; her okuyucuya başka `--tohum`). Çıktıyı olduğu gibi yapıştır; hangisini
+istediğini, eski puanları ve bu bölümü anlatma. Kodların karşılığı: aynı komut + `--eslesme`. **Ölçeği denetle:** Sokullu, Ölüdeniz ile
+Mardin'in ortalamasından en az 2 puan düşük çıkmalı, çıkmadıysa okuma bozuktur, yeni okuyucuyla yinele. Üçünün ortalaması 11'dir: okuyucu
+12 verdiyse bütün puanlarından 1 düş, 10 verdiyse 1 ekle. İstemin metni (araç buradan okur, `>` satırlarını bozma):
 > Read no files. You are an independent rater of story drafts for 14-second Turkish vertical videos (dialogue between two ordinary
 > characters, ending on one real photo). For each draft give 1 or 0. ad: the lines contain NO proper name (person, dynasty, nation,
 > institution, place). iz: that object or place still stands in Turkey today and a visitor can go and see it. Then give 1-10.
@@ -243,9 +246,9 @@ ilk kanıt fotoğrafı. Hangisini istediğini, eski puanları ve bu bölümü an
 > olmaz, kardeş kardeşe kıymaz / Bekle, Geta'nın sütunu nereye gitti?" = cekim 4, ilk 3. Most drafts belong between 4 and 7.
 
 Puan = `cekim` + `ilk` (20 üzerinden). `acik` = 0 ise eksik adımı repliğe koyup yeniden puanlat. Sonucu RAPOR'a yaz.
-Okuyucu 23.12 akşamı Sonnet 5.6'ya geçti ve beş turda bilinen bölümlerle sınandı: Mardin (23 kat) 12-14, Ölüdeniz (6 kat) 12-14,5,
-Sokullu (0,2 kat) 6-8,5. Sınır 13 olarak kalır. Aynı metnin puanı turdan tura 1 puan oynar; bir replik değişince 3 puana kadar
-değişebilir, bu yüzden değiştirdiğin repliği yeniden puanlat.
+**Puan ne kadar güvenilir (24.12):** aynı 43 taslağı üç okuyucu ayrı ayrı okudu; ilişki 0,6-0,7, tek okuma 2-3 puan şaşabiliyor (bir
+konu 16 ve 11 aldı), üçünün ortalaması oturuyor. Bilinenler: Ölüdeniz (6 kat) 12, Mardin (23 kat) 12, Sokullu (0,2 kat) 8,7. Puan zayıfı
+ayıklar, en iyiyi söylemez; sınır 13 kalır. Bir replik değişince puan 3'e kadar oynar (beğenerek düzelttiğim on konudan üçü kötüleşti).
 **Okuyucuların en sık dört itirazı (60'tan fazla taslak):** "o, onu, şahları" kimi anlatıyor belli değil · cevap ikinci replikte
 verildiği için sona merak kalmıyor · son soru baştan bilinen şeyi yeniden soruyor · ilk cümle sakin bir bilgi cümlesi.
 **Kısa repliklerde yeni itirazlar (24.12, 50 taslak):** hikâyenin anahtarı ekrandan düşmüş (Alanya'dan "idam" çıkınca puan 16'dan 13'e
@@ -535,7 +538,8 @@ sahnede karşı yarı hep açıktadır, oraya da bak. Kenarda yarım kalan yapı
 kırpma; 9:16 kırpımda yerin tanınan parçası, varsa hikâyenin nesnesi (kaya, minare, kapı) **üst yarıda** görünsün (alt yarıyı konuşan
 kapatır), gökyüzünden ibaret kalmasın. Sürprizi fotoğraf bozacaksa (mumya, mozaik, kayadaki insanlar) arka planda yalnız yeri göster.
 Arka plan ilk kanıtla aynı fotoğrafın başka kırpımı olabilir; ayrı fotoğraf varsa o yeğdir. Hedef: parlaklık ~115-130,
-doygunluk 0,20-0,27 (en çok 0,30; gün batımı/kartpostal göğü reddedilir), kenar Laplace varyansı ~20 (720 ölçeği, yazısız
+doygunluk 0,20-0,27 (en çok 0,30; gün batımı/kartpostal göğü reddedilir; loş mağara ve zindanda sayı kendiliğinden yükselir, `check`
+uyarmıyorsa grileştirme, orta tonları aç: `im.point([round(255*(i/255)**0.62) for i in range(256)]*3)`), kenar Laplace varyansı ~20 (720 ölçeği, yazısız
 bölgede ya da `img/` dosyasında ölç). Blur: küçültülmüş keskin taş/iç mekân 1,2-1,8; yaprak/gökyüzü/zaten yumuşak 2,2-3,0.
 Renk: `ImageEnhance.Color(0,6-0,85)` + `Brightness(0,9-0,95)`; değişikliği `credits`'e yaz.
 

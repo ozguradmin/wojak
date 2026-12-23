@@ -75,11 +75,12 @@ def _retry_after(deger: str | None) -> float | None:
         return None
 
 
-def _get(url: str, params: dict | None = None, timeout: float = 60):
+def _get(url: str, params: dict | None = None, timeout: float = 60, deneme: int | None = None):
     """Kibar GET: istekler arası ARALIK, 429/503'te Retry-After ya da üstel geri çekilme, en fazla DENEME kez."""
     global _son
     son_hata = ""
-    for k in range(DENEME):
+    deneme = deneme or DENEME
+    for k in range(deneme):
         bekle = _son + ARALIK - time.monotonic()
         if bekle > 0:
             _bekle(bekle)
@@ -96,10 +97,10 @@ def _get(url: str, params: dict | None = None, timeout: float = 60):
             raise CommonsHatasi(f"HTTP {r.status_code}: {url}")
         if r is not None:
             son_hata = f"HTTP {r.status_code}"
-        if k + 1 < DENEME:
+        if k + 1 < deneme:
             ra = _retry_after(r.headers.get("Retry-After")) if r is not None else None
             _bekle(min(ra if ra is not None else GERI_CEKIL * 2 ** k, 180))
-    raise CommonsHatasi(f"{DENEME} denemede olmadı ({son_hata}): {url}")
+    raise CommonsHatasi(f"{deneme} denemede olmadı ({son_hata}): {url}")
 
 
 def _api(**params) -> dict:
@@ -310,12 +311,15 @@ def _gorsel_mi(icerik: bytes) -> bool:
 def indir(baslik: str, hedef: Path, genislik: int = 1920, b: dict | None = None) -> tuple[Path, str]:
     """Standart küçük resim; inmezse md5 özgün yol (gerekirse standart genişliğe küçültülür). (yol, kullanılan url)."""
     b = b or bilgi(baslik)
-    w = genislik_sec(genislik, b["genislik"] or 10 ** 6)
-    adaylar = ([thumb_url(baslik, w)] if w else []) + [md5_url(baslik)]
+    ozgun = b["genislik"] or 10 ** 6
+    w = genislik_sec(genislik, ozgun)
+    yollar = ([(thumb_url(baslik, w), None, None)] if w else []) + [(md5_url(baslik), w, None)]
+    if w and w < 0.9 * min(genislik, ozgun):   # 1600 px'lik dosya 1280 iniyordu: önce özgünü BİR kez dene (429 olabilir)
+        yollar.insert(0, (md5_url(baslik), None, 1))
     hata = ""
-    for url in adaylar:
+    for url, kucult, deneme in yollar:
         try:
-            r = _get(url, timeout=180)
+            r = _get(url, timeout=180, deneme=deneme)
         except CommonsHatasi as e:
             hata = str(e)
             print(f"  ! {e}; sıradaki yol deneniyor", file=sys.stderr)
@@ -325,7 +329,7 @@ def indir(baslik: str, hedef: Path, genislik: int = 1920, b: dict | None = None)
             continue
         hedef = Path(hedef)
         hedef.parent.mkdir(parents=True, exist_ok=True)
-        _kaydet(r.content, hedef, w if url == adaylar[-1] else None)
+        _kaydet(r.content, hedef, kucult)
         return hedef, url
     raise CommonsHatasi(f"indirilemedi: {hata}")
 
