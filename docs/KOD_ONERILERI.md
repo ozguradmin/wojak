@@ -57,13 +57,11 @@
 ## Belge düzeltmeleri (eski bilgi taşıyanlar)
 
 - `docs/is_akislari/kisa_reel.js`: CONTEXT'teki okuma listesi (STIL tamamı, INSTAGRAM_ANALIZ, URETIM_REHBERI...) yerine `docs/KISA_REEL_EL_KITABI.md`; `music: kanal` yerine `music: {file: kanal, volume: 0.197}`; Commons "≥ 10 sn" yerine `tools/commons.py`; "Do not commit" yapımcı için güncellenmeli.
-- `CLAUDE.md` sert kural 3 ve `docs/ADIM_ADIM.md` §9: Wikimedia "≥ 10 sn" kuralı `tools/commons.py` ile güncellenmeli.
 - `docs/ADIM_ADIM.md` §3 ve §8: "kısa reel ~1 iş günü" (gerçekleşen 25-50 dk), §1 "71 test" (şimdi 99), §6 Telegram teslimi (yerine yayın botu).
 - `docs/OGRENILENLER.md` §5 madde 6 ve §6.2 "Hızlı başlangıç" 8, 10, 13: eski müzik dosyası, kupür varsayılanı, `/mnt/session/outputs` teslimi; el kitabı geçerli.
 - `tools/wojak_lib.py get`: `--yon` seçeneği var ama yazmıyor ("bakış yönü kayıtlı değil" uyarısı); `get` sonrası `python -m wojak yon` otomatik sorulsun ya da `--yon` gerçekten kaydetsin (en-dancing-plague-1518).
 - `wojak/config.py`: TR TikTok varsayılan etiketleri (`#olay #gizem`) gizem olmayan konulara da ekleniyor; bölümün `hashtags`ından türet ya da yaml ile ezilebilir yap (30.10, uluburun-kulakli-biskuvi).
 - `tools/commons.py`: LoC FSA/OWI renkli koleksiyon araması (`loc.gov/collections/fsa-owi-color-photographs/?q=&fo=json`) ve master TIFF indirme eklensin; renkli 1940'lar arka planı her seferinde elle aranıyor (30.10, en-bat-bomb).
-- `wojak/text.py` / `check`: iki satıra sığmayan replik (ör. 37 karakterlik ilk satır) `frames`/`render`'da `RuntimeError: raqm_layout() failed` ile çöküyor, `check` uyarmıyor; `check` satır genişliğini ölçüp "satır sığmıyor, kısalt" desin (31.10, hope-elmasi-posta-1958).
 - `tools/commons.py ara`: dosya adını ~60 karakterde kesiyor; uzun Commons adlarında `indir`/`bilgi` için tam ad yazdırılsın (`--tam`) (31.10, sultanahmet-alti-minare).
 - `tools/wojak_site.py sheet`: `a|b|c` biçimli çok parçalı sorgu bazı kelime kombinasyonlarında "sonuç yok" döner ("gentleman_wojak|smug_suit..."); tek tek sorgu çalışır; alt çizgi/boşluk normalizasyonu ve | desteği tutarlı olsun (31.10, en-lustig-eiffel-tower).
 - `wojak/config.py`: EN TikTok varsayılan etiketleri (`#mystery`) gizem olmayan belgeli konulara da ekleniyor (izleyici hakem SHOULD, en-apollo-moon-disaster); bölümün `hashtags`ından türet ya da yaml ile ezilebilir yap (TR için aynı öneri yukarıda var).

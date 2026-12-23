@@ -182,7 +182,7 @@ python tools/telegram_gonder.py teslim/<id>-uzun/<id>-uzun.mp4 teslim/<id>-uzun/
 | Belirti | Neden | Çözüm |
 |---|---|---|
 | TTS `HTTP 402 quota_exceeded` | Cartesia anahtar kotası | Yeni anahtar `CARTESIA_API_KEY_<n>`; motor kendisi geçer |
-| Wikimedia `HTTP 429` | Hız sınırı | İstekler arası ≥ 10 sn; kategori sayfası; genel tarayıcı kimliği |
+| Wikimedia `HTTP 429` | Hız sınırı | Yalnız `tools/commons.py` kullan: istekler arası ~3 sn bekler, 429'da kendisi geri çekilir |
 | Videoda 2 karelik ses-görüntü kayması | B-kareleri ve edit list | `libx264 -bf 0`, A/V başlangıcı 0 (renderer'da var) |
 | Seste tık | Rubberband klip sonu / `<break>` kenarı sönümsüz | Motor her klibi söndürür; ses onarımında son 20 ms / önceki 45 ms ölç |
 | Whisper isim bölüyor ("Tali Domit") | Tanıyıcının dil modeli | Kulak karar verir; gerekirse kelimeyi değiştir, doğru yazım ekranda |

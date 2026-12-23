@@ -22,7 +22,8 @@ layout: full
 music: klasik
 
 scenes:
-  # 1) TEHLİKE — A (sol). Akışta görünen ilk kare budur: yazı, yüz ve yer yarım saniyede anlaşılsın.
+  # 1) TEHLİKE — A (sol). Akışta görünen ilk kare budur: yazı, yüz ve yer yarım saniyede anlaşılsın;
+  #    hikâyenin nesnesi arka planda görünsün ya da adı geçsin ("burada" değil "bu delikten").
   - {type: dialog, duration: 1.6, bg: img/arka.jpg, chars: [{img: /home/user/wojak/assets/kit/klasik/sakin.png, side: left}], text: "Baba, kaya açıldı!"}
   # 2) UYARI — B (sağ)
   - {type: dialog, duration: 1.5, bg: img/arka.jpg, chars: [{img: karakter_b, side: right}], text: "Çabuk çık, kapanacak!"}

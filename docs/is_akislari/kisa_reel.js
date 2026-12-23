@@ -135,7 +135,8 @@ Method (mandatory): extract one frame per scene plus the very first frame; run p
 frames episodes/${ID} and python -m wojak bakis episodes/${ID}; open serit_telefon.jpg (our frames under an approximate Shorts
 interface) and bakis.jpg, plus a crop of every character face, and LOOK at phone size (390 px wide). Measure what you claim.
 Check: (1) FIRST FRAME: within half a second a stranger sees who speaks, reads the line and recognises the kind of place; the visible part
-of the background is not dark or empty. (2) Text and face are never under the Shorts buttons, title or outside the frame; at most two
+of the background is not dark or empty; the object or place of the story is visible there or named in the first two lines ("burada", "bu"
+pointing at something that is neither shown nor named is a MUST). (2) Text and face are never under the Shorts buttons, title or outside the frame; at most two
 balanced rows. (3) Faces: flat ready-made wojak family, costume fits era and role, same head size, gaze INTO the frame (left character
 -> right, right character -> left; any face looking toward the frame edge is a MUST), and the last line's face visibly differs at phone
 size. (4) Evidence: three different real photos, the strongest first, the subject inside the crop and recognisable at 390 px, no modern

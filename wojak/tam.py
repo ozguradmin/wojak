@@ -38,6 +38,7 @@ KANIT_ORTA = 850            # yatay kanıtın dikey merkezi (alttaki başlığı
 KANIT_DOLDUR = 1.30         # yükseklik/genişlik bundan büyükse fotoğraf ekranı doldurur
 KART_ORTA = 860
 FILIGRAN = (905, 1500)      # sağ kenar, alt kenar: düğmelerin solunda, başlığın üstünde
+FILIGRAN_SOL = 50           # konuşan sağdaysa filigran sol kenara geçer; yoksa çenesine biniyor (24.12 provası)
 
 
 def kafa_olc(im: Image.Image) -> tuple[float, float]:
@@ -194,7 +195,8 @@ def _ust(ep: Episode, scene: Scene, bas: int | None) -> Image.Image:
         ov.alpha_composite(blk, ((W - blk.width) // 2, max(YAZI_UST - ust, y)))
     if ep.watermark:
         wm = compose.watermark_layer(ep.watermark)
-        ov.alpha_composite(wm, (FILIGRAN[0] - wm.width, FILIGRAN[1] - wm.height))
+        sagda = any((c.x if c.x is not None else BAS_X.get(c.side, 0.5)) > 0.5 for c in scene.chars)
+        ov.alpha_composite(wm, (FILIGRAN_SOL if sagda else FILIGRAN[0] - wm.width, FILIGRAN[1] - wm.height))
     return ov
 
 

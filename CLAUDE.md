@@ -173,9 +173,9 @@ python -m pytest tests/ -q                        # or: python tests/test_uzun.p
 ## Quality bar and workflow
 
 A short reel ships only when two independent judges both give it **at least 8/10** and no MUST fix remains.
-The visual-fidelity judge compares it side by side with the originals. The Turkish-follower judge checks
-script and facts. Judges never edit files. The producer applies the fixes; where the judges conflict, follow
-what the originals do. Full method and checklist: `docs/OGRENILENLER.md`.
+The visual judge rates the frames at phone size against `docs/STIL.md` §T (no comparison with the old square reels
+since 24.12). The Turkish-follower judge checks script and facts. Judges never edit files. The producer applies the
+fixes; where the judges conflict, follow `docs/STIL.md` §T. Full method and checklist: `docs/OGRENILENLER.md`.
 
 A long video ships only when four independent judges each give it **at least 8/10** with no blocker.
 The four lenses are retention/visual, character/animation, Turkish narration/facts, and technical/package.
@@ -199,7 +199,7 @@ Steps: `docs/ADIM_ADIM.md` §4. Prompts: `docs/is_akislari/uzun_video.js`.
    - Use a generic browser User-Agent.
    - Never put an e-mail address or any personal identifier in HTTP headers or requests.
    - Never bypass the proxy.
-   - Pace Wikimedia requests at least 10 s apart (it returns HTTP 429).
+   - Reach Wikimedia Commons only through `tools/commons.py`: it waits about 3 s between requests and backs off on HTTP 429.
 4. **Minors and private people:**
    - For a minor, never write the surname, parents' names, school, neighbourhood or a current photo anywhere in
      the repo, including yaml `notes` and `sources`. Git history is public.

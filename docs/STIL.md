@@ -45,12 +45,15 @@ repliğin asıl gerekçesi yukarıdaki 2025-26 karşılaştırmasıdır. Yani ye
 | Replik süresi | kelime ÷ 3,5 + 0,4 sn; 1,2-2,6 sn arası, 0,1'in katı; ilk replik en çok 2,4 | sen |
 | Noktalama | sonda nokta yok; yarım kalan söz için "...", bağıran için "!" olur | sen |
 | Kart | en çok bir tane, 0,9-1,5 sn (1,2) | sen |
-| Kanıt | 3 gerçek fotoğraf (en az 2), her biri 1,0-1,7 sn, **birlikte 3,3-4,2 sn**; **en güçlüsü ilk sırada** ve en uzunu | sen |
+| İlk kare | hikâyenin nesnesi ya da yeri arka planda görünür ya da ilk iki replikte adıyla geçer; "burada/bu/şu" yalnız görünen şey için | sen |
+| Kanıt | 3 gerçek fotoğraf (en az 2), her biri 1,0-1,7 sn, **birlikte 3,3-4,2 sn**; **en güçlüsü ilk sırada** ve en uzunu; üçüncüsü hikâyeyle ilgisizse iki fotoğrafla bitir | sen |
 | Yazı | 80 punto Avenir, en çok iki dengeli satır, altı hep y=690 | motor |
 | Baş | tepesi hep y=750, omza kadar ~700 px; boy ve yer otomatik. Küçük ya da büyük kaldıysa karaktere `olcek: 1.15` | motor |
 | Son replik | aynı kişi, **değişmiş yüz**, %10 daha yakından | yüzü sen, yakınlığı motor |
 | Arka plan | kareye kırpılmış `arka.jpg` değil **geniş kaynak fotoğraf** (yüksekliği ≥ ~1010 px); soldaki konuşan aynı fotoğrafın solunu, sağdaki sağını görür. Başka yer istersen `focus: [x, y]` | motor, gerekirse sen |
 | Kanıt kırpımı | dikey fotoğraf ekranı doldurur; yatay fotoğraf kareye yakın kırpılıp kendi bulanık hâlinin üstüne oturur. Konu yandaysa `focus`, belge/gazete/harita ise `kirp: false` | motor, gerekirse sen |
+| Filigran | `tarihselwojak`, konuşanın karşı tarafında, y=1500; kart ve kanıtta sağda | motor |
+| Kapak | ilk kare (`cover_scene: 1`); son repliğin yüzü daha çarpıcıysa o. Tam ekran, ek yazı yok | sen |
 | Kapalı alan | alttaki ~360 px'i ve sağ kenarı Shorts'un başlığı ve düğmeleri örter; yüz ve yazı bunun dışında kalır. `frames` komutunun `serit_telefon.jpg` çıktısında bak | motor, sen kontrol et |
 
 Hesap sahibinin eski kararları sürüyor: zoom, sarsıntı, flaş, pop-in, ses efekti, etiket çipi, haber bandı yok (9.10); yapay zekâ
@@ -405,7 +408,7 @@ Aşağıdaki değerler kısa formattaki 26 reel'den alındı: C5eF, DHG, C5ob ve
 **YouTube kopyalarındaki kapaklar:** 17 reel'in YouTube kapağı incelendi. 17/17'si bir **diyalog sahnesi karesi**: karakter ve replik birlikte; çoğu 1–7. saniyelerden, bazıları ters köşe yüzü. Kart ya da kanıt karesi 0.
 
 **Kapak kuralı:**
-- 1080x1920 tam kare kullanılır (siyah bantlar dahil).
+- 1080x1920 tam kare kullanılır (kare düzende siyah bantlar dahil; tam ekranda bant yok, §T).
 - 1. sahnenin kancası ya da ters köşe yüz varyantı seçilir.
 - Ek başlık, etiket ya da çip konmaz.
 

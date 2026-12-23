@@ -158,6 +158,7 @@ TAM_TOPLAM = 22              # bütün repliklerde en çok
 TAM_ILK = 2.4                # ilk replik en çok (sn)
 TAM_FON_KARANLIK = 50        # ilk karede yazının arkasındaki fotoğrafın en az ortalama parlaklığı (0-255)
 TAM_FON_BUYUTME = 1.9        # arka plan kaynağı 1080x1920'ye en çok bu kadar büyütülür (1024 px'lik kaynak: 1,88)
+TAM_KANIT_BUYUTME = 1.5      # kanıt fotoğrafı en çok bu kadar büyütülür; üstü telefonda bulanık
 
 
 def tam_stil(ep: Episode) -> list[str]:
@@ -206,6 +207,10 @@ def tam_stil(ep: Episode) -> list[str]:
         out.append(f"[stil] ilk replik {d[0][1].duration} sn (en çok {TAM_ILK}); ilk saniyelerde izleyen en hızlı burada gidiyor")
     if len(d) > 1 and d[-1][1].chars and d[-1][1].chars[0].img in {c.img for _, s in d[:-1] for c in s.chars}:
         out.append("[stil] son replikte yüz aynı kalmış; aynı kişinin korkmuş ya da donup kalmış hâlini kullan")
+    for i, s in k:
+        if s.images and (r := tam.kanit_olcu(s)[2]) > TAM_KANIT_BUYUTME + 0.01:
+            out.append(f"[stil] sahne {i}: {s.images[0].name} {r:.2f}x büyüyor, bulanık çıkar; daha büyüğünü indir "
+                       f"(commons.py indir --genislik 1920, sıkı kırpımda 3840)")
     if k and len(k) < 2:
         out.append("[stil] tek kanıt var; 2-3 gerçek fotoğraf (3 tercih)")
     if (ks := sum(s.duration for _, s in k)) > TAM_KANIT_TOPLAM + 0.01:

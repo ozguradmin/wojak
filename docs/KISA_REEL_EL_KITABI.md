@@ -58,9 +58,8 @@
   de doğrudan yayınlanır, bot yalnız yayından önce yasak haberi arar (§5 "Gündem"). Telegram onay düğmeleri kapatıldı.
 - **1.11 Gündem (tr):** "Son bir haftada olmuş, gündemdeki bir olayı yaparsak ilgi çeker mi?" Veri evet diyor (Instagram'da
   haber dalgasından 3-6 gün sonra medyan 8,85M). Hesap sahibi onaylı akışı istedi: her oturum konu seçmeden önce gündeme
-  bakar (§5 "Gündem"); güçlü olay varsa o günün videosu gündem olur. Gündem paketi her zaman BEKLET'li çıkar; bot Telegram'a
-  "Yayınla / Yayınlama" düğmeleriyle gönderir, yayın yasağını onaydan önce ve yayından sonra 14 gün arar. Kırmızı çizgiler
-  aynı (GUNDEM.md §2).
+  bakar (§5 "Gündem"); güçlü olay varsa o günün videosu gündem olur. Onay düğmeleri 2.11'de kalktı: paket doğrudan
+  yayınlanır, bot yayın yasağını yayından hemen önce ve sonraki 14 gün arar. Kırmızı çizgiler aynı (GUNDEM.md §2).
 - **1.11 Sansür (tr):** "Açıklamada ve videonun üzerinde hassas yerlerde sansür: boğazını k\*sti, \*ldürdü." Hassas kelimeyi
   yumuşatma ("vefat etti", "hayatını kaybetti" yerine düz yaz: "öldürdü", "boğazını kesti"); sansürü araç yapar: açıklama,
   başlık ve sabit yorumda `censor.metin`, videodaki replik, kart ve üst yazıda `censor.ekran` (render kendiliğinden). Araç bir
@@ -234,7 +233,8 @@ ilk kanıt fotoğrafı. Hangisini istediğini, eski puanları ve bu bölümü an
 > institution, place). iz: that object or place still stands in Turkey today and a visitor can go and see it. Then give 1-10.
 > cekim: how likely an ordinary Turkish viewer is to watch to the end, replay it and send it to a friend. ilk: how strongly the FIRST
 > line alone stops someone from scrolling away. Also acik (1 or 0): a viewer who has never heard the legend understands what happened
-> from the lines alone (0 if the danger, or whose grave/what thing it is, never appears in the lines). sorun: the weakest point in one
+> from the lines alone (0 if the danger, or whose grave/what thing it is, never appears in the lines). Judge ilk and acik as if the
+> title and the summary did not exist: "burada", "bu", "onu" pointing at something that no line names means acik 0. sorun: the weakest point in one
 > short Turkish sentence. Very short, broken-off lines are the house style: never ask for longer lines.
 > Scale anchors. "Bu taşı denize atarsam idamdan kurtulacak mıyım? / Üç taşın var, olmazsa uçurumdan atılırsın / Bir şey olmaz,
 > deniz hemen aşağıda / Bekle, taş neden denize ulaşmıyor?" = cekim 8, ilk 8. "Tunç yılanlara dokunan olursa şehri yılan basar / Bir
@@ -289,8 +289,11 @@ olay (güncel olay yalnız aşağıdaki "Gündem" yolundan girer). Bunlar BEKLET
   "Evet efendi, deneme seferleri başladı" · "Şliman Bey Truva'da Priamos'un hazinesini bulmuş".
 - Kural: sıradan biri karşısındakine somut, değerli ya da tehlikeli bir şey söyler. Özel ad, kurum adı, belirsiz zamir yok.
 - **Kısa hâli (24.12'den beri böyle yaz, en çok 6 kelime):** "Kızımı ikiye böleceğim" · "Duvarda insanın fiyatı yazıyor!" · "Baba, kaya
-  açıldı!" · "Günahı olan burada sıkışır" · "Örtüyü sakın kaldırma!". İmkânsız ya da yasak bir şeyi düz söyler. Gündelik iş cümlesi
+  açıldı!" · "Günahkâr bu delikten geçemez" · "Örtüyü sakın kaldırma!". İmkânsız ya da yasak bir şeyi düz söyler. Gündelik iş cümlesi
   durdurmaz ("Dal çatıya dayandı, keselim").
+- **Neyin başındayız? (24.12 provası):** hikâyenin nesnesi ya da yeri ilk iki replikte **adıyla geçer ya da ilk karede görünür**; ikisi
+  birden en iyisi. "Burada", "bu", "şu" yalnız ekranda gerçekten görünen şey için. "Günahı olan burada sıkışır" denirken arkada ova
+  vardı; iki hakem de "neye sıkışıyor?" diye sordu, ilk söz "Günahkâr bu delikten geçemez" oldu.
 
 **YouTube başlığı:** en çok 60 karakter, 45-55 iyi; yerin adını içerir ("Mardin'deki medresenin duvarından çıkmayan kırmızı lekeler",
 "Alanya Kalesi'nde idam mahkûmuna üç taş verilirmiş"); tek merak boşluğu; kişi adı yok. Akışta başlığın yalnız ilk satırı rahat okunur:
@@ -458,6 +461,7 @@ karşılaştır); fiil kaynağa uyar ("teklif eden", "gördüğünü söyleyen")
 
 **Hikâye metni** (`pinned_comment`): 150-250 kelime, ≤ ~1.950 karakter (Instagram açıklaması kredi ve notlarla ≤ 2.200),
 3-6 paragraf, ansiklopedi dili. İlk cümle: "X olayı, YYYY yılında [yer]'de yaşanan ve ... olarak bilinen bir olaydır."
+(Yer ya da inanış konusunda: "X, [yer]'de bulunan ve ... anlatılan bir kaya/mağara/köprüdür.")
 Kronolojik; kişiler unvanıyla tanıtılır; yaygın yanlış anlatıyı kaynağıyla düzelt (efsane düzeltme ters köşeye ağırlık
 verir). Yabancı dilli son kare için "Videonun son karesi ... sayfasıdır" + Türkçesi. **Son paragraf yalnız yorum getiren soru olsun**
 (tek cümle, iki taraflı): araç onu YouTube yorumunun ilk satırına taşır, çünkü uzun yorumun sonu kapalı kalıyor ve görünmüyor (24.12).
@@ -528,20 +532,23 @@ benzer kategori adlarını listeler). Arama bütün kelimeleri ister: 1-2 kelime
 **Arka plan.** Olayın gerçek yeri, tanınır açıdan, gün ışığı, renkli; yoksa aynı türden yer (dönem gemisi, eski film
 fotoğrafı "<yer> (1993)"). Modern öğe yok: tabela, şerit, araba, korkuluk, kablo, turist, çöp kutusu; tek konuşmacılı
 sahnede karşı yarı hep açıktadır, oraya da bak. Kenarda yarım kalan yapı parçasını kırpımla at. **Tam ekranda (24.12):** kaynağı kareye
-kırpma; 9:16 kırpımda yerin tanınan parçası **üst yarıda** görünsün (alt yarıyı konuşan kapatır), gökyüzünden ibaret kalmasın. Hedef: parlaklık ~115-130,
+kırpma; 9:16 kırpımda yerin tanınan parçası, varsa hikâyenin nesnesi (kaya, minare, kapı) **üst yarıda** görünsün (alt yarıyı konuşan
+kapatır), gökyüzünden ibaret kalmasın. Sürprizi fotoğraf bozacaksa (mumya, mozaik, kayadaki insanlar) arka planda yalnız yeri göster.
+Arka plan ilk kanıtla aynı fotoğrafın başka kırpımı olabilir; ayrı fotoğraf varsa o yeğdir. Hedef: parlaklık ~115-130,
 doygunluk 0,20-0,27 (en çok 0,30; gün batımı/kartpostal göğü reddedilir), kenar Laplace varyansı ~20 (720 ölçeği, yazısız
 bölgede ya da `img/` dosyasında ölç). Blur: küçültülmüş keskin taş/iç mekân 1,2-1,8; yaprak/gökyüzü/zaten yumuşak 2,2-3,0.
 Renk: `ImageEnhance.Color(0,6-0,85)` + `Brightness(0,9-0,95)`; değişikliği `credits`'e yaz.
 
-**Kanıt (24.12: 3 fotoğraf).** Kırpımı motor yapar (dikey fotoğraf ekranı doldurur, yatay olan kareye yakın kırpılır); önceden kırpman
-gerekmez, konu yandaysa `focus` ver. Kaynağın kısa kenarı ≥ 1000 px olsun. İlk kanıt hikâyedeki şeyin **kendisi**, sıkı ve yakın; ikincisi
-yerin genel görünüşü, üçüncüsü başka bir ayrıntı ya da açı. Telefonda okunmalı (390 px'te bak): manşet büyük harf yüksekliği ≥ 35 px, nesne kadrajın çoğunda, sıkı kırpım. 1,5 kattan
-fazla büyütmeden kaçın. Belgeyi tam satırda kes. Gazete sayfasında komşu haberlere bak (çocuk ölümü vb. kadraja girmesin).
+**Kanıt (24.12: 3 fotoğraf).** Motor fotoğrafı ekrana göre kırpar (dikey olan ekranı doldurur, yatay olan kareye yakın kırpılır);
+konu yandaysa `focus` ver. Nesne kadrajda küçük kalıyorsa 3840 px indirip sıkı kırpımı sen yap. Fotoğraf en çok 1,5 kat büyür
+(`check` uyarır). İlk kanıt hikâyedeki şeyin **kendisi**, sıkı ve yakın; ikincisi
+yerin genel görünüşü, üçüncüsü başka bir ayrıntı ya da açı. **Üçüncü fotoğraf hikâyenin yerini ya da nesnesini göstermiyorsa koyma**
+(kentin heykeli, belediye binası), iki fotoğrafla bitir (1,7 + 1,6 sn). Telefonda okunmalı (390 px'te bak): manşet büyük harf yüksekliği ≥ 35 px, nesne kadrajın çoğunda, sıkı kırpım.
+Belgeyi tam satırda kes. Gazete sayfasında komşu haberlere bak (çocuk ölümü vb. kadraja girmesin).
 Kimliği doğrulanmamış belge kullanma (birim numarasını, arşiv kimliğini kontrol et). İki kanıt aynı fotoğraftan olmasın.
-Soluk taramada yalnız `autocontrast`/gama; manşet piksellerine dokunma. Dikey nesneyi 1080x816'ya nesnesiz kenarı uzatarak
-tamamla (ayna değil). Sıra: son repliğin cevabı olan fotoğraf önce, "kim/nerede" sonra.
+Soluk taramada yalnız `autocontrast`/gama; manşet piksellerine dokunma. Sıra: son repliğin cevabı olan fotoğraf önce, "kim/nerede" sonra.
 
-**Son kare** her bölümde izin bugünkü gerçek fotoğrafıdır (§5, ikinci şart). Her gün bir yer fotoğrafıyla bitmek tekrar sayılmaz;
+**İlk kanıt** her bölümde izin bugünkü gerçek fotoğrafıdır (§5, ikinci şart). Her gün bir yer fotoğrafıyla bitmek tekrar sayılmaz;
 yalnız aynı yer, aynı fotoğraf ya da aynı kompozisyon son 5 bölümde olmasın (RAPOR'larına bak).
 **Kanıt kataloğu** (ilk kanıttan SONRAKİ kareler için; gündem bölümünde ilk kanıt da buradan seçilebilir):
 gerçek kamu malı gazete sayfası (ABD 1929 öncesi; 1926 Daily Herald) · kitap/seyahatname sayfası (Internet Archive) ·

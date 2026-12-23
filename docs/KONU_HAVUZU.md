@@ -31,11 +31,11 @@ Fotoğrafı `python tools/commons.py bilgi "<dosya adı>"` ile doğrula, indirip
 Kullandığın konuyu listeden **çıkar**, en alttaki "Kullanılanlar"a tek satır olarak yaz (yer ✅ bölüm adı, tarih), aynı teslim
 commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
-### 1. Nevşehir, Hacıbektaş Delikli Taş · kör puan 17
+### 1. Nevşehir, Hacıbektaş Delikli Taş · kör puan 17 ↻
 - **Başlık:** Hacıbektaş'ta günahkârın geçemediği anlatılan delik
-- **Replikler:** "Günahı olan burada sıkışır" · "Ben kimseye kötülük etmedim" · "Komşunun tarlasını kim sürdü?" · "O yanlışlıkla oldu..." · "Geç o zaman" · "Çekin beni, sıkıştım!"
+- **Replikler:** "Günahkâr bu delikten geçemez" · "Ben kimseye kötülük etmedim" · "Komşunun tarlasını kim sürdü?" · "O yanlışlıkla oldu..." · "Geç bakalım" · [kart: Biraz sonra] · "Sıkıştım! Bile bile sürdüm, çekin!"
 - **Hikâye:** Anlatılana göre kayadaki dar delikten yalnız günahı olmayan geçer. Ziyaretçiler bugün de sırayla dener.
-- **Son kare:** `Hacıbektaş Deliklitaş - panoramio.jpg` (CC BY 3.0, 4288x3216: taş ve "DELİKLİTAŞ" tabelası; soldaki uyarı levhasını kırp)
+- **Fotoğraf:** Commons'ta yalnız iki ilgili kare var (24.12 provası), ikisiyle bitir (1,7 + 1,6 sn): `Hacıbektaş Deliklitaş - panoramio.jpg` (CC BY 3.0, 4288x3216: taş ve "DELİKLİTAŞ" tabelası; soldaki uyarı levhasını kırp) ve `DELİKLİ TAŞ - panoramio.jpg` (CC BY 3.0, 1600x1200: sırada bekleyenler, sıkı kırp). Arka plan ilk fotoğrafın sağ yarısı: kaya yazının arkasında görünsün. Hacı Bektaş heykelini koyma, hikâyeyle ilgisiz
 - **Dikkat:** İnanç yeri: ziyaretçiyle alay yok, kilolu insan şakası yok. "Anlatılana göre" de.
 - **Taraf sorusu:** Sen o delikten geçmeyi dener miydin?
 - **Kaynak:** https://www.haberturk.com/hacibektas-ta-delikli-tas-tan-gecip-kutsal-sayilan-mekanlari-ziyaret-ediyorlar-3512731 · https://www.excursionmania.com/ttd/3798/cilehane-and-the-poets-path-blg-3798
