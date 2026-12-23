@@ -101,7 +101,13 @@ def test_konusan_kendi_yanindan_gorur(klasor):
     assert tam.odak(ep.scenes[0]) == (0.8, 0.5)
 
 
-def test_yazi_en_cok_iki_satir_ve_kenara_tasmaz(monkeypatch):
+@pytest.mark.parametrize("yazi_tipi", ["kanal", "yedek"])   # lisanslı yazı tipi her ortamda yok; Poppins daha geniş
+def test_yazi_en_cok_iki_satir_ve_kenara_tasmaz(monkeypatch, yazi_tipi):
+    if yazi_tipi == "yedek":
+        monkeypatch.setattr(config, "FONT_DIALOG", config.FONTS / "Poppins-Bold.ttf")
+        monkeypatch.setattr(tam, "YAZI_BOY", 76)
+    elif not config.HAS_AVENIR:
+        pytest.skip("kanalın yazı tipi bu ortamda yok")
     olc = text._width
 
     def raqm_gibi(s, *a):   # Linux'ta raqm, içinde satır sonu olan metinde çöker; Windows'ta ölçer, hata görünmez
@@ -109,12 +115,14 @@ def test_yazi_en_cok_iki_satir_ve_kenara_tasmaz(monkeypatch):
         return olc(s, *a)
     monkeypatch.setattr(text, "_width", raqm_gibi)
     lines, punto = tam.satirlar("Çabuk çık, kapanacak!")
-    assert len(lines) == 1 and punto == tam.YAZI_BOY
-    uzun = "Yılanlar şahlarını hâlâ düğünde\nsanıyor demek ki"   # elle kırım sığmıyorsa araç kendisi böler
-    lines, punto = tam.satirlar(uzun)
-    assert len(lines) <= 2 and punto >= tam.YAZI_EN_AZ
-    b = tam.yazi(uzun).getchannel("A").getbbox()
-    assert b[2] - b[0] <= 1000
+    assert len(lines) <= 2 and punto == tam.YAZI_BOY
+    kirik = "Tavandan sarkanların hepsi gerçek\nsaçmış"   # 5 kelime; elle kırım sığmıyorsa araç kendisi böler
+    lines, punto = tam.satirlar(kirik)
+    assert len(lines) == 2 and punto >= tam.YAZI_EN_AZ
+    # kurala uymayan uzun cümle: üç satıra düşebilir ama taşmaz, çökmez (check ayrıca kelime sayısını uyarır)
+    for uzun in (kirik, "Yılanlar şahlarını hâlâ düğünde\nsanıyor demek ki"):
+        b = tam.yazi(uzun).getchannel("A").getbbox()
+        assert b[2] - b[0] <= 1000
 
 
 def test_kanit_dikey_ekrani_doldurur_yatay_kirpilir(klasor):
