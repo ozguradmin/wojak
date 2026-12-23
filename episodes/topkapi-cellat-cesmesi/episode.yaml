@@ -1,0 +1,99 @@
+id: topkapi-cellat-cesmesi
+title: "Topkapı Sarayı'nda herkesin önünden geçtiği cellat çeşmesi"
+
+# Müzik sırası (el kitabı §6): önceki tr bölümü silifke-goksu-imparator-1190 'kanal' çaldı; sıra klasikte.
+music: klasik
+
+scenes:
+  # 1) KANCA — A yaşlı amca (sol): yasak + ürkütücü ayrıntı, bağlamsız anlaşılır. Sahne 19. yy sonu/20. yy başı
+  #    (fes; infazlar çoktan bitmiş, anlatı "-mış" kipiyle rivayet).
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/amca_sakin.png, side: left, height: 0.50}
+    text: "O çeşmeye elini sürme,\ncellat orada elini yıkarmış"
+
+  # 2) B genç efendi (sağ): yanılgı, "su" tohumu
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/genc_sakin.png, side: right, height: 0.50}
+    text: "Bir şey olmaz amca,\nsu akar gider"
+
+  # 3) A: soğuk gerçek (kesilen başlar ibret taşında sergilenirdi: TDV, Koçu)
+  - type: dialog
+    duration: 2.5
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/amca_sakin.png, side: left, height: 0.50}
+    text: "Yanındaki taşa da\nkesilen başları koyarlarmış"
+
+  # 4) TERS KÖŞE — B, aynı kutu, şok yüzü: dehşet
+  - type: dialog
+    duration: 3.0
+    bg: img/arka.jpg
+    blur: 2.4
+    chars:
+      - {img: chars/genc_sok.png, side: right, height: 0.50}
+    text: "Bekle, ben az önce\no çeşmeden mi içtim?"
+
+  # kanıt 1: Orta Kapı (siyasi infazların bir kısmının yapıldığı yer); kanıt 2 (son kare): bugünkü çeşmenin kitabesi ve nişi
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_a.jpg]
+  - type: evidence
+    duration: 1.5
+    images: [img/kanit_b.jpg]
+
+cover_scene: 1
+cover_at: 0.9
+
+caption: |
+  Topkapı Sarayı'nda herkesin önünden geçtiği cellat çeşmesi
+  Olayın tamamı sabit yorumda 👇
+hashtags: [topkapısarayı, istanbul, tarih]
+
+pinned_comment: |
+  Cellat Çeşmesi, Topkapı Sarayı'nın birinci avlusunda, Orta Kapı'ya (Bâbüsselâm) yaklaşırken sağdaki duvarın önünde duran ve cellatların ellerini yıkadığı anlatılan bir çeşmedir.
+
+  Osmanlı döneminde sarayın cellatları Bostancıbaşı'nın emrinde çalışırdı. Sarayda idam edilen devlet adamlarının bir kısmının infazı Orta Kapı yakınında, bu çeşmenin önünde yapılırdı. Anlatılana göre cellatlar işlerini bitirince ellerini ve satırlarını bu çeşmede yıkardı.
+
+  Siyasi mahkûmların çoğu önce boğulurdu; idam edilenlerin kesilen başları halka ibret olsun diye "ibret taşı" denen taşların üzerinde sergilenirdi. Kaynaklar bu taşların yerini de farklı gösterir: kimine göre çeşmenin önündeydi, kimine göre Bâb-ı Hümâyun'un önünde. Bugün yerinde olup olmadıkları da tartışmalıdır.
+
+  Bugün görülen çeşmenin kitabesinde ise Hamidiye Çeşmesi yazar: kitabeye göre II. Abdülhamid onu 1889'da yeniden yaptırmıştır. Tarihçi Necdet Sakaoğlu'nun aktardığı rivayete göre cellatların kullandığı asıl çeşme sökülüp Bâb-ı Hümâyun'un içine taşınmış, yerine bugünkü çeşme konmuştur. Yani bugün bakılan çeşme, anlatılardaki çeşmenin kendisi olmayabilir; ama adı hâlâ cellatlarla anılır.
+
+  Çeşme bugün sarayın ücretsiz gezilebilen birinci avlusunda görülebilir; videonun son karesi çeşmenin kitabesi ve nişidir.
+
+  Sen o çeşmeden su içer miydin?
+
+credits: "Topkapı First Courtyard general view in 2007 03 2558 (Dosseman, 2007, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; kare kırpıldı, renk ve parlaklık azaltıldı, bulanıklaştırıldı), Wikimedia Commons; Gate of Salutation Topkapi Istanbul 2010 (Randam, 2010, CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0; kırpıldı, küçültüldü, renk azaltıldı), Wikimedia Commons; Abdülhamid Han Çeşmesi (the Executioner's Fountain), Topkapi Palace, Istanbul Trunkey (Osama Shukir Muhammed Amin FRCP(Glasg), 2018, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0; yatay kırpıldı, küçültüldü, kontrast ve parlaklık ayarlandı), Wikimedia Commons"
+ai_generated: false
+
+ek_maddeler:
+  - "**Video bir canlandırmadır:** amca ve genç adsız kurgu rollerdir, sahne 19. yüzyıl sonu gibi tarihsiz bir anda geçer; ekrandaki sözler alıntı değildir. Belgeli olan: çeşmenin yeri (birinci avlu, Orta Kapı'ya yaklaşırken sağda), cellatların Bostancıbaşı'na bağlılığı, saraydaki siyasi infazların bir kısmının Orta Kapı yakınında, çeşmenin önünde yapılması, kesilen başların ibret taşında sergilenmesi, bugünkü çeşmenin kitabesi (Hamidiye Çeşmesi, 1307/1889). Rivayet olan: cellatların burada ellerini ve satırlarını yıkaması (Koçu düz anlatır, Topkapı rehberleri 'alleged' der), asıl çeşmenin taşınması."
+  - "Kanıtlar: önce Bâbüsselâm (Orta Kapı; Randam, 2010), son kare bugünkü Cellat Çeşmesi'nin kitabesi ve nişi (Osama Shukir Muhammed Amin, 2018). Commons'ta 'Fountain of the Executioner' diye anılan başka bir mermer niş de var; kullanılmadı, Türkçe kaynaklar ve Kültür Envanteri bugünkü Cellat Çeşmesi'ni kitabeli Hamidiye Çeşmesi olarak gösteriyor."
+  - "'Aslında bu çeşme 1889 tarihli' yorumu gelirse hikâye metninin 4. paragrafını göster: metin bunu zaten söylüyor."
+  - "İlk yorum önerisi: \"Kitabesine göre bugünkü çeşme 1889'da yeniden yapılmış; asıl çeşmenin taşındığı da anlatılıyor, taşınma tarihi kaynaklarda farklı anılır. Siz Topkapı'nın birinci avlusunda bu çeşmeyi fark ettiniz mi?\""
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+
+sources:
+  - "SERT FİLTRE: Osmanlı dönemi gelenek anlatısı; yaşayan özel kişi, son 10 yılda ölen, çocuk, süren dava yok (araştırmacı raporu /tmp/arastirma/olgular.md)."
+  - "Cellat aletleri satır, bıçak, ustura (Koçu) / satır, balta, pala (Tuna, Popüler Tarih 2006): metinde 'satır'. İbret taşının yeri: çeşme önü (Koçu, Hürriyet 2018) / Bâb-ı Hümâyun önü (Sakaoğlu aktarımı, Sarrafoğlu)."
+  - "Yer (birinci avlu, Orta Kapı'ya yaklaşırken sağdaki duvar, bilet gişeleri yanı), ibret taşı, Bostancıbaşı, boğma ve bazen baş ayırma (Reşad Ekrem Koçu aktarımı): https://kaynaklarlatarih.blogspot.com/2017/05/cellat-cesmesi.html"
+  - "Saraydaki infazlar birinci avluda Bâbüsselâm yakınında sağdaki çeşme önünde; el/alet yıkama; ibret taşı; Bostancıbaşı: TDV İslâm Ansiklopedisi 'Cellat': https://islamansiklopedisi.org.tr/cellat"
+  - "Cellâd Ocağı, Bostancıbaşı bağı: İstanbul Ansiklopedisi: https://istanbulansiklopedisi.org/handle/rek/7810 ; Birinci Avlu'da Cellâd Çeşmesi: https://istanbulansiklopedisi.org/handle/rek/6962"
+  - "Bugünkü yapı: Hamidiye Çeşmesi, H.1307/M.1889, yeniden yaptıran II. Abdülhamid, erişilebilir: Kültür Envanteri: https://kulturenvanteri.com/asset/topkapi-sarayi-cellat-cesmesi ; kitabe metni ve Filiz Çağman görüşü: https://www.friendz10.com/yok-daha-neler/cellat-cesmesi-44918 ; Yüksel: https://dergipark.org.tr/en/download/article-file/264829"
+  - "Asıl çeşmenin taşınması (rivayet, Sakaoğlu aktarımı): https://www.sarrafoglu.com/bu-tasin-adi-neden-ibret-tasidir/ ; https://www.beyaztarih.com/gunun-resmi/detay/cellat-cesmesi-yahut-siyaset-cesmesi ; https://www.hurriyet.com.tr/gundem/cellatlarin-son-izleri-40737154"
+  - "İbret taşının kaldırılması (tartışmalı): TTK sözlüğü 'Bâbüsselâm' ('Tanzimat'tan sonra kaldırılmıştır'): https://sozluk.ttk.gov.tr/detay/5926/ ; Haber7: https://www.haber7.com/yazarlar/zekeriya-yildiz/3572576-cellat-mezadi"
+  - "Birinci avlu halka açık, ücretsiz: https://www.istanbulium.net/2012/02/topkapi-saray-ve-1-avlu-alay-meydan.html ; https://www.gezire.com/topkapi-sarayi/"
+  - "El yıkama 'legend/alleged': https://topkapipalace.gen.tr/inside/ ; nefes.com.tr (Kasım 2026, 'rivayet ediliyor'): https://www.nefes.com.tr/cellat-cesmesinin-nerede-oldugunu-biliyor-musunuz-cellat-elini-orada-yikarmis-kestigi-kelleyi-bu-tasin-ustune-koyarmis-167003"
+  - "GÖRSEL img/arka.jpg — 'Topkapı First Courtyard general view in 2007 03 2558.jpg', Dosseman, 2007, CC BY-SA 4.0 (commons.py bilgi ile ham sayfadan doğrulandı): https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_First_Courtyard_general_view_in_2007_03_2558.jpg. Değişiklik: 1920 px kopyadan kare kırpım (300,0,1575,1275), 1080'e küçültüldü, renk 0,65, parlaklık 0,9; renderer bulanıklaştırır (gorsel.py)."
+  - "GÖRSEL img/kanit_a.jpg — 'Gate of Salutation Topkapi Istanbul 2010.jpg', Randam, 2010, CC BY-SA 3.0 (ham sayfadan doğrulandı): https://commons.wikimedia.org/wiki/File:Gate_of_Salutation_Topkapi_Istanbul_2010.jpg. Değişiklik: 1080x810'a küçültüldü, renk 0,7."
+  - "GÖRSEL img/kanit_b.jpg (son kare) — 'Abdülhamid Han Çeşmesi (the Executioner's Fountain), Topkapi Palace, Istanbul Trunkey.jpg', Osama Shukir Muhammed Amin FRCP(Glasg), 2018, CC BY-SA 4.0 (ham sayfadan doğrulandı): https://commons.wikimedia.org/wiki/File:Abd%C3%BClhamid_Han_%C3%87e%C5%9Fmesi_(the_Executioner%27s_Fountain),_Topkapi_Palace,_Istanbul_Trunkey.jpg. Değişiklik: 1920 px kopyadan yatay kırpım (60,560,1860,1920; yaldızlı friz, kitabe ve niş; alttaki pleksi korkuluk, spot lambası ve taş kütük dışarıda), 1080x816'ya küçültüldü, autocontrast %0,5, parlaklık 1,08."
+  - "KARAKTERLER: HF clayshoaf/Wojaks 5_Crying_Wojak/438 'Sad Ottoman Person' (amca; gözyaşları silindi) ve 5_Bloomer/3574 'Ottoman Bloomer' (genç; şok yüzü); 2,5x büyütme ve düzenlemeler chars/uret.py'de."

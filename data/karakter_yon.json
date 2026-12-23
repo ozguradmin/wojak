@@ -63,6 +63,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/temsilci_gulumsuyor_konusuyor_yari.png"
  },
+ "05468db00125a46e7ac5c5783036b1460a0e8a3a": {
+  "faces": "right",
+  "file": "episodes/topkapi-cellat-cesmesi/chars/genc_sok.png"
+ },
  "0576a5931b4db7ff4e7fb418eca6ada6da5ea314": {
   "faces": "right",
   "file": "episodes/en-trinity-atmosphere-bet/chars/a_sakin.png"
@@ -1155,6 +1159,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kelsey_supheci.png"
  },
+ "8aa99b757ed433f09ce0c09bdf5d7367280a7e19": {
+  "faces": "right",
+  "file": "episodes/topkapi-cellat-cesmesi/chars/amca_sakin.png"
+ },
  "8df926ff3e01d2fe6988433a8b255f407e3026c4": {
   "faces": "right",
   "file": "episodes/en-emperor-norton/chars/a_sok.png"
@@ -1582,6 +1590,10 @@
  "c51054560cd785c04dbe704d747f94dfdd7fe3e9": {
   "faces": "right",
   "file": "episodes\\ayasofya-viking-yazisi\\chars\\muhafiz_sok.png"
+ },
+ "c634a23f427ce7e88ca36c21429039a6fe8c606e": {
+  "faces": "right",
+  "file": "episodes/topkapi-cellat-cesmesi/chars/genc_sakin.png"
  },
  "c63de61d756d066397ffb590f99ea19a2ab63bd2": {
   "faces": "right",
