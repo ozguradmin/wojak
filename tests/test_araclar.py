@@ -429,3 +429,18 @@ def test_ses_dogrusal_kazanc_ve_gorunur_uyari(tmp_path, monkeypatch, capsys):
     audio._loudnorm(tmp_path / "a.wav", tmp_path / "b.wav")
     assert cagri[1][cagri[1].index("-af") + 1] == "anull"
     assert "normalize EDİLEMEDİ" in capsys.readouterr().out
+
+
+def test_kor_okuma_puani_sizdirmaz(capsys, tmp_path):
+    from tools import kor_okuma as k
+    k.main(["--ilk", "8", "--tohum", "3"])
+    ileti = capsys.readouterr().out
+    assert ileti.startswith("You are an independent rater") and "Scale anchors" in ileti
+    assert "kör puan" not in ileti and "ölçek" not in ileti and "Dikkat" not in ileti, "okuyucu eski puanı görmemeli"
+    assert "11 rows" in ileti and ileti.count("Replikler:") == 11
+    k.main(["--ilk", "8", "--tohum", "3", "--eslesme"])
+    es = capsys.readouterr().out.splitlines()
+    assert len(es) == 11 and sum("ölçek" in x for x in es) == 3
+    (tmp_path / "a.txt").write_text('Bir başlık | "Kaç!" · "Neden?" | Kısa hikâye.\n', encoding="utf-8")
+    k.main(["--no", "--ek", str(tmp_path / "a.txt")])
+    assert "Bir başlık" in capsys.readouterr().out
