@@ -2,6 +2,7 @@
 """Wikimedia Commons: ara, lisans + atıf oku, 429'a takılmadan indir. Internet Archive araması.
 
     python tools/commons.py ara "Hagia Sophia runic inscription" [-n 10]
+    python tools/commons.py madde "Adamkayalar" ["Aizanoi" ...]                   # İLK BUNU DENE: Vikipedi maddesinin görselleri
     python tools/commons.py kategori "Titus Tunnel" [-n 30]                       # arama meşgulken: kategorinin dosyaları
     python tools/commons.py bilgi "File:Harbor in Moudros, Lemnos Greece.jpg"     # lisans + atıf satırı
     python tools/commons.py indir "File:..." episodes/<id>/img/kaynak.jpg [--genislik 1280]
@@ -40,6 +41,7 @@ ARALIK = 3.0          # istekler arası en az (sn); 28.10'da ~3 sn arayla 4. ara
 DENEME = 4
 GERI_CEKIL = 15.0     # 15, 30, 60 sn
 MESGUL = ("too-busy", "ratelimited", "maxlag", "readonly")   # geçici API hataları: bekle, yeniden dene
+MESGUL_BEKLE = (8.0, 20.0)   # meşgul arama: iki kez daha dener, sonra `kategori` yolunu önerir (uzun beklemek boşuna)
 META = ("LicenseShortName", "LicenseUrl", "Artist", "Credit", "UsageTerms", "DateTimeOriginal", "ImageDescription",
         "Copyrighted", "AttributionRequired")
 
@@ -105,15 +107,15 @@ def _api(**params) -> dict:
     eskiden bu boş sonuç, yani "fotoğraf yok" sanılıyordu. Meşgulse bekleyip yeniden dener, olmazsa açıkça söyler."""
     params = {"action": "query", "format": "json", "formatversion": "2", **params}
     kod = ""
-    for k in range(DENEME):
+    for sure in (*MESGUL_BEKLE, None):
         d = _get(API, params).json()
         kod = str((d.get("error") or {}).get("code", ""))
         if not kod:
             return d
         if not any(m in kod for m in MESGUL):
             raise CommonsHatasi(f"API hatası: {kod}")
-        if k + 1 < DENEME:
-            _bekle(GERI_CEKIL * 2 ** k)
+        if sure:
+            _bekle(sure)
     raise CommonsHatasi(f"Commons araması meşgul ({kod}). Bu \"fotoğraf yok\" demek DEĞİL: aramasız yol "
                         f'`python tools/commons.py kategori "<yerin İngilizce/Türkçe adı>"`, ya da birkaç dakika sonra yeniden dene')
 
@@ -249,6 +251,26 @@ def kategori(ad: str, n: int = 30) -> list[dict]:
     return [_ozet(p) for p in d.get("query", {}).get("pages", []) if p.get("imageinfo")]
 
 
+def madde(adlar: list[str], en_az: int = 700) -> list[tuple[str, list[dict]]]:
+    """Türkçe ve İngilizce Vikipedi maddelerindeki görseller: arama motoruna uğramaz, birkaç yer tek seferde sorulur.
+    [("tr: Adamkayalar", [dosyalar])]; yalnız Commons'ta duran ve en az `en_az` piksel genişliğindekiler."""
+    maddeler: list[tuple[str, list[str]]] = []
+    for dil in ("tr", "en"):
+        d = _get(f"https://{dil}.wikipedia.org/w/api.php", {
+            "action": "query", "format": "json", "formatversion": "2", "redirects": "1", "prop": "images",
+            "imlimit": "500", "titles": "|".join(adlar)}).json()
+        for p in d.get("query", {}).get("pages", []):
+            if not p.get("missing"):
+                maddeler.append((f"{dil}: {p.get('title', '')}", [dosya_adi(re.sub(r"^[^:]+:", "", i["title"])) for i in
+                                 p.get("images", []) if re.search(r"\.(jpe?g|png|tiff?)$", i["title"], re.IGNORECASE)]))
+    hepsi = sorted({a for _, dosyalar in maddeler for a in dosyalar})
+    ozet: dict[str, dict] = {}
+    for k in range(0, len(hepsi), 50):
+        d = _api(titles="|".join("File:" + a.replace("_", " ") for a in hepsi[k:k + 50]), **_ii())
+        ozet.update({x["ad"]: x for x in (_ozet(p) for p in d.get("query", {}).get("pages", []) if p.get("imageinfo"))})
+    return [(ad, [ozet[a] for a in dosyalar if a in ozet and ozet[a]["genislik"] >= en_az]) for ad, dosyalar in maddeler]
+
+
 def alt_kategoriler(ad: str, n: int = 40) -> list[str]:
     """Kategorinin alt kategorileri (yerin adından tek tek yapılara inmek için)."""
     t = "Category:" + re.sub(r"^(?:Category|Kategori):", "", ad.strip(), flags=re.IGNORECASE).strip()
@@ -355,6 +377,8 @@ def main(argv=None) -> None:
     p = sp.add_parser("ara", help="dosya ara (tek satır: kabul, boyut, lisans, ad, kısa url)")
     p.add_argument("sorgu")
     p.add_argument("-n", type=int, default=10)
+    p = sp.add_parser("madde", help="yerin Türkçe ve İngilizce Vikipedi maddesindeki görseller (aramasız, en hızlı yol)")
+    p.add_argument("adlar", nargs="+", metavar="ad")
     p = sp.add_parser("kategori", help="bir Commons kategorisinin dosyaları (arama motoru meşgulken de çalışır)")
     p.add_argument("ad")
     p.add_argument("-n", type=int, default=30)
@@ -378,6 +402,14 @@ def main(argv=None) -> None:
                 print(_satir(x))
             if not sonuc:
                 print('sonuç yok: Commons bütün kelimeleri arar; 1-2 kelimeyle, İngilizce adıyla ya da `kategori "<yer adı>"` ile dene')
+        elif a.komut == "madde":
+            sonuc = madde(a.adlar)
+            for ad, dosyalar in sonuc:
+                print(f"== {ad} ({len(dosyalar)})")
+                for x in dosyalar:
+                    print(_satir(x))
+            if not any(dosyalar for _, dosyalar in sonuc):
+                print('maddede uygun görsel yok; `kategori "<yer adı>"` ile dene (madde adı Vikipedi\'dekiyle aynı olmalı)')
         elif a.komut == "kategori":
             sonuc = kategori(a.ad, a.n)
             for x in sonuc:

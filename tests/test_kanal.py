@@ -70,7 +70,8 @@ def test_tr_sansur_baglam_ve_ekran():
     assert censor.ekran("Onu öldürdüler, kesik başı buldular") == "Onu *ldürdüler, k*sik başı buldular"
     assert censor.ekran("Kervancıyı boğdurdu") == "Kervancıyı b*ğdurdu"
     for temiz in ("Elektriği kesti", "Sözünü kesti", "Başkan kesti", "Boğazlar", "Boğaz'ın dibinde", "Boğdan voyvodası",
-                  "Silahdar Mustafa Paşa", "Ölüdeniz", "Kanlıca'da bir yalı"):
+                  "Silahdar Mustafa Paşa", "Ölüdeniz", "Kanlıca'da bir yalı",
+                  "Kanlıdivane çukuru", "adını ölümsüz kılan"):
         assert censor.metin(temiz) == temiz, temiz
     from wojak import compose
     tr = load(ORNEK)

@@ -128,8 +128,8 @@ def test_commons_mesgul_arama_bos_sonuc_sayilmaz(commons, monkeypatch):
     mesgul = {"error": {"code": "cirrussearch-too-busy-error"}}
     sayfa = {"query": {"pages": [{"title": "File:A.jpg", "index": 1, "imageinfo": [{"width": 10}]}]}}
     monkeypatch.setattr(commons, "_oturum", _Oturum([_Yanit(200, js=mesgul), _Yanit(200, js=sayfa)]))
-    assert [x["ad"] for x in commons.ara("a")] == ["A.jpg"] and bekleme == [15.0]
-    monkeypatch.setattr(commons, "_oturum", _Oturum([_Yanit(200, js=mesgul)] * 4))
+    assert [x["ad"] for x in commons.ara("a")] == ["A.jpg"] and bekleme == [8.0]
+    monkeypatch.setattr(commons, "_oturum", _Oturum([_Yanit(200, js=mesgul)] * 3))
     with pytest.raises(commons.CommonsHatasi, match="meşgul.*kategori"):
         commons.ara("a")
     o = _Oturum([_Yanit(200, js={"error": {"code": "badvalue"}})])
@@ -148,6 +148,29 @@ def test_commons_kategori(commons, monkeypatch):
         "categorymembers": [{"title": "Category:Streets in X"}]}})
     assert commons.kategori("Kategori:X")[0]["ad"] == "B.jpg" and istek[0]["gcmtitle"] == "Category:X"
     assert commons.alt_kategoriler("X") == ["Streets in X"]
+
+
+def test_commons_madde_vikipedi_gorselleri(commons, monkeypatch, capsys):
+    """Arama motoruna uğramadan: iki dilin maddesi, yalnız Commons'ta duran ve yeterince büyük görseller."""
+    adres, istek = [], []
+
+    def sahte_get(url, params=None, timeout=60):
+        adres.append((url, params["titles"]))
+        if "//tr." in url:
+            return _Yanit(200, js={"query": {"pages": [
+                {"title": "Yer", "images": [{"title": "Dosya:Buyuk foto.jpg"}, {"title": "Dosya:Harita.svg"},
+                                            {"title": "Dosya:Kucuk.png"}, {"title": "Dosya:Yerel.jpg"}]}]}})
+        return _Yanit(200, js={"query": {"pages": [{"title": "Yer", "missing": True}]}})
+
+    monkeypatch.setattr(commons, "_get", sahte_get)
+    monkeypatch.setattr(commons, "_api", lambda **k: istek.append(k["titles"]) or {"query": {"pages": [
+        {"title": "File:Buyuk foto.jpg", "imageinfo": [{"width": 3000, "height": 2000}]},
+        {"title": "File:Kucuk.png", "imageinfo": [{"width": 120}]}, {"title": "File:Yerel.jpg", "missing": True}]}})
+    assert [(ad, [x["ad"] for x in d]) for ad, d in commons.madde(["Yer", "Öteki"])] == [("tr: Yer", ["Buyuk_foto.jpg"])]
+    assert [a for a, _ in adres] == ["https://tr.wikipedia.org/w/api.php", "https://en.wikipedia.org/w/api.php"]
+    assert adres[0][1] == "Yer|Öteki" and istek == ["File:Buyuk foto.jpg|File:Kucuk.png|File:Yerel.jpg"]
+    commons.main(["madde", "Yer"])
+    assert "== tr: Yer (1)" in capsys.readouterr().out
 
 
 def test_commons_kucuk_resim_olmazsa_md5_yolu(commons, monkeypatch, tmp_path):

@@ -68,6 +68,7 @@ def test_klasik_varsa_eski_ses(tmp_path, monkeypatch):
     sahte = tmp_path / "kanal_orijinal_ses.m4a"
     shutil.copy(config.MUSIC_IMZA, sahte)
     monkeypatch.setattr(config, "MUSIC_CHANNEL", sahte)
+    monkeypatch.setattr(denetim, "onceki_bolum", lambda ep, kok=None: None)   # sıra uyarısı o günkü geçmişe bağlı
     ep = load(_bolum(tmp_path, "{file: klasik, volume: 0.5}"))
     assert ep.music.file == sahte.resolve() and ep.music.volume == 0.5
     assert not [u for u in denetim.stil(ep) if "müzik" in u]
@@ -85,8 +86,8 @@ def test_bolumde_hava_adi(tmp_path, monkeypatch, yazilan, ad):
 def test_onaysiz_hava_uyarir(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "HAVA_ONAYLI", False)
     monkeypatch.setattr(denetim, "onceki_bolum", lambda ep, kok=None: None)
-    for yazilan in ("gizem", "merak_a", "{file: hava/masal_a.m4a}"):
-        ep = load(_bolum(tmp_path, yazilan, bolum_id=f"b{abs(hash(yazilan)) % 9999}"))
+    for i, yazilan in enumerate(("gizem", "merak_a", "{file: hava/masal_a.m4a}")):
+        ep = load(_bolum(tmp_path, yazilan, bolum_id=f"b{i}"))
         assert any("onayını bekliyor" in u for u in denetim.stil(ep)), yazilan
     assert not [u for u in denetim.stil(load(_bolum(tmp_path, "kanal", bolum_id="k"))) if "müzik" in u]
 

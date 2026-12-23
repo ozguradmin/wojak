@@ -624,7 +624,7 @@ geçerli. Bu alt başlığa yalnız İngilizce kanala özgü dersler eklenir (ya
 - Profil: `episode.yaml`'da `kanal: en` (filigran `wojakpastfiles`, `Images:` atfı, İngilizce hashtag, İngilizce sansür
   ve denetim). Yeni bölüm: `python -m wojak new en-<id> --kanal en`. Bölüm id'leri `en-` ile başlar.
 - Teslim: `wojak-en-ozel/teslim/<id>/` (tek commit; push anında yayın). `wojak-ozel`'e en bölümü konmaz.
-- Ekip: yapımcı ve araştırmacı Claude Haiku 5.5; iki bağımsız hakem Claude Sonnet 5.5 (ayrı bağlam).
+- Ekip: bir yapımcı, bir araştırmacı ve iki bağımsız hakem (ayrı bağlam). Modeller konsoldadır; kanal 23.12.2026'dan beri kapalı.
 - Ara kart İngilizcede "... later" ile biter ("A few hours later"); `check` bunu denetler.
 - Atıf satırı: açıklamaya "Images: ..." ve kupür/kart varsa "The final frame is a recreation; the quote is from
   <publication>, <date>." yazılır.

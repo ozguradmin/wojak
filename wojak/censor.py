@@ -27,14 +27,14 @@ _UZUV = (r"(?:boğaz(?:ını|ı|larını)|baş(?:ını|ı|larını)|kafa(?:sın�
          r"|parmağ(?:ını|ı)|parmaklarını)")
 _EKRAN = [
     (W + r"öld[üu]r", "*ldür"),
-    (W + r"öl(?=[üemdsiıyl])(?!üdeniz)", "*l"),            # Ölüdeniz yer adı
+    (W + r"öl(?=[üemdsiıyl])(?!üdeniz|ümsüz)", "*l"),      # Ölüdeniz yer adı; ölümsüz, ölümsüzleştirmek
     (W + r"cinayet", "c!nayet"),
     (W + r"tecav[üu]z", "t3c4v*z"),
     (W + r"intihar", "1nt1h4r"),
     (W + r"ceset", "c3s3t"),
     (W + r"cesed", "c3s3d"),
     (W + r"kan(?!\w)", "k*n"),
-    (W + r"kanl(?=[ıi])(?!ıca)", "k*nl"),                  # Kanlıca semt adı
+    (W + r"kanl(?=[ıi])(?!ıca|ıdivane)", "k*nl"),          # Kanlıca, Kanlıdivane yer adları
     (W + r"taciz", "t4c*z"),
     (W + "(" + _UZUV + r"\s+)kes", lambda m: m.group(1) + "k*s"),
     (W + r"kesik(?=\s+(?:baş|kafa|bacak|kol|parmak|kulak))", "k*sik"),

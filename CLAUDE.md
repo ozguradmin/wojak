@@ -31,11 +31,16 @@ videos told with wojak characters (history, mysteries, legends, carefully handle
 
 ## The owner's delivery flow
 
-Since 23.10.2026 short reels are produced and published to YouTube automatically. Anything sensitive, or anything
-that misses the quality bar, waits for the owner (`BEKLET`). Instagram is still posted by the owner by hand.
+Since 23.10.2026 short reels are produced and published to YouTube automatically, without an approval step (2.11.2026).
+Instagram is still posted by the owner by hand.
 
-1. **Production (automatic, twice a day):** the Console agent "Wojak Video Üretici" (deployment "Kısa reel üretimi")
-   produces one short reel at 11:00 and one at 19:00 (Europe/Istanbul).
+1. **Production (automatic, once a day):** the Console agent "Wojak Video Üretici" (deployment "Kısa reel üretimi")
+   produces one short 2D reel at 19:00 (Europe/Istanbul). Producer: Claude Opus 5.6; researcher and the two judges:
+   Claude Sonnet 5.6 (since 23.12.2026). The coordinator pins each sub-agent's version: after saving a sub-agent, raise
+   its number in the producer's `multiagent.agents` and point the deployment at the new producer version.
+   - What to make is decided by `docs/KISA_REEL_EL_KITABI.md` §5 (two conditions, 8 candidates, blind reader score) and
+     the ready list in `docs/KONU_HAVUZU.md` §A0. `python tools/izlenme_ozet.py <private-repo>` shows what worked.
+   - `URETIM_DURDUR` in a channel's private repo stops production for that channel (`tools/hazirla.sh` exits early).
    - Episode files and lessons go to this repo's default branch. Run `git pull --rebase` before every push.
    - The finished package is pushed in one commit to the private repo `ozguradmin/wojak-ozel` under `teslim/<id>/`:
      `<id>.mp4`, cover, `paylasim.md`, `metinler/`, `RAPOR.md`. Videos never go into this public repo.
@@ -46,11 +51,10 @@ that misses the quality bar, waits for the owner (`BEKLET`). Instagram is still 
    - It then writes `YAYINLANDI.json`. Never touch that file.
    - Do not upload to YouTube by hand: the bot would upload a duplicate. To publish something, put it in
      `wojak-ozel/teslim/<id>/`.
-3. **`BEKLET` = the owner decides.** An empty `BEKLET` file in the episode folder keeps the bot from publishing it.
-   Always add it when:
-   - the reel misses the bar of two judges at 8/10 or a MUST fix remains;
-   - the topic is sensitive: current events (GUNDEM), minors, the recently dead, living private people;
-   - anything else needs the owner's eye.
+3. **`BEKLET` is only a note since 2.11.2026.** The bot still publishes the package and copies the one-line reason from
+   the file into the Telegram message. Only a `DURDUR` file stops publishing (put there by the owner, or by the bot when it
+   finds a publication ban). So never deliver a package that should not go out: fix it or change the topic.
+   When to write the note: `docs/KISA_REEL_EL_KITABI.md` §3.
    **The owner decides every licence question.** Copyrighted images go into no version.
 4. **Instagram:** the owner posts from Telegram (best at 20:00-20:15).
    - The caption carries the whole story text. YouTube gets it in the description and as a comment.
@@ -60,12 +64,15 @@ that misses the quality bar, waits for the owner (`BEKLET`). Instagram is still 
 
 ### Second channel: Wojak Past Files (English)
 
+**Production is paused since 23.12.2026** until the owner asks for it again. To reopen: delete `URETIM_DURDUR` from
+`wojak-en-ozel`, resume the deployment in the Console, and move its agents to the 5.6 models.
+
 Same concept and style, in English for a global audience. Channel profile `kanal: en` in `episode.yaml`
 (`config.KANALLAR`; default `tr`). New episode: `python -m wojak new en-<id> --kanal en`.
 - The profile sets the watermark (`wojakpastfiles`), the `Images:` credit label, English hashtags, the English
   censor list and the English wording checks. Video style, music and quality bar are the same as for `tr`.
-- Episode ids start with `en-`. Produced by the Console agent "Wojak EN Video Producer" (Claude Haiku 5.5) with a
-  researcher (Haiku 5.5) and two independent judges (Claude Sonnet 5.5) as sub-agents.
+- Episode ids start with `en-`. Produced by the Console agent "Wojak EN Video Producer" (Claude Sonnet 5.5) with a
+  researcher and two independent judges as sub-agents.
 - Deliveries go to the private repo `ozguradmin/wojak-en-ozel` under `teslim/<id>/`; its own bot publishes to the
   "Wojak Past Files" channel (America/New_York hours, Telegram tagged `[EN]`). Each bot checks the channel name,
   so an `en` video never reaches the Turkish channel. Never put an `en` episode into `wojak-ozel`.

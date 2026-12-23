@@ -53,7 +53,6 @@
 
 - `tests/`: sabit `/home/user/wojak` yolu yerine depo kökünü kullan (taze konteynerde bağ yokken `test_short_youtube_aciklamasi_hikayeyi_tasir` düşüyor); talidomit telifli görseline bağlı hashtag testi ortam eksiğinde düşmesin.
 - `wojak check`/denetim: kanıt görsellerinde koyu piksel oranı (<15) > %1 ise `[stil]` uyarısı (yarı ton taramada ezik gölge; schliemann-sal-1873 tur 1 MUST'ı).
-- `tests/test_muzik.py` (`test_bolumde_hava_adi`, `test_onaysiz_hava_uyarir`): müzik sırası denetimi gerçek depodaki önceki tr bölümüne bakıyor; önceki bölüm `kanal` çaldıysa testlere "müzik sırası" uyarısı giriyor ve `hazirla.sh` 4 FAIL veriyor (13.11, haydarpasa-patlamasi-1917); testte sıra denetimini monkeypatch'le ya da geçici bölümü sıradan muaf tut.
 
 ## Belge düzeltmeleri (eski bilgi taşıyanlar)
 
@@ -88,8 +87,6 @@
 - `tools/commons.py ham_lisans`: Geograph kaynaklı dosyalarda ham sayfa yalnız `{{Geograph from structured data}}` içerir (lisans yapısal veride), `ham_lisans` boş döner ve araştırmacı "doğrulanamadı" der (12.11, en-wojtek-soldier-bear); bu şablonu görünce API `LicenseShortName`i kabul edip "SDC" notu düşsün.
 - `python -m wojak new <id>`: bölüm klasörü araştırmacı `img/` açtığı için varsa "zaten var" deyip şablonu yazmıyor (12.11, en-wojtek-soldier-bear); klasör var ama `episode.yaml` yoksa şablonu yazsın.
 - `wojak/config.py` `LOUDNESS_TP`: -1,5 hedefi loudnorm ölçümünde -1,47 dBTP çıkıyor ve görsel hakem MUST veriyor (13.11, en-habakkuk-ice-carrier); varsayılanı -1,65 yap.
-- `tests/test_muzik.py::test_klasik_varsa_eski_ses`: geçici `{file: klasik}` bölümünde de müzik sırası gerçek depoya bakıyor; önceki tr bölümü klasikse "müzik sırası" uyarısı girip test düşüyor ve `hazirla.sh` FAIL veriyor (14.11, patrona-halil-1730); sıra denetimini testte monkeypatch'le.
-- `tests/test_muzik.py::test_bolumde_hava_adi[*]` ve `test_onaysiz_hava_uyarir`: tr kanalının gerçek önceki bölümü klasik değilse "müzik sırası" uyarısı girip 4 test düşüyor, `hazirla.sh` FAIL veriyor (16.11, en-hitler-nephew-navy); sıra denetimini testte monkeypatch'le (test_klasik_varsa_eski_ses ile aynı kök neden).
 - `tools/commons.py`: Internet Archive sayfa indirme için `ia-sayfa <id> <basılı-sayfa-no>` komutu (page_numbers.json'daki leafNum ile gerçek `n<leaf>` 3 kayıyor, en-great-fire-hubert 18.11); basılı sayfa numarasını kare üstünden doğrulayıp doğru leaf'i indirsin.
 - `check`: kitap/belge sayfası kanıtında üst ve alt kenarın 6 px'lik şeridinde koyu piksel (komşu satır uzantısı) varsa uyar; yarım satır ve satır kırıntısı ilk turda MUST alıyor (20.11, hannibal-gebze-yedi-kapi).
 - `episodes/_sablon/gorsel.py` ve kopyaları: `stats()` Laplace'ı uint8 dizide hesaplıyor (taşma, 14.000 gibi anlamsız değer); `.astype(float)` ekle (en-emperor-norton 21.11).
@@ -98,16 +95,10 @@
 - `wojak/denetim.py::_texts`: yaml'da sayı olarak yazılan hashtag (`[Ankara, 1963]`) `" ".join(ep.hashtags)`te TypeError ile `check`'i düşürüyor; `episode.py` hashtag'leri str'ye çevirsin (28.11, ankara-ulus-ucak-1963).
 - `wojak teslim`/`render`: `paylasim.md` başlığındaki karakter sayıları (Instagram, sabit yorum, TikTok) `metinler/*.txt` dosyalarının gerçek uzunluğundan ~130 karakter düşük çıkıyor (29.11, hosap-kalesi-usta: 1692/1171/1762 yazdı, dosyalar 1825/1274/1897); sayımı yazılan dosyadan yap.
 - `wojak/censor.py`: "kan" kuralı ekli biçimleri (kanı, kanının, kanıymış, kanlı) kaçırıyor, "kanıt"ı ayırarak kök + ek eşleşmesi yapılsın (02.12, mardin-kasimiye-kan-izi takipçi MUST'ı).
-- `tests/test_muzik.py::test_klasik_varsa_eski_ses`: sonuç git geçmişine bağlı (tr'nin önceki bölümü klasikse `müzik sırası` uyarısı çıkıyor, `hazirla.sh` FAIL veriyor); testte son bölüm sorgusunu `monkeypatch` ile boşalt (04.12, en-opana-radar-1941).
 - `wojak/config.py:79` en kanalı `default_tags` her konuya `#mystery` ve `#truestory` koyuyor (TikTok metni); Pearl Harbor gibi gizem olmayan konuda izleyici hakemi SHOULD verdi; hashtag'ler `episode.yaml` `hashtags`'ten gelsin ya da konuya göre seçilsin (04.12, en-opana-radar-1941).
 - `wojak teslim`: video 13,95 sn iken `paylasim.md` "14,0 sn" yazıyor (görsel hakem tur 2, 04.12).
 - `wojak/compose.py` kareleri: diyalog/kapak karelerinin alt 8 px'inde arka plan siyaha doğru koyulaşıyor (blur siyah bandı karıştırıyor; 73 orijinalin medyanında yok); blur kırpımdan sonra uygulanmalı (08.12, en-slotin-demon-core, görsel hakem SHOULD).
 - `wojak yon`/`facing.py`: aynı PNG her yeniden üretimde yeni sha1 girdisi bırakıyor (karakter_yon.json'da bölüm başına 5-8 eski girdi); yeniden kayıtta aynı dosya yolunun eski girdisi silinsin (08.12, en-slotin-demon-core).
-- `wojak/censor.py` `kanl(?=[ıi])(?!ıca)` kuralı yer adı Kanlıdivane'yi (Mersin) metinlerde "K*nlıdivane" yapıyor; Kanlıca gibi istisnaya `ıdivan` ekle (09.12, kanlidivane-aslan-cukuru).
-- `wojak/censor.py` `öl(?=[üemdsiıyl])` kuralı "ölümsüz/ölümsüzleştirmek" kelimesini "*lümsüz" yapıyor; `(?!ümsüz)` istisnası ekle (13.12, herostratos-artemis-356).
 - `wojak/config.py:76` tr kanalı `default_tags` her TikTok metnine `#olay #gizem` koyuyor; gizem olmayan facia konusunda (dolmabahce-izdiham-1938) takipçi hakem SHOULD verdi; etiketler `episode.yaml` `hashtags`'ten gelsin (15.12; en için 04.12 satırıyla aynı kök neden).
-- `tools/commons.py`: `kategori "Category:<ad>"` alt komutu (categorymembers + lisans süzgeci + temas sayfası); araştırmacı yalnız `ara` ile planı bulamadı, kategori listesi buldu (17.12, bergama-kizil-avlu).
-- `tests/test_muzik.py` (`test_bolumde_hava_adi`, `test_onaysiz_hava_uyarir`): testler git geçmişine bağlı; tr kanalının son bölümü `gizem` çalınca "müzik sırası" uyarısı gelip 4 test düşüyor (hazirla.sh FAIL). Testlerde `denetim` müzik sırası git geçmişi sahte/boş verilsin (17.12, en-rommel-d-day-shoes).
 - `wojak/censor.py` `kanl(?=[ıi])(?!ıca)` kuralı özel ad "Kanlı Kuyu"yu (Yedikule) başlık, ekran ve metinlerde "K*nlı Kuyu" yapıyor; Kanlıca/Kanlıdivane gibi istisnaya "Kanlı Kuyu"/"Kanlı Kule" eklenebilir (18.12, yedikule-kanli-kuyu; hakemler sansürlü biçimi kabul etti).
-- `tests/test_muzik.py::test_onaysiz_hava_uyarir`: geçici bölüm kimliği `b{abs(hash(yazilan)) % 9999}` iki değer için çakışınca `FileExistsError` ile rastgele düşüyor (19.12, sardes-migfer; yeniden koşuda geçti); sabit kimlik listesi ya da `enumerate` kullan.
 - `python -m wojak render` ve `teslim` `out/<id>/kareler/serit.jpg`'yi yeniden üretmiyor; düzeltme turundan sonra şerit eski kareyi gösteriyor (yalnız `frames` yeniliyor). Render sonunda şerit de yenilensin ya da eskiyse uyarı verilsin (23.12, topkapi-cellat-cesmesi).

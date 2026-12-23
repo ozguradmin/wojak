@@ -36,8 +36,10 @@
 
 - **23.12 İzlenme:** "Şu anki videolar pek izlenme almıyor, nadiren 1-2 tanesi izlenebiliyor; sistemi geliştir, gerekirse komple
   değiştir." §5 (iki şart, 8 aday, kör okuyucu puanı) ve §7 (tutan iskelet) bölümlerin gerçek izlenmesiyle yeniden yazıldı;
-  kaynaklı ve puanlı konu listesi KONU_HAVUZU §A0. **İlk mesajın KONU maddesindeki "3 aday", "A-E puan tablosu" ve "eşik 8/10, B=2"
-  artık geçersizdir; §5 geçerlidir.** Aynı gün `en` üretimi durduruldu.
+  kaynaklı ve puanlı konu listesi KONU_HAVUZU §A0. Aynı akşam ilk mesaj, yapımcının ve üç alt ajanın istemleri de bu kurallarla
+  yeniden yazıldı; yapımcı Opus 5.6'ya, alt ajanlar Sonnet 5.6'ya geçti. "3 aday", "A-E puan tablosu" ve "son kare her gün farklı
+  türde olsun" kuralları kalktı; eski bir belgede görürsen uyma. `en` üretimi hesap sahibi isteyene kadar kapalı
+  (`URETIM_DURDUR` + konsolda duraklatma). 3B videolar ayrı bir projedir; bu üretim yalnız 2B yapar.
 - **13.11 Müzik sırası (tr ve en):** "Hepsini kullanarak video üret artık; eski klasik müziğe diğerlerinden daha çok
   öncelik verebilirsin", iki kanal için. Kanalın bölümleri sırayla: önceki bölüm `klasik` değilse bu bölüm `klasik`;
   klasikse konuya göre öteki altı parçadan biri (§6). Klasik bölümlerin yarısında çalar; `check` sırayı denetler.
@@ -92,13 +94,13 @@
 
 ## 3. Ekip, turlar, BEKLET ve yayın
 
-**Roller.** Yapımcı (tr: Opus, en: Sonnet; araştırmacı ve hakemler Sonnet) bölümü kurar ve **kendini hiç puanlamaz**.
+**Roller.** Yapımcı (tr: Opus 5.6; araştırmacı ve hakemler Sonnet 5.6; güncel sürüm konsoldadır) bölümü kurar ve **kendini hiç puanlamaz**.
 - **Araştırmacı alt ajanı:** olgu doğrulaması (olgu tablosu + kaynaklar + güvenli ifade + hikâye taslağı), görsel avı
   (arka plan 3 aday, 2-3 kanıt, karakter önerisi, lisanslar, temas sayfası). Yapımcı bu işleri kendi bağlamında yapmaz;
   yalnız özet dosyaları okur (`olgular.md`, `gorseller.md`).
 - **Araştırmacı bütçesi (31.10; araştırmacılar oturum maliyetinin ~%40'ı, $5-8):** en çok **2 iş parçacığı** (olgu,
   görsel); ayrı "konu tarama" oturumu açma, adayları §5 ile sen çıkar, araştırmacıya yalnız seçilen konu + 1 yedek
-  gitsin. Görsel avı en çok ~15 araç çağrısı: yalnız `tools/commons.py ara|kategori|bilgi|indir` (Commons sayfasını web_fetch ile
+  gitsin. Görsel avı en çok ~15 araç çağrısı: yalnız `tools/commons.py madde|kategori|ara|bilgi|indir`, önce `madde` (Commons sayfasını web_fetch ile
   açma, bağlamı şişirir); ilk uygun arka plan + 2 kanıt bulununca dur. Bulunamazsa kupür kararını yapımcı verir.
 - **İki bağımsız hakem alt ajanı** (taze bağlam, dosyaya dokunmaz): görsel sadakat (orijinallerle kare kare, ölçerek) ve
   takipçi + senaryo + olgu (kaynak URL'lerini açarak ≥ 5 olgu). İstemler: `docs/is_akislari/kisa_reel.js` içindeki
@@ -146,7 +148,7 @@ bakar): `tr` → `wojak-ozel/teslim/<id>/`, `en` → `wojak-en-ozel/teslim/<id>/
    taslaktır: olguyla çelişen yeri düzelt, iskeleti ve ilk cümlenin gücünü koru.
 3. **Araştırma (alt ajan, paralel ~8 dk):** olgu + görsel + karakter önerisi, §3 bütçesiyle. Sen bu arada karakter kitine bak.
 4. **Bölümü aç:** `python -m wojak new <id>` (en: `python -m wojak new en-<id> --kanal en`). Şablon: §8.
-5. **Görseller:** `python tools/commons.py ara|kategori|bilgi|indir ...` (`--help`); kendi Commons/429 betiğini YAZMA. Kanıtı ve arka
+5. **Görseller:** `python tools/commons.py madde|kategori|ara|bilgi|indir ...` (`--help`; önce `madde "<yer>"`); kendi Commons/429 betiğini YAZMA. Kanıtı ve arka
    planı §9'a göre hazırla (`episodes/<id>/gorsel.py`).
 6. **Karakterler:** §10. Her PNG'yi tam boyda aç, `yon` ile kaydet, ters köşe varyantını hazırla.
 7. **Döngü:** `python -m wojak check episodes/<id>` (hiç `[stil]` uyarısı yok; çıktıyı `grep -v "^ "` ile süzme, `[stil]`
@@ -208,7 +210,8 @@ yüksek puanlısı %55** ihtimalle 2 katı geçiyor; tutmama ihtimali %31'den %7
 4. 13'ü geçen aday yoksa okuyucunun "sorun" notuna göre replikleri yeniden yaz ya da yeni aday bul; sınırı düşürme.
 5. §A0'da kullanılmamış konu 10'un altına indiyse o gün 3 yeni aday daha yaz, puanlat ve listeye ekle.
 
-**Kör okuyucu (alt ajan, ~1 dk, araştırmadan önce).** Adaylarını şu biçimde ver: kod, başlık, replikler, hikâyenin iki cümlelik özeti,
+**Kör okuyucu (Wojak TR Araştırmacı'nın YENİ bir iş parçacığı, ~1 dk, araştırmadan önce).** Olgu ya da görsel araştıran iş parçacığına
+verme: hikâyeyi bilen okuyucu kör değildir. Adaylarını şu biçimde ver: kod, başlık, replikler, hikâyenin iki cümlelik özeti,
 son karedeki fotoğraf. Hangisini istediğini, eski puanları ve bu bölümü anlatma. İstem (sınamada kullanılan metin):
 > Read no files. You are an independent rater of story drafts for 14-second Turkish vertical videos (dialogue between two ordinary
 > characters, ending on one real photo). For each draft give 1 or 0. ad: the lines contain NO proper name (person, dynasty, nation,
@@ -223,6 +226,11 @@ son karedeki fotoğraf. Hangisini istediğini, eski puanları ve bu bölümü an
 > olmaz, kardeş kardeşe kıymaz / Bekle, Geta'nın sütunu nereye gitti?" = cekim 4, ilk 3. Most drafts belong between 4 and 7.
 
 Puan = `cekim` + `ilk` (20 üzerinden). `acik` = 0 ise eksik adımı repliğe koyup yeniden puanlat. Sonucu RAPOR'a yaz.
+Okuyucu 23.12 akşamı Sonnet 5.6'ya geçti ve beş turda bilinen bölümlerle sınandı: Mardin (23 kat) 12-14, Ölüdeniz (6 kat) 12-14,5,
+Sokullu (0,2 kat) 6-8,5. Sınır 13 olarak kalır. Aynı metnin puanı turdan tura 1 puan oynar; bir replik değişince 3 puana kadar
+değişebilir, bu yüzden değiştirdiğin repliği yeniden puanlat.
+**Okuyucuların en sık dört itirazı (60'tan fazla taslak):** "o, onu, şahları" kimi anlatıyor belli değil · cevap ikinci replikte
+verildiği için sona merak kalmıyor · son soru baştan bilinen şeyi yeniden soruyor · ilk cümle sakin bir bilgi cümlesi.
 
 **Damarlar:**
 1. **Türkiye'de belli bir yerin insan efsanesi ya da ürkütücü izi.** Haftada en az 4. En çok izlenen beş 2B bölümün beşi de böyle.
@@ -327,8 +335,8 @@ Hepsi aynı ailedendir (kamışlı um-pa-pa, eski plak sesi); render seviyeyi ke
 | `destansi` | destansı | Yemin | kurtarma, direniş, cesaret, zafer |
 | `masal` | masalsı, efsane | Bir Varmış | efsane, kehanet, tılsım, halk hikâyesi |
 
-- Sistem isteminde kalmış "her short'ta `music: kanal`" ve "klasik ses yasak" satırları geçersizdir (22.12'de sırayı bozdu); bu
-  tablo ve sıra geçerlidir.
+- Eski belgelerde kalmış "her short'ta `music: kanal`" ya da "klasik ses yasak" cümlesine uyma (22.12'de sırayı bozdu; sistem
+  istemi 23.12'de düzeltildi): bu tablo ve sıra geçerlidir.
 - Hava konuyla çelişmez. Ölümün ya da acının olduğu olay `ironik` ya da `merak` olmaz; kahramanlık acı sonla bitiyorsa
   `destansi` değil `kanal`. Emin değilsen `kanal`. Konu birden çok parçaya uyuyorsa kanalda son kullanılmayanı seç:
   altısı da dönsün.
@@ -454,6 +462,8 @@ açıklamaya "Son kare canlandırmadır; söz <yayın>, <tarih>" / en: "The fina
 `<id>_djvu.txt`) → LOC. Openverse güvenilmez (zaman aşımı); Chronicling America/loc.gov bu ortamdan 403 verebilir.
 Commons'ta küçük resmi yalnız standart genişlikte iste (temas sayfası 330/500; kullanılacak görsel 960/1280/1920);
 `thumbnail_unscaled` dönen yol 429'da kalır. `commons.py` bunu ve geri çekilmeyi zaten yapar.
+**En hızlı yol (23.12): `commons.py madde "<yer>" "<ikinci yer>"`.** Yerin Türkçe ve İngilizce Vikipedi maddesindeki fotoğrafları
+boyut ve lisansıyla tek seferde listeler, arama motoruna uğramaz. Beğendiğin dosyanın kategorisinde daha iyisi olabilir: sonra `kategori`.
 **"Sonuç yok" fotoğraf yok demek değildir (23.12).** Arama motoru yoğunken Commons boş yanıt veriyordu, araç bunu "yok" sanıyordu;
 artık "meşgul" diye söylüyor. O zaman ya da sonuç çıkmayınca: `commons.py kategori "<yer adı>"` (dosyaları, alt kategorileri ve
 benzer kategori adlarını listeler). Arama bütün kelimeleri ister: 1-2 kelime yaz, Türkçe ve İngilizce adı ayrı ayrı dene.
@@ -472,7 +482,9 @@ Kimliği doğrulanmamış belge kullanma (birim numarasını, arşiv kimliğini 
 Soluk taramada yalnız `autocontrast`/gama; manşet piksellerine dokunma. Dikey nesneyi 1080x816'ya nesnesiz kenarı uzatarak
 tamamla (ayna değil). Sıra soruya göre: önce "kim/nerede", son kare cevap.
 
-**Son kare kataloğu** (bir önceki bölümün son karesiyle aynı tür arka arkaya gelmesin; son 5 bölümün RAPOR'una bak):
+**Son kare** her bölümde izin bugünkü gerçek fotoğrafıdır (§5, ikinci şart). Her gün bir yer fotoğrafıyla bitmek tekrar sayılmaz;
+yalnız aynı yer, aynı fotoğraf ya da aynı kompozisyon son 5 bölümde olmasın (RAPOR'larına bak).
+**Kanıt kataloğu** (son kareden ÖNCEKİ kanıt karesi için; gündem bölümünde son kare de buradan seçilebilir):
 gerçek kamu malı gazete sayfası (ABD 1929 öncesi; 1926 Daily Herald) · kitap/seyahatname sayfası (Internet Archive) ·
 dönemin minyatürü/resimli kroniği · kamu malı tablo (ressam 70+ yıl önce ölmüş) · arşiv fotoğrafı (kamu malı; SALT
 "No restrictions") · müze nesnesinin yakın planı · nesne + resmî levha · hatıra pulu (`{{PD-TR}}`) · mühendis çizimi/teknik
@@ -545,7 +557,7 @@ son kare izin bugünkü fotoğrafı · sabit yorumun son sorusu iki taraflı.
 **Karakter:** düz hazır wojak, filigransız · duyguya uygun yüz, kötü yüz yalnız kötüde · `yon` kayıtlı, `bakis.jpg` temiz ·
 yüz değişimi ≥ %0,40 · boy 0,42-0,55 · kostüm döneme uygun ya da kusur RAPOR'da.
 **Arka plan ve kanıt:** tek (en çok iki) renkli gerçek fotoğraf, modern öğe yok · kanıtlar 1080 genişlik, 537-816 px, ek
-yok · son kare sorunun cevabı, bir önceki bölümle aynı tür değil.
+yok · son kare izin bugünkü gerçek fotoğrafı; aynı yer, fotoğraf ya da kompozisyon son 5 bölümde yok (§9).
 **Ses, kapak:** müzik §6 sırasına ve tablosuna uygun (`check`'in ilk satırı, müzik sırası uyarısı yok) ~−14 LUFS, efekt yok · `kapak.jpg` doğru sahne, etiketsiz.
 **Metinler:** başlık sonu söylemiyor · hikâye 150-250 kelime, soruyla biter · açıklama ≤ 2.200 karakter · `metinler/*.txt`
 sansürden sonra okundu · `ek_maddeler`'de canlandırma notu, ilk yorum önerisi.
