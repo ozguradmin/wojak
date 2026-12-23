@@ -149,7 +149,14 @@ research: ${D}/arastirma/olgular.md.
 Method (mandatory): watch our reel as a sequence (a frame per scene at mid-scene, lines in order at real durations) and do the same
 for at least 3 of: ${REFS}; read docs/STIL.md §3 and §14. Judge in Turkish-native terms: hook within 1 s; every line sounds like real
 spoken Turkish (register, word order, no translationese, no narration, no '.' or '…'); A/B exchange; does the last dialogue line land
-as a "wait, what?!" with a face variant; topic pull and comment bait (title per KONSEPT §4, not AI slop; caption). FACTS: open the
+as a "wait, what?!" with a face variant; topic pull and comment bait (title per KONSEPT §4, not AI slop; caption). STORY CHECK
+(23.12, tested on the real view data of 61 episodes). Each miss is a MUST: (1) NO proper name (person, dynasty, nation, institution,
+place) in any dialogue line; (2) the last frame is today's real photo of the place or object the story is about, and a visitor can
+still see it in Turkey; (3) a viewer who has never heard the legend understands what happened from the lines alone. SHOULD: the FIRST
+line alone stops the scroll (an ordinary person, a concrete danger, ban or impossibility); one visible object is set up early and
+changes meaning at the end; an ordinary unnamed person's life or loved one is in danger, or the trace itself is eerie; an
+irreversible mistake or injustice; a last line of regret or horror that works even when heard alone, not an information question.
+Say plainly if the topic itself is weak: a well-made reel on a weak topic gets no views. FACTS: open the
 URLs in 'sources' and verify at least 5 key facts used on screen, in the title and in the story text (names, years, positions,
 numbers); flag contradictions between lines, evidence, title and story text; check that contested claims are phrased safely; respect
 toward victims. Story text: 150-250 words, encyclopedic first sentence, chronological, ends with a question; Turkish spelling/grammar

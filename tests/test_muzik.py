@@ -76,6 +76,7 @@ def test_klasik_varsa_eski_ses(tmp_path, monkeypatch):
 @pytest.mark.parametrize("yazilan,ad", [("gizem", "gizem"), ("destansı", "destansi"), ("Hüzün", "huzun")])
 def test_bolumde_hava_adi(tmp_path, monkeypatch, yazilan, ad):
     monkeypatch.setattr(config, "HAVA_ONAYLI", True)
+    monkeypatch.setattr(denetim, "onceki_bolum", lambda ep, kok=None: None)   # sıra uyarısı o günkü geçmişe bağlı
     ep = load(_bolum(tmp_path, yazilan))
     assert ep.music.ad == ad
     assert not [u for u in denetim.stil(ep) if "müzik" in u]
@@ -83,6 +84,7 @@ def test_bolumde_hava_adi(tmp_path, monkeypatch, yazilan, ad):
 
 def test_onaysiz_hava_uyarir(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "HAVA_ONAYLI", False)
+    monkeypatch.setattr(denetim, "onceki_bolum", lambda ep, kok=None: None)
     for yazilan in ("gizem", "merak_a", "{file: hava/masal_a.m4a}"):
         ep = load(_bolum(tmp_path, yazilan, bolum_id=f"b{abs(hash(yazilan)) % 9999}"))
         assert any("onayını bekliyor" in u for u in denetim.stil(ep)), yazilan

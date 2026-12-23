@@ -2,6 +2,7 @@
 """Wikimedia Commons: ara, lisans + atıf oku, 429'a takılmadan indir. Internet Archive araması.
 
     python tools/commons.py ara "Hagia Sophia runic inscription" [-n 10]
+    python tools/commons.py kategori "Titus Tunnel" [-n 30]                       # arama meşgulken: kategorinin dosyaları
     python tools/commons.py bilgi "File:Harbor in Moudros, Lemnos Greece.jpg"     # lisans + atıf satırı
     python tools/commons.py indir "File:..." episodes/<id>/img/kaynak.jpg [--genislik 1280]
     python tools/commons.py ia-ara "Lusitania warning 1915" [-n 10]
@@ -33,11 +34,12 @@ API = "https://commons.wikimedia.org/w/api.php"
 INDEX = "https://commons.wikimedia.org/w/index.php"
 UPLOAD = "https://upload.wikimedia.org/wikipedia/commons"
 IA_ARA = "https://archive.org/advancedsearch.php"
-UA = "TarihselWojakAraclari/1.0 (tools/commons.py; Commons lisans ve gorsel indirici) python-requests"
+UA = "OpenImageLicenseHelper/1.0 python-requests"
 STANDART = (960, 1280, 1920)
 ARALIK = 3.0          # istekler arası en az (sn); 28.10'da ~3 sn arayla 4. aramada 429 görüldü -> geri çekilme şart
 DENEME = 4
 GERI_CEKIL = 15.0     # 15, 30, 60 sn
+MESGUL = ("too-busy", "ratelimited", "maxlag", "readonly")   # geçici API hataları: bekle, yeniden dene
 META = ("LicenseShortName", "LicenseUrl", "Artist", "Credit", "UsageTerms", "DateTimeOriginal", "ImageDescription",
         "Copyrighted", "AttributionRequired")
 
@@ -99,8 +101,21 @@ def _get(url: str, params: dict | None = None, timeout: float = 60):
 
 
 def _api(**params) -> dict:
+    """API JSON'u. Commons yoğunken HTTP 200 ile `{"error": {"code": "cirrussearch-too-busy-error"}}` dönüyor (23.12.2026);
+    eskiden bu boş sonuç, yani "fotoğraf yok" sanılıyordu. Meşgulse bekleyip yeniden dener, olmazsa açıkça söyler."""
     params = {"action": "query", "format": "json", "formatversion": "2", **params}
-    return _get(API, params).json()
+    kod = ""
+    for k in range(DENEME):
+        d = _get(API, params).json()
+        kod = str((d.get("error") or {}).get("code", ""))
+        if not kod:
+            return d
+        if not any(m in kod for m in MESGUL):
+            raise CommonsHatasi(f"API hatası: {kod}")
+        if k + 1 < DENEME:
+            _bekle(GERI_CEKIL * 2 ** k)
+    raise CommonsHatasi(f"Commons araması meşgul ({kod}). Bu \"fotoğraf yok\" demek DEĞİL: aramasız yol "
+                        f'`python tools/commons.py kategori "<yerin İngilizce/Türkçe adı>"`, ya da birkaç dakika sonra yeniden dene')
 
 
 # --- Saf yardımcılar (ağsız; testli) -----------------------------------------------------------------------------
@@ -227,6 +242,28 @@ def ara(sorgu: str, n: int = 10) -> list[dict]:
                   key=lambda x: x["index"])
 
 
+def kategori(ad: str, n: int = 30) -> list[dict]:
+    """Bir kategorinin dosyaları (generator=categorymembers): arama motoru meşgulken de çalışır."""
+    t = "Category:" + re.sub(r"^(?:Category|Kategori):", "", ad.strip(), flags=re.IGNORECASE).strip()
+    d = _api(generator="categorymembers", gcmtitle=t, gcmtype="file", gcmlimit=n, **_ii())
+    return [_ozet(p) for p in d.get("query", {}).get("pages", []) if p.get("imageinfo")]
+
+
+def alt_kategoriler(ad: str, n: int = 40) -> list[str]:
+    """Kategorinin alt kategorileri (yerin adından tek tek yapılara inmek için)."""
+    t = "Category:" + re.sub(r"^(?:Category|Kategori):", "", ad.strip(), flags=re.IGNORECASE).strip()
+    d = _api(list="categorymembers", cmtitle=t, cmtype="subcat", cmlimit=n)
+    return [re.sub(r"^[^:]+:", "", x.get("title", "")) for x in d.get("query", {}).get("categorymembers", [])]
+
+
+def kategori_adlari(onek: str, n: int = 20) -> list[tuple[str, int, int]]:
+    """Bu önekle başlayan kategori adları (ad, dosya sayısı, alt kategori sayısı): kategori adını tam bilmeden bulmak için."""
+    onek = re.sub(r"^(?:Category|Kategori):", "", onek.strip(), flags=re.IGNORECASE).strip()
+    d = _api(list="allcategories", acprefix=onek[:1].upper() + onek[1:], aclimit=n, acprop="size")
+    return [(c.get("category", ""), c.get("files", 0), c.get("subcats", 0))
+            for c in d.get("query", {}).get("allcategories", []) if c.get("size", 1)]
+
+
 def bilgi(baslik: str) -> dict:
     t = "File:" + dosya_adi(baslik).replace("_", " ")
     sayfalar = _api(titles=t, **_ii()).get("query", {}).get("pages", [])
@@ -318,6 +355,9 @@ def main(argv=None) -> None:
     p = sp.add_parser("ara", help="dosya ara (tek satır: kabul, boyut, lisans, ad, kısa url)")
     p.add_argument("sorgu")
     p.add_argument("-n", type=int, default=10)
+    p = sp.add_parser("kategori", help="bir Commons kategorisinin dosyaları (arama motoru meşgulken de çalışır)")
+    p.add_argument("ad")
+    p.add_argument("-n", type=int, default=30)
     p = sp.add_parser("bilgi", help="lisans, yazar ve credits'e hazır atıf satırı")
     p.add_argument("dosya")
     p.add_argument("--ham", action="store_true", help="ham sayfadaki lisans şablonlarını da getir (1 istek daha)")
@@ -333,8 +373,24 @@ def main(argv=None) -> None:
     ARALIK = a.aralik
     try:
         if a.komut == "ara":
-            for x in ara(a.sorgu, a.n):
+            sonuc = ara(a.sorgu, a.n)
+            for x in sonuc:
                 print(_satir(x))
+            if not sonuc:
+                print('sonuç yok: Commons bütün kelimeleri arar; 1-2 kelimeyle, İngilizce adıyla ya da `kategori "<yer adı>"` ile dene')
+        elif a.komut == "kategori":
+            sonuc = kategori(a.ad, a.n)
+            for x in sonuc:
+                print(_satir(x))
+            alt = alt_kategoriler(a.ad)
+            if alt:
+                print("alt kategoriler: " + " · ".join(alt))
+            if not sonuc and not alt:
+                benzer = kategori_adlari(a.ad)
+                print("bu adda dosyalı kategori yok; " + ("bu önekle başlayanlar (dosya / alt kategori):" if benzer else
+                      "yerin ilk kelimesini ya da İngilizce adını dene"))
+                for ad, dosya, alt in benzer:
+                    print(f"  {ad}  ({dosya} / {alt})")
         elif a.komut == "bilgi":
             b = bilgi(a.dosya)
             print(_satir(b))

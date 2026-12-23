@@ -34,6 +34,10 @@
 
 ## 2. Hesap sahibinin kararları (hakemlerden önce gelir; en yenisi üstte)
 
+- **23.12 İzlenme:** "Şu anki videolar pek izlenme almıyor, nadiren 1-2 tanesi izlenebiliyor; sistemi geliştir, gerekirse komple
+  değiştir." §5 (iki şart, 8 aday, kör okuyucu puanı) ve §7 (tutan iskelet) bölümlerin gerçek izlenmesiyle yeniden yazıldı;
+  kaynaklı ve puanlı konu listesi KONU_HAVUZU §A0. **İlk mesajın KONU maddesindeki "3 aday", "A-E puan tablosu" ve "eşik 8/10, B=2"
+  artık geçersizdir; §5 geçerlidir.** Aynı gün `en` üretimi durduruldu.
 - **13.11 Müzik sırası (tr ve en):** "Hepsini kullanarak video üret artık; eski klasik müziğe diğerlerinden daha çok
   öncelik verebilirsin", iki kanal için. Kanalın bölümleri sırayla: önceki bölüm `klasik` değilse bu bölüm `klasik`;
   klasikse konuya göre öteki altı parçadan biri (§6). Klasik bölümlerin yarısında çalar; `check` sırayı denetler.
@@ -93,8 +97,8 @@
   (arka plan 3 aday, 2-3 kanıt, karakter önerisi, lisanslar, temas sayfası). Yapımcı bu işleri kendi bağlamında yapmaz;
   yalnız özet dosyaları okur (`olgular.md`, `gorseller.md`).
 - **Araştırmacı bütçesi (31.10; araştırmacılar oturum maliyetinin ~%40'ı, $5-8):** en çok **2 iş parçacığı** (olgu,
-  görsel); ayrı "konu tarama" oturumu açma, adayları §5 tablosuyla sen çıkar, araştırmacıya yalnız seçilen konu + 1 yedek
-  gitsin. Görsel avı en çok ~15 araç çağrısı: yalnız `tools/commons.py ara|bilgi|indir` (Commons sayfasını web_fetch ile
+  görsel); ayrı "konu tarama" oturumu açma, adayları §5 ile sen çıkar, araştırmacıya yalnız seçilen konu + 1 yedek
+  gitsin. Görsel avı en çok ~15 araç çağrısı: yalnız `tools/commons.py ara|kategori|bilgi|indir` (Commons sayfasını web_fetch ile
   açma, bağlamı şişirir); ilk uygun arka plan + 2 kanıt bulununca dur. Bulunamazsa kupür kararını yapımcı verir.
 - **İki bağımsız hakem alt ajanı** (taze bağlam, dosyaya dokunmaz): görsel sadakat (orijinallerle kare kare, ölçerek) ve
   takipçi + senaryo + olgu (kaynak URL'lerini açarak ≥ 5 olgu). İstemler: `docs/is_akislari/kisa_reel.js` içindeki
@@ -105,7 +109,9 @@
 **Turlar.**
 - Tur 1 iki hakemden **≥ 8 ve MUST yok** ise 2. tur YAPILMAZ: SHOULD'ları uygula, `check` + kendi kare kontrolünle doğrula.
 - MUST varsa düzelt, aynı hakem iş parçacığına 2. turu ver; hakem önceki MUST listesini satır satır kapatır.
-- **En fazla 3 tur.** Çıta geçilmediyse ya da son turdaki düzeltme yeniden puanlanmadıysa → `BEKLET`.
+- **En fazla 2 tur** (23.12; önce 3). Hakem puanıyla izlenme arasında ilişki yok (78 bölüm): cila turu para harcar, izlenme
+  getirmez. 3. tur yalnız olgu hatası, bozuk görüntü ya da şart kusuru (replikte özel ad, izsiz son kare; §5) kaldıysa yapılır. Çıta
+  geçilmediyse ya da son turdaki düzeltme yeniden puanlanmadıysa → `BEKLET`.
 - Hakemler çelişirse orijinaller ne yapıyorsa o yapılır. Hakemin önerdiği sayıyı kareye bakmadan uygulama.
 
 **BEKLET** (bölüm klasöründe `BEKLET` dosyası, içinde **tek satırlık neden**) şu durumlardan biri varsa yazılır: çocuk,
@@ -134,11 +140,13 @@ bakar): `tr` → `wojak-ozel/teslim/<id>/`, `en` → `wojak-en-ozel/teslim/<id>/
 1. **Ortam (~3 dk):** `bash tools/hazirla.sh <özel-depo-yolu>` (bağ, iki deponun varsayılan dalı + pull, pip, font,
    referans, kısa pytest özeti, müzik kontrolü). Çıktıdaki uyarıyı düzelt, sonra devam et. Elle kurulum gerekirse:
    `mkdir -p /home/user` bağdan ÖNCE; depolar ayrık HEAD'de açılır, dosya yazmadan varsayılan dala geç.
-2. **Konu (~4 dk):** `tr`'de önce gündem taraması (§5 sonundaki "Gündem", ~3 dk); uygun olay yoksa §5. Veri dosyalarını oku, havuzdan ve kendi bilginden 3 aday çıkar (en az 2'si 1. ya da 2. damardan),
-   puan tablosunu doldur, sert filtreyi ve yorum testini uygula; eşiği geçen en güçlü adayı seç.
+2. **Konu (~4 dk, videonun kaderi burada belli olur):** `tr`'de önce gündem taraması (§5 sonundaki "Gündem", ~3 dk); uygun olay
+   yoksa `python tools/izlenme_ozet.py <özel-depo>`, sonra §5 "Günün seçimi": KONU_HAVUZU §A0'ın en üstteki kullanılmamış 8 konusu
+   + varsa kendi adayların (kör okuyucu puanıyla). En yüksek puanlıyı al, sert filtreyi ve yorum testini uygula. §A0'daki replikler
+   taslaktır: olguyla çelişen yeri düzelt, iskeleti ve ilk cümlenin gücünü koru.
 3. **Araştırma (alt ajan, paralel ~8 dk):** olgu + görsel + karakter önerisi, §3 bütçesiyle. Sen bu arada karakter kitine bak.
 4. **Bölümü aç:** `python -m wojak new <id>` (en: `python -m wojak new en-<id> --kanal en`). Şablon: §8.
-5. **Görseller:** `python tools/commons.py ara|bilgi|indir ...` (`--help`); kendi Commons/429 betiğini YAZMA. Kanıtı ve arka
+5. **Görseller:** `python tools/commons.py ara|kategori|bilgi|indir ...` (`--help`); kendi Commons/429 betiğini YAZMA. Kanıtı ve arka
    planı §9'a göre hazırla (`episodes/<id>/gorsel.py`).
 6. **Karakterler:** §10. Her PNG'yi tam boyda aç, `yon` ile kaydet, ters köşe varyantını hazırla.
 7. **Döngü:** `python -m wojak check episodes/<id>` (hiç `[stil]` uyarısı yok; çıktıyı `grep -v "^ "` ile süzme, `[stil]`
@@ -157,98 +165,113 @@ Süre bütçesi: ortam 3 · konu 4 · araştırma 8 (paralel) · karakter 5 · y
 Kabuk komutlarını toplu çalıştır (tek betikte birden çok adım); tek tek kare yerine tek birleşik sayfaya bak
 (`serit.jpg`, `bakis.jpg`, 360-390 px temas sayfası). Büyük görseli tam çözünürlükte bağlama alma.
 
-## 5. Konu seçimi (1.11'de yeniden yazıldı; en büyük kaldıraç budur)
+## 5. Konu seçimi (23.12'de bölümlerin gerçek izlenmesiyle yeniden yazıldı; en büyük kaldıraç budur)
 
-**Veri ne diyor.** Videoyu milyonlara taşıyan konu oldu, cila değil.
-- **Altın dönem (Ara 2023 – Şub 2024, Instagram, aynı 14 sn format):** Türkiye'de geçen gizem/efsane: 12 reelin 10'u 10M+
-  (Issız Cuma mezarlığı 22M, 129 nolu apartman 20M, Havran mağarası 20M, Tarsus kazısı 18M, Kapalak kızı 18M). Türkiye
-  facia/suç: Sakarya kezzap 28M, Kırkağaç 11M. Kader ironisi: depremden 2 saat önce eşini kovan adam 27,5M. Ortak şablon:
-  **gösterilebilir bir yer + açıklanamayan ya da dehşet verici bir şey + tek cümlelik dönüş.** Bu yerlerin çoğunu izleyici
-  ilk kez duyuyordu: ünlülük gerekmedi.
-- **Otomatik dönem (Eki 2026):** Instagram'da en iyisi `talidomit-turkiye` 590K (facia), sonra `kanuni-gizlenen-olum` 358K
-  (sır ve ölüm), `hezarfen` 331K, `kasikci` 288K; tarih anekdotları (Goeben, Pera, Karaköy, Schliemann, Piri Reis, Hope)
-  18-90K. Otomatik sistem neredeyse yalnız tarih bilgisi ve anekdot üretti; altın dönemin dehşet/gizem damarını hiç denemedi.
-- **`sultanahmet-alti-minare` (31.10):** herkesin bildiği espri efsanesi (altın/altı) oynandı; izleyicinin bildiği daha güçlü
-  anlatı (Mekke'ye yedinci minare) videoda yoktu, yorumlar "aslında..." diye düzeltti. Bilinen dönüş sürpriz değildir.
+**İlk komut:** `python tools/izlenme_ozet.py <özel-depo>` (tek ekran: medyan, tutanlar, tutmayanlar, son 7 bölüm). Oradaki
+`kat` = bölümün ilk 48 saati ÷ komşu bölümlerin medyanı. Ham izlenmeye değil `kat`'a bak. Aşağıdaki liste eskirse araç geçerlidir.
 
-YouTube'da da aynı hafta, aynı ekiple çıkan bölümler arasında fark 5-10 kat:
+**Veri ne diyor.** 2B bölümlerin 48 saat medyanı 7 bin; 73 bölümden 8'i bütün izlenmenin yarısını getirdi. Fark konu ve hikâyede.
+İzlenmeyle **ilişkisi çıkmayanlar:** yapımcının kendi konusuna verdiği puan (50 bölümün hepsi 8-10 almıştı; ilişki 0,01),
+hakemlerin kalite puanı, müzik, haftanın günü, aynı gün başka video çıkması, videonun süresi. Bunlarla uğraşma.
 
-| Bölüm | YouTube, 3-4. gün | Instagram (31.10) | Damar |
-|---|--:|--:|---|
-| `kasikci-elmasi` | ~110K | 288K | Türkiye efsanesi + sıradan insan + hazine |
-| `midas-mezari-altin` | ~85K | 250K | herkesin bildiği efsane kral + Zonguldaklı madenciler |
-| `hezarfen-galata-ucusu` | ~51K | 331K | Türkiye efsanesi + imkânsız iş + padişah |
-| `kanuni-gizlenen-olum` | ~46K | 358K | padişahın sırrı, dramatik ironi |
-| `karun-hazinesi-bros` | ~48K | 204K | ünlü hazine + hırsızlık |
-| `yerebatan-bodrum-balik`, `tahran-1985-ertugrul` | ~33K | 122K, ~170K | şehir tuhaflığı; Türk kahramanlığı |
-| `orban-topu-bizans`, `gobeklitepe-mezar-tasi` | ~22K, ~28K | 128K, 99K | yabancı usta; arkeoloji |
-| `goeben-fes-1914`, `pera-palas-anahtar-1979`, `karakoy-tunel-1874` | ~13K | 90K, 76K, 54K | yabancı gemi; yabancı yazar + medyum; ulaşım "ilk"i |
-| `schliemann-sal-1873`, `ankara-elci-vagonlari`, `piri-reis-haritasi-1929` | 3-6K (1-2. gün) | 33K, 70K, 46K | yabancı arkeolog; diplomasi; arşivde bulunan belge |
+| Tuttu (`kat`) | Tutmadı (`kat`) |
+|---|---|
+| Mardin medresesinin duvarındaki kan izi **23** (376K) · Kanlıdivane aslan çukuru 6,7 · Sarıkız: iftirayla zirveye bırakılan kız 6,4 · Ölüdeniz: oğluna inanmayan kaptan 6,0 · Alanya: idam mahkûmuna üç taş 5,8 (248K) · Sultanahmet'in altı minaresi 4,9 · Cehennem çukuru 4,1 · kapıyı cellat sanıp açmayan şehzade 4,1 · evin sekisinin altından 62 ölü 3,8 | Silifke'de boğulan imparator 0,2 · Cendere'nin sütunu 0,2 · Sokullu'nun duası 0,2 · Hope elması 0,4 · Hannibal 0,5 · Schliemann 0,5 · Gevher Nesibe 0,5 · Hacivat ile Karagöz 0,5 · Nika isyanı 0,6 · Sardes'in askeri 0,6 · Celsus 0,6 · denizaltı, uçak ve gar faciaları 0,6-0,7 |
 
-Ayrıntı: `docs/INSTAGRAM_ANALIZ.md` §5-§6; altın dönem senaryoları `STIL.md` §14.
+**Kör sınama (23.12).** İzlenmeyi bilmeyen üç ayrı okuyucu 61 bölümü puanladı. Aşağıdaki iki şartı geçen ve kör puanı 13/20 ve
+üstü olan 12 bölümün medyanı **2,9 kat**: 7'si 2 katı geçti, 0,8'in altında kalan yok. Öteki bölümlerin medyanı 0,9. Tek
+okuyucuyla da sonuç aynı çıkıyor. Aday sayısı da önemli: rastgele seçilen bölüm %26, 3 adayın en yüksek puanlısı %41, **8 adayın en
+yüksek puanlısı %55** ihtimalle 2 katı geçiyor; tutmama ihtimali %31'den %7'ye iniyor. Bu yüzden konu 8 adaydan ve kör puanla seçilir.
 
-**Damarlar (öncelik sırasıyla; 3 adayın en az 2'si 1. ya da 2. damardan):**
-1. **Türkiye'de gösterilebilir bir yerde geçen ürkütücü gizem, efsane ya da tuhaf olay** (köy, mezarlık, mağara, türbe, kale,
-   zindan, sarnıç, apartman, define kazısı, terk edilmiş yapı): açıklanamayan bir şey + tek cümlelik dehşet ya da mucize
-   dönüşü. Haftada en az 4. Efsane metinde "anlatılana göre" diye anılır; video olayı içeriden oynar (altın dönemde de böyle).
-2. **Türkiye tarihî facia, suç, tuhaf ölüm ya da kader ironisi** (sert filtreden geçen: ilgili herkes en az 10 yıl önce ölmüş
-   ya da kimliksiz, çocuk merkezde değil, dava kapanmış): kurban insan olarak anlatılır; fail ayrıntısı, grafik görüntü ve alay
-   yok; hassas kelime ekranda sansürlü (STIL). Haftada 1-2.
-3. **Ünlü efsane, hazine ya da anekdot** (Kaşıkçı, Hezarfen tipi): yalnız izleyicinin bilmediği, belgeli bir dönüşle.
-   Haftada en çok 1-2.
+**İki şart (biri "hayır"sa aday düşer):**
+1. **Replikte özel ad yok.** Kişi, hanedan, halk, kurum ve yer adı replikte geçmez; yerin adı yalnız başlıkta ve açıklamada.
+   "Padişahım", "usta", "kaptan", "oğlum" serbest. Ad gerektiren konu bu şarttan geçmez.
+2. **Bugünkü iz.** Hikâyenin yeri ya da nesnesinin **kendisi** bugün Türkiye'de duruyor, gidip görülebiliyor ve serbest fotoğrafı
+   var; izleyici "gidip gördüm" ya da "bizim oralarda" yazabiliyor.
 
-Yabancı konu en çok 4'te 1; ancak olay Türkiye'de geçiyorsa (`ayasofya-viking-yazisi` 71K) ya da dünyaca bilinen bir çapası
-varsa. **Zayıf (seçme):** yabancı askerî ya da diplomatik olay, ulaşım ve şehir "ilk"leri, arşivde bulunan belge, yabancı
-yazar/arkeolog/medyum anekdotu, müze nesnesinin teknik ayrıntısı, kelime oyunu ya da espri efsanesi, tek başına efsane
-düzeltmesi ("aslında öyle değilmiş" tek dönüşse zayıftır).
+**Puanı yükselten şeyler (eleme değil, yazarken hedef):**
+- **İlk cümle:** tek başına en güçlü ölçüt. Sıradan biri, somut bir tehlike, yasak ya da imkânsızlık (aşağıda örnekler).
+- **Açıklık:** hikâyeyi hiç duymamış biri ne olduğunu yalnız repliklerden anlar. Dışarıdan bilgi gerekiyorsa eksik adımı repliğe koy.
+- **Tehlikede sıradan insan** (kız, çırak, çoban, mahkûm, kaptanın oğlu, köylü) ya da **ürkütücü iz** (duvardan çıkmayan kan,
+  dibi Cehennem denen çukur, evin altındaki ölüler).
+- **Tek nesne:** gözle görülen tek şey (leke, taş, çukur, fener, su, anahtar) başta ekilir, sonda anlam değiştirir.
+- **Geri alınamayan yanılgı ya da haksızlık:** inanmamak, iftira, kuralı çiğnemek.
+- "Tek cümlede irkiltiyor mu?" sorusu yazarken yararlı ama **eleme sorusu değil:** okuyucular bu soruda anlaşamadı ve 6 katı geçen
+  iki bölümü eledi.
 
-**Puan tablosu** (her aday için 0-2; üç adayın tablosu RAPOR'a girer):
+**Günün seçimi (~4 dk):**
+1. `docs/KONU_HAVUZU.md` **§A0**'ı oku: kaynağı bulunmuş, replikleri yazılmış, kör puanı verilmiş konular, en yüksek puan üstte.
+   En üstteki kullanılmamış 8 konu bugünün adaylarıdır. Yapılmış mı diye `teslim/` klasöründe grep'le.
+2. Kendi adayın varsa (tutan bir bölümün kardeşi, mevsim, yıldönümü) repliklerini yaz ve kör okuyucuya puanlat.
+3. İki şartı geçenlerin **en yüksek puanlısını** seç. Aradaki fark 1 puan ve altıysa önce tutan bölümün kardeşi, sonra son 3
+   bölümden farklı olan. Kendi beğenin puanı değiştirmez.
+4. 13'ü geçen aday yoksa okuyucunun "sorun" notuna göre replikleri yeniden yaz ya da yeni aday bul; sınırı düşürme.
+5. §A0'da kullanılmamış konu 10'un altına indiyse o gün 3 yeni aday daha yaz, puanlat ve listeye ekle.
 
-| Ölçüt | 2 | 1 | 0 |
-|---|---|---|---|
-| A. Türkiye'de gösterilebilir yer | olay Türkiye'de belli bir yerde geçiyor ve yerin serbest fotoğrafı var (ünlü olması gerekmez) | Türkiye bağı var ama yer zayıf ya da gösterilemiyor | Türkiye'de geçmiyor |
-| B. Dönüş (8 kelime testi) | tüyler ürperten, dehşet, mucize ya da kader ironisi tek cümlede **ve izleyicilerin çoğu bilmiyor** | şaşırtıcı ama hafif: ilginç bilgi, espri, kelime oyunu | herkesin bildiği dönüş (altın/altı minare, Kız Kulesi'ndeki yılan, Truva atı) ya da "aslında şöyleymiş" düzeltmesi |
-| C. Kahraman | sıradan insan, anonim kurban, efsane kişi, mekân | ünlü tarihî kişi | yabancı görevli, akademisyen, diplomat |
-| D. İlk replik | olayın içinden; bağlamsız anlaşılır; somut tehlike, ölüm, gizem ya da imkânsızlık | biri eksik | soyut, bürokratik, bilinmeyen özel ad ya da "bunu" |
-| E. Görsel | Türkiye'de gerçek mekân fotoğrafı + serbest güçlü son kare | biri zayıf | yalnız kupürle kurtarılıyor |
+**Kör okuyucu (alt ajan, ~1 dk, araştırmadan önce).** Adaylarını şu biçimde ver: kod, başlık, replikler, hikâyenin iki cümlelik özeti,
+son karedeki fotoğraf. Hangisini istediğini, eski puanları ve bu bölümü anlatma. İstem (sınamada kullanılan metin):
+> Read no files. You are an independent rater of story drafts for 14-second Turkish vertical videos (dialogue between two ordinary
+> characters, ending on one real photo). For each draft give 1 or 0. ad: the lines contain NO proper name (person, dynasty, nation,
+> institution, place). iz: that object or place still stands in Turkey today and a visitor can go and see it. Then give 1-10.
+> cekim: how likely an ordinary Turkish viewer is to watch to the end, replay it and send it to a friend. ilk: how strongly the FIRST
+> line alone stops someone from scrolling away. Also acik (1 or 0): a viewer who has never heard the legend understands what happened
+> from the lines alone. sorun: the weakest point in one short Turkish sentence.
+> Scale anchors. "Bu taşı denize atarsam idamdan kurtulacak mıyım? / Üç taşın var, olmazsa uçurumdan atılırsın / Bir şey olmaz,
+> deniz hemen aşağıda / Bekle, taş neden denize ulaşmıyor?" = cekim 8, ilk 8. "Tunç yılanlara dokunan olursa şehri yılan basar / Bir
+> şey olmaz, tunç kendiliğinden kırılmaz / Bir padişah yılanın çenesini kırınca yılanlar çıkmış / Bekle, kimse yokken üç baş nasıl
+> düştü?" = cekim 5, ilk 5. "Bu köprü bin yıl durur, dört sütunuyla birlikte / Dördüncüsü Geta'nınmış, ağabeyi onu hiç sevmez / Bir şey
+> olmaz, kardeş kardeşe kıymaz / Bekle, Geta'nın sütunu nereye gitti?" = cekim 4, ilk 3. Most drafts belong between 4 and 7.
 
-**Eşik:** toplam **≥ 8/10 ve B = 2**. Geçen aday yoksa yeni aday bul; eşiğin altında üretim yapma.
-**`en` kanalı:** aynı tablo; A = dünyaca bilinen çapa (Titanic, Napoleon, Hitler, NASA), Türkiye şartı yok, E'de "gerçek
-mekân" yeter. EN verisi henüz ayırt etmiyor (31.10'da bütün videolar 1-2K); tablo yine doldurulur. B kuralı aynen geçerli.
+Puan = `cekim` + `ilk` (20 üzerinden). `acik` = 0 ise eksik adımı repliğe koyup yeniden puanlat. Sonucu RAPOR'a yaz.
+
+**Damarlar:**
+1. **Türkiye'de belli bir yerin insan efsanesi ya da ürkütücü izi.** Haftada en az 4. En çok izlenen beş 2B bölümün beşi de böyle.
+2. **Sıradan birinin gündelik işte dev ya da ürkütücü bir şey bulması** (tarlaya verdiği su kayboluyor → yeraltı şehri; evin
+   tabanından ölüler çıkıyor). Haftada en çok 2.
+3. **Yakın geçmişten, yeri belli, tuhaf gerçek olay ya da söylenti** (cinli hamam söylentisi 2,3 kat, kameraya yansıyan aslan 5,6);
+   sert filtreden geçer, kimsenin adı yok. Haftada en çok 1. Savaş, kaza, isyan ve suikast faciaları bu kanalda 0,2-0,7'de kaldı.
+
+**Seçme (veriyle zayıf):** padişah/paşa/komutan/imparator hikâyesi, savaş ve ordu, diplomasi, arkeolog ve kazı bilgisi, yapı
+tekniği ya da kayıp parça, belge ve harita, müze nesnesi, yabancı ünlü, ulaşım "ilk"i, tılsım ve kâhin, kelime oyunu, yalnız
+"aslında öyle değilmiş" düzeltmesi, herkesin bildiği masalın aynısı.
+
+**Kardeş kuralı:** `kat`'ı 3 ve üstü olan bir bölümün **kardeşi** (aynı duygu, aynı tür nesne, başka yer) en güvenli seçimdir;
+hangi bölümün kardeşi olduğunu RAPOR'a yaz. Aynı alt tür (iki leke, iki çukur) art arda gelmez, araya en az 3 bölüm girer.
+
+**`en` kanalı (23.12'den beri kapalı).** Açılırsa aynı yöntem; Türkiye şartı yerine dünyaca bilinen çapa.
 
 **Yorum testi (seçmeden önce):** konuyu bilen bir izleyicinin yazacağı ilk yorumu yaz ("Aslında..."). O yorum videodan daha
-ilginçse ya onu dönüş yap ya da konuyu bırak. Aynı olayın birden çok anlatısı varsa daha yaygın ve belgeli olanı oyna; espri
-ya da halk etimolojisi efsanesini tek doğru gibi oynama. Bu yorumu ve cevabını RAPOR'a yaz.
+ilginçse ya onu dönüş yap ya da konuyu bırak. Aynı olayın birden çok anlatısı varsa daha yaygın ve belgeli olanı oyna.
+**Taraf sorusu:** sabit yorumun son sorusu iki tarafı olan bir soru olsun ("Sen üç taşı atar mıydın?", "Kaptan haklı mıydı?");
+bilgi sorusu değil. Bunları RAPOR'a yaz.
 
-**Damar dengesi:** RAPOR'a son 7 teslimin damarını (1, 2, 3) yaz. 1. damar art arda gelebilir; yalnız aynı alt tür (iki
-mezarlık, iki mağara) art arda gelmez.
+**Damar dengesi:** RAPOR'a son 7 teslimin damarını (1, 2, 3) ve `kat`'ını yaz.
 
 **Sert filtre (aday araştırmaya gitmeden elenir):** son 10 yılda ölmüş ya da yaşayan özel kişi, çocuk, süren dava, güncel
 olay (güncel olay yalnız aşağıdaki "Gündem" yolundan girer). Bunlar BEKLET demektir: 30.10'da `uluburun-kulakli-biskuvi` süngerci Ocak 2026'da öldüğü için $20 harcayıp yayına
 çıkamadı. Bunu konu adımında araştırmacıya ilk soru olarak sor.
 
-**İlk replik = kapak.** Instagram ızgarasında ve Shorts akışında görülen ilk kare budur; kaydırıp geçme orada olur.
+**İlk replik = kapak.** Shorts akışında ve Instagram ızgarasında görülen ilk kare budur; kaydırıp geçme orada olur.
+- **Tutanlar:** "Amca, duvardaki bu lekeler neden hiç çıkmıyor?" · "Mahkûmu çukura atın, aslanlar aç bekliyor" · "Köy seni
+  konuşuyor kızım, seni bu dağda bırakıyorum" · "Baba, gemi parçalanacak, şu koya sığınalım" · "Bu taşı denize atarsam
+  idamdan kurtulacak mıyım?" · "Kapıyı açmam, beni boğmaya geldiniz". Hepsinde ilk cümlede bir insan ve bir tehlike var.
 - Altın dönem (10M+): "İmam bey bu mezarlar ayrı değil miydi, nasıl birleşti?" · "Gece yarısı oldu, hadi ayin yapalım" ·
-  "Olamaz, otobüs kaza yaptı" · "Annemin otopsi sonuçları çıktı mı?" (`STIL.md` §14).
-- İyi: "Çöplükte cam gibi bir taş buldum, alır mısın?" · "Usta, bu tepenin altında kim yatıyor?" · "Padişahım, Galata
-  Kulesi'nden Üsküdar'a uçtum" · "Paşam, kale düştü, müjdeyi padişaha ben vereyim".
-- Kötü: "Evet efendi, deneme seferleri başladı" · "Şliman Bey Truva'da Priamos'un hazinesini bulmuş" · "Bunu Washington'a
-  taahhütlü, bir milyon dolar sigortalı".
-- Kural: sıradan biri karşısındakine somut, değerli ya da tehlikeli bir şey söyler. İzleyicinin bilmediği özel ad, kurum
-  adı ya da belirsiz zamir yok. Ünlü çapa (padişah, Galata Kulesi, Midas) serbest.
+  "Olamaz, otobüs kaza yaptı" (`STIL.md` §14).
+- **Tutmayanlar:** "Bu köprü bin yıl durur, dört sütunuyla birlikte" · "Kuşatma var ama miğferim yuvarlandı, inip alayım" ·
+  "Evet efendi, deneme seferleri başladı" · "Şliman Bey Truva'da Priamos'un hazinesini bulmuş".
+- Kural: sıradan biri karşısındakine somut, değerli ya da tehlikeli bir şey söyler. Özel ad, kurum adı, belirsiz zamir yok.
 
-**YouTube başlığı:** en çok 60 karakter (`kasikci-elmasi` 54, `midas-mezari-altin` 57, `ayasofya-viking-yazisi` 43;
-zayıflar 69-88); yerin adını ya da ünlü çapayı içerir ("Çanakkale'de yer değiştiren mezarlar"; `piri-reis-haritasi-1929`
-başlığında "Piri Reis" yoktu); tek merak boşluğu.
+**YouTube başlığı:** en çok 60 karakter; yerin adını içerir ("Mardin'deki medresenin duvarından çıkmayan kırmızı lekeler",
+"Alanya Kalesi'nde idam mahkûmuna üç taş verilirmiş"); tek merak boşluğu; kişi adı yok.
 
-**Veri dosyaları** (özel depo, konuyu seçmeden oku):
-- `istatistik.csv` (YouTube, günlük): **`izlenme_48s`** sütunuyla eşit yaşta karşılaştır; eski videonun toplamına bakma.
-- `instagram_istatistik.csv`: hesap sahibinin ekran görüntülerinden. Ana platform Instagram; izlenme orada 3-10 kat.
-- Aday kaynağı: önce `docs/KONU_HAVUZU.md` §A (1. damar), sonra §C (2. damar), §A+ yalnız bilinmeyen dönüşle
-  (doğrulanmamış fikirler; araştırmacı doğrular). Kendi bilgin de serbest: aynı şablon, Türkiye'de gösterilebilir yer.
+**Veri dosyaları** (özel depo):
+- `istatistik.csv` (YouTube, günlük): yukarıdaki araç okur; elle baştan okuma.
+- Aday kaynağı: önce `docs/KONU_HAVUZU.md` **§A0** (kaynakları ve kör puanı içinde; araştırmacı yalnız kalan olguları ve görseli
+  tamamlar), sonra §A. §A ve ötesi doğrulanmamış fikirdir. Kendi bilgin de serbest: aynı iki şart, aynı kör puan.
 
 - **Tekrar yok:** kanalda yapılmış konu seçilmez. `data/videos.csv`, `data/instagram_reels.csv`, `data/olay_metinleri.md`,
-  `episodes/`, `KONU_HAVUZU.md` ve özel deponun `teslim/` klasöründe grep'le. Aynı alt tür art arda gelmez (damar dengesi).
+  `episodes/`, `KONU_HAVUZU.md` ve özel deponun `teslim/` klasöründe grep'le (`3d-*` klasörleri de kanalın videosudur).
+  Aynı alt tür art arda gelmez.
 
 **Gündem (1.11, yalnız `tr`; hesap sahibi onayladı).** Konu adayından önce gündeme bak (~3 dk):
 `python tools/gundem.py --saat 72 --ilk 15`, sonra `out/gundem/<tarih>.md`. Bugünün videosu ancak şunların hepsi varsa
@@ -259,7 +282,7 @@ gündem olur:
 - tek yüzü olan bir insan hikâyesi ve resmî açıklama var (kayıp, ölüm, suçta valilik, emniyet ya da savcılık);
 - son 7 günde en çok 1 gündem teslimi var (haftada en çok 2).
 
-Yoksa normal konuya geç; çoğu gün böyle olur. Gündem adaylarına §5 puan tablosu uygulanmaz: RAPOR'a en iyi 3 gündem adayını
+Yoksa normal konuya geç; çoğu gün böyle olur. Gündem adaylarına kör puan uygulanmaz: RAPOR'a en iyi 3 gündem adayını
 GUNDEM.md §2 sorularıyla (evet/hayır, kaynak sayısı, dalga tarihi) yaz.
 
 Gündem bölümü: id `gundem-<kısa-ad>` (`.gitignore` herkese açık depoya sokmaz), `gundem: true`, `kesin_hukum`,
@@ -304,6 +327,8 @@ Hepsi aynı ailedendir (kamışlı um-pa-pa, eski plak sesi); render seviyeyi ke
 | `destansi` | destansı | Yemin | kurtarma, direniş, cesaret, zafer |
 | `masal` | masalsı, efsane | Bir Varmış | efsane, kehanet, tılsım, halk hikâyesi |
 
+- Sistem isteminde kalmış "her short'ta `music: kanal`" ve "klasik ses yasak" satırları geçersizdir (22.12'de sırayı bozdu); bu
+  tablo ve sıra geçerlidir.
 - Hava konuyla çelişmez. Ölümün ya da acının olduğu olay `ironik` ya da `merak` olmaz; kahramanlık acı sonla bitiyorsa
   `destansi` değil `kanal`. Emin değilsen `kanal`. Konu birden çok parçaya uyuyorsa kanalda son kullanılmayanı seç:
   altısı da dönsün.
@@ -321,14 +346,41 @@ Hepsi aynı ailedendir (kamışlı um-pa-pa, eski plak sesi); render seviyeyi ke
 
 ## 7. Senaryo, başlık, hikâye metni
 
-**İskeletler** (ikisi de onaylı):
+**Tutan iskelet (23.12, önce bunu dene):** en çok izlenen bölümlerin hepsi şöyle:
+1. *Tehlike ya da yasak:* sıradan biri sorar ya da yalvarır ("Bu taşı denize atarsam idamdan kurtulacak mıyım?").
+2. *Kural ya da haksızlık:* öteki soğuk bir gerçek söyler ("Üç taşın var, olmazsa uçurumdan atılırsın").
+3. *Yanılgı:* biri kendinden emin yanlış karar verir ("Bir şey olmaz, deniz hemen aşağıda" · "Sus, yalan söylüyorsun").
+4. *(isterse kart: "Bir süre sonra")*
+5. *Bedel:* aynı kişi, değişmiş yüz, **pişmanlık ya da dehşet**: "Bekle, su çarşaf gibi, oğlumu neden attım?" · "Bekle, taş neden
+   denize ulaşmıyor?" · "Bekle, su döktükçe lekeler neden kızarıyor?". Bu cümle tek başına, öncesi duyulmadan da irkiltir.
+6. *İz:* son karede o şeyin bugünkü gerçek fotoğrafı.
+
+Bilgi soran son cümle zayıftır ("Bekle, Geta'nın sütunu nereye gitti?"): kimsenin canı yanmıyor. Her replikten kişi, hanedan ve
+yer adını sil; cümle yine çalışıyorsa doğru yazılmıştır (§5).
+
+**En çok izlenenlerin tamamı (kalıp olarak oku, cümleyi kopyalama):**
+- *23 kat:* "Amca, duvardaki bu lekeler neden hiç çıkmıyor?" / "Silme oğlum, burada öldürülen sultanın kanıymış derler" / "Bir şey
+  olmaz, su döküp silerim" / [Birkaç dakika sonra] / "Bekle, su döktükçe lekeler neden kızarıyor?" / leke fotoğrafı
+- *6,7 kat:* "Mahkûmu çukura atın, aslanlar aç bekliyor" / "Ne olur atmayın, dünyada kimsem yok" / "Bu çukurdan kimse sağ
+  çıkmadı" / "Bekle, kayadan bize bakan bu aile kim?" / çukur ve kabartma
+- *6,4 kat:* "Köy seni konuşuyor kızım, seni bu dağda bırakıyorum" / "İftira bunlar baba, benim tek işim kazlarım" / [Yıllar
+  sonra] / "Buyur baba, abdest suyunu getirdim" / "Dağın tepesinde deniz suyunu nereden buldun?" / zirve
+- *6,0 kat:* "Baba, gemi parçalanacak, şu koya sığınalım" / "Sus, sevgilini görmek için yalan söylüyorsun" / "Yemin ederim, orası
+  havuz gibi sakin" / [Bir süre sonra] / "Bekle, su çarşaf gibi, oğlumu neden attım?" / koy
+- *5,8 kat:* "Bu taşı denize atarsam idamdan kurtulacak mıyım?" / "Üç taşın var, olmazsa uçurumdan atılırsın" / "Bir şey olmaz,
+  deniz hemen aşağıda" / "Bekle, taş neden denize ulaşmıyor?" / kale ve uçurum
+
+**Döngü (denenecek):** iyi bölümler iki kez izleniyor (ortalama izleme %120-140). Son fotoğraftan sonra ilk replik yeniden
+okununca anlamı değişsin ya da ağırlaşsın.
+
+**Öteki iskeletler** (onaylı):
 - *C2fa (dramatik ironi):* A masum/ironik niyet → B uyarır → A geçiştirir ("Bir şey olmaz, ...") → kart → aynı kutuda yüz
   değişir, fark eder → 2 kanıt.
 - *A-B-A-B soru-cevap:* son replik bir soru, cevabı son kanıt.
 
 **İşe yarayanlar:**
 - İlk replik olay anında kancadır ve bağlamı söyler (uçak, kaçırma, mezar...): "Sit down, this is a hijacking". İyi ve
-  kötü ilk replik örnekleri §5'te; ilk replik kapaktır, puan tablosunun D'si.
+  kötü ilk replik örnekleri §5'te; ilk replik kapaktır, kör puanın yarısıdır.
 - Kelime tohumu: S2'deki sıradan kelime son karede karşılığını bulur ("üç tahta kaşık" → Kaşıkçı; "dokundu" → "Dokundu,
   95 yıl önce"). Görsel tohum da olur (B'nin başındaki fes).
 - Ters köşe repliği nesneyi değil **imkânsızlığı** sorar ("Bekle, anahtarın yerini nereden bildi?"); resmin zaten
@@ -402,6 +454,9 @@ açıklamaya "Son kare canlandırmadır; söz <yayın>, <tarih>" / en: "The fina
 `<id>_djvu.txt`) → LOC. Openverse güvenilmez (zaman aşımı); Chronicling America/loc.gov bu ortamdan 403 verebilir.
 Commons'ta küçük resmi yalnız standart genişlikte iste (temas sayfası 330/500; kullanılacak görsel 960/1280/1920);
 `thumbnail_unscaled` dönen yol 429'da kalır. `commons.py` bunu ve geri çekilmeyi zaten yapar.
+**"Sonuç yok" fotoğraf yok demek değildir (23.12).** Arama motoru yoğunken Commons boş yanıt veriyordu, araç bunu "yok" sanıyordu;
+artık "meşgul" diye söylüyor. O zaman ya da sonuç çıkmayınca: `commons.py kategori "<yer adı>"` (dosyaları, alt kategorileri ve
+benzer kategori adlarını listeler). Arama bütün kelimeleri ister: 1-2 kelime yaz, Türkçe ve İngilizce adı ayrı ayrı dene.
 
 **Arka plan.** Olayın gerçek yeri, tanınır açıdan, gün ışığı, renkli; yoksa aynı türden yer (dönem gemisi, eski film
 fotoğrafı "<yer> (1993)"). Modern öğe yok: tabela, şerit, araba, korkuluk, kablo, turist, çöp kutusu; tek konuşmacılı
@@ -483,6 +538,8 @@ Olayın kendi nesnesi yoksa benzer dönem nesnesi olduğunu metinde ve `ek_madde
 ## 12. Teslim öncesi kontrol listesi
 
 **Yapı:** `check` uyarısız · 13,5-14,0 sn, 0,5 ızgarası · tek kart, ileri zaman · kanıt sonda, sonrasında hiçbir şey yok.
+**Konu ve hikâye (23.12):** §5'in iki şartı "evet", kör puan ≥ 13/20 · replikte özel ad yok · hikâyeyi bilmeyen biri repliklerden anlıyor · son replik pişmanlık ya da dehşet, bilgi sorusu değil ·
+son kare izin bugünkü fotoğrafı · sabit yorumun son sorusu iki taraflı.
 **Replik:** iki kişi, aynı yer ve an, A solda B sağda · ilk replik kanca · son diyalog ters köşe (aynı kutu, yüz varyantı)
 · nokta/üç nokta yok, yetim kelime yok · hiçbir replik olguyla çelişmiyor, gerçek kişiye uydurma söz yok.
 **Karakter:** düz hazır wojak, filigransız · duyguya uygun yüz, kötü yüz yalnız kötüde · `yon` kayıtlı, `bakis.jpg` temiz ·
@@ -501,8 +558,9 @@ sansürden sonra okundu · `ek_maddeler`'de canlandırma notu, ilk yorum öneris
 
 - Paket (`python -m wojak teslim`): `<id>.mp4`, `kapak.jpg`, `paylasim.md`, `metinler/`; özel depoya bunlar + `RAPOR.md`
   (+ gerekiyorsa `BEKLET`). `teslim` klasörü yeniden kurar: RAPOR'u teslimden SONRA yaz ya da kopyala.
-- **RAPOR.md** (kısa, ~60-90 satır): BEKLET durumu ve gerekçesi · konu ve "Ne?!" cümlesi · **§5 puan tablosu (3 aday,
-  damar, A-E puanları ve toplam)** · yorum testi ve cevabı · son 7 teslimin damarı · sahne listesi ·
+- **RAPOR.md** (kısa, ~60-90 satır): BEKLET durumu ve gerekçesi · konu ve "Ne?!" cümlesi · **§5 seçimi
+  (8 aday: iki şart, kör puan, seçilenin yeri; tek tablo)** · hangi tutan bölümün kardeşi · yorum testi ve taraf sorusu · son 7
+  teslimin damarı ve `kat`'ı · sahne listesi ·
   başlık seçenekleri · hakem turları (puan, MUST, uygulanan düzeltme; puanlar hakem raporundan değiştirilmeden) · bilinen
   kusurlar · lisans tablosu · adım süreleri (tek tablo) · alt ajan çağrıları · gündemse `## Gündem kontrol listesi`
   (§5 "Gündem").

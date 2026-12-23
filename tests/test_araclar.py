@@ -120,6 +120,36 @@ def test_commons_429_geri_cekilme(commons, monkeypatch):
     assert "@" not in commons.UA                  # kişisel tanımlayıcı yok (§3.10)
 
 
+def test_commons_mesgul_arama_bos_sonuc_sayilmaz(commons, monkeypatch):
+    """23.12: yoğunken HTTP 200 + "too-busy" hatası geliyor; bu "fotoğraf yok" değildir."""
+    bekleme = []
+    monkeypatch.setattr(commons, "_bekle", bekleme.append)
+    monkeypatch.setattr(commons, "ARALIK", 0)
+    mesgul = {"error": {"code": "cirrussearch-too-busy-error"}}
+    sayfa = {"query": {"pages": [{"title": "File:A.jpg", "index": 1, "imageinfo": [{"width": 10}]}]}}
+    monkeypatch.setattr(commons, "_oturum", _Oturum([_Yanit(200, js=mesgul), _Yanit(200, js=sayfa)]))
+    assert [x["ad"] for x in commons.ara("a")] == ["A.jpg"] and bekleme == [15.0]
+    monkeypatch.setattr(commons, "_oturum", _Oturum([_Yanit(200, js=mesgul)] * 4))
+    with pytest.raises(commons.CommonsHatasi, match="meşgul.*kategori"):
+        commons.ara("a")
+    o = _Oturum([_Yanit(200, js={"error": {"code": "badvalue"}})])
+    monkeypatch.setattr(commons, "_oturum", o)
+    with pytest.raises(commons.CommonsHatasi, match="badvalue"):
+        commons.ara("a")
+    monkeypatch.setattr(commons, "_oturum", _Oturum([_Yanit(200, js={"batchcomplete": True})]))
+    assert commons.ara("a") == []                 # gerçek boş sonuç hata değildir
+
+
+def test_commons_kategori(commons, monkeypatch):
+    monkeypatch.setattr(commons, "ARALIK", 0)
+    istek = []
+    monkeypatch.setattr(commons, "_api", lambda **k: istek.append(k) or {"query": {
+        "pages": [{"title": "File:B.jpg", "imageinfo": [{"width": 5}]}],
+        "categorymembers": [{"title": "Category:Streets in X"}]}})
+    assert commons.kategori("Kategori:X")[0]["ad"] == "B.jpg" and istek[0]["gcmtitle"] == "Category:X"
+    assert commons.alt_kategoriler("X") == ["Streets in X"]
+
+
 def test_commons_kucuk_resim_olmazsa_md5_yolu(commons, monkeypatch, tmp_path):
     import io
     buf = io.BytesIO()
