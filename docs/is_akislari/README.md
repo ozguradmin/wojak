@@ -1,11 +1,15 @@
 # İş akışı şablonları (araştırma → üretim → hakemler → düzeltme)
 
+> **Kısa reel biçimi 24.12.2026'da değişti:** tam ekran (`layout: full`), 4-6 kısa replik, sonda 3 gerçek fotoğraf, toplam 12,9 ya da
+> 13,9 sn. Güncel ölçü [`STIL.md` §T](../STIL.md), güncel akış [`KISA_REEL_EL_KITABI.md`](../KISA_REEL_EL_KITABI.md). Bu belgedeki kare düzen, replik uzunluğu ve
+> süre sayıları eski bölümleri anlatır; çelişirse o ikisi geçerlidir.
+
 Onaylı videoları üreten çok ajanlı akışların genelleştirilmiş, yeniden kullanılabilir hâli. Her yeni videoda istemler
 baştan yazılmaz; konuya özel bilgi `args` ile verilir. Adımların insan gözüyle anlatımı: [`../ADIM_ADIM.md`](../ADIM_ADIM.md).
 
 | Dosya | Ne üretir | Ajan sayısı (yaklaşık) |
 |---|---|---|
-| [`kisa_reel.js`](kisa_reel.js) | 14 sn reel: olgu + görsel avı → üretici → **2 hakem** (görsel sadakat, Türk takipçi + olgu) → düzeltme döngüsü | 3 + tur başına 3 (4 turda ~12) |
+| [`kisa_reel.js`](kisa_reel.js) | 14 sn reel: olgu + görsel avı → üretici → **2 hakem** (görsel sadakat, Türk takipçi + olgu) → düzeltme döngüsü (en çok 2 tur) | 3 + tur başına 3 (2 turda ~9) |
 | [`uzun_video.js`](uzun_video.js) | 8-10 dk YouTube: araştırma → senaryo v1 → 2 eleştirmen → v2 → karakter/varlık + motor → üretici → **4 hakem** (izlenme, karakter/animasyon, Türkçe/olgu, teknik) → düzeltme döngüsü | 9 + tur başına 5 (6 turda ~34) |
 
 ## Çalıştırma

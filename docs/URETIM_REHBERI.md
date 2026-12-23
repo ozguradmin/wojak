@@ -1,5 +1,9 @@
 # Üretim Rehberi — konudan paylaşıma
 
+> **Kısa reel biçimi 24.12.2026'da değişti:** tam ekran (`layout: full`), 4-6 kısa replik, sonda 3 gerçek fotoğraf, toplam 12,9 ya da
+> 13,9 sn. Güncel ölçü [`STIL.md` §T](STIL.md), güncel akış [`KISA_REEL_EL_KITABI.md`](KISA_REEL_EL_KITABI.md). Bu belgedeki kare düzen, replik uzunluğu ve
+> süre sayıları eski bölümleri anlatır; çelişirse o ikisi geçerlidir.
+
 Bir bölümün baştan sona üretimi. Yeni gelen biri önce [`ADIM_ADIM.md`](ADIM_ADIM.md)'yi okusun (kısa + uzun, sırayla). Gerçekleşen
 süre 8/10 kalitede **yaklaşık bir iş günü** (OGRENILENLER §6); eski "30-45 dakika" hedefi gerçekçi değildi.
 

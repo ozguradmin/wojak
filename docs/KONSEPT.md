@@ -1,5 +1,9 @@
 # Tarihsel Wojak — Konsept Kitabı
 
+> **Kısa reel biçimi 24.12.2026'da değişti:** tam ekran (`layout: full`), 4-6 kısa replik, sonda 3 gerçek fotoğraf, toplam 12,9 ya da
+> 13,9 sn. Güncel ölçü [`STIL.md` §T](STIL.md), güncel akış [`KISA_REEL_EL_KITABI.md`](KISA_REEL_EL_KITABI.md). Bu belgedeki kare düzen, replik uzunluğu ve
+> süre sayıları eski bölümleri anlatır; çelişirse o ikisi geçerlidir.
+
 > Gerçek yaşanmış karanlık, gizemli ya da yürek burkan bir olayı; olayın **gerçek mekânının
 > fotoğrafı** üzerine yerleştirilmiş, olaydaki kişiye benzeyen **wojak** karakterlerinin **tek
 > satırlık replikleriyle** 11-15 saniyede **sezdiren**, hikâyenin tamamını **sabit yoruma** bırakan
