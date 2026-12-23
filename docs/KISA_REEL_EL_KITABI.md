@@ -5,6 +5,9 @@
 > `kisa_reel.js` bağlamı) yerine geçer. Çelişki olursa sıra: hesap sahibinin yeni notu > `CLAUDE.md` sert kuralları >
 > bu dosya > öteki belgeler. Ölçülerin kaynağı yine `STIL.md`'dir; burada yalnız gereken özü var.
 > Hedef: bir reel **≤ 35 dk**, iki bağımsız hakemden **≥ 8/10 ve MUST yok**, bilinen kusur varsa RAPOR'da açıkça yazılı.
+>
+> **Üretim anahtarı (23.12.2026):** `tools/hazirla.sh` "ÜRETİM DURDURULDU" yazıp 3 koduyla çıkarsa hesap sahibi o kanalı
+> durdurmuştur. Hiçbir şey araştırma, üretme, commit etme; tek cümleyle bildir ve oturumu bitir. (`en` 23.12'den beri kapalı.)
 
 ---
 

@@ -57,6 +57,21 @@ for d in "$WOJAK" "$OZEL"; do
   fi
 done
 
+# 2b. Üretim anahtarı (hesap sahibi, 23.12.2026): kanalın özel deposunda URETIM_DURDUR dosyası varsa o kanalda üretim
+#     durdurulmuştur; dosya silinince yeniden başlar. Hata değildir: oturum burada, hiçbir iş yapmadan biter (çıkış 3).
+if [ -f "$OZEL/URETIM_DURDUR" ]; then
+  printf '\n%s\n' "ÜRETİM DURDURULDU: $(basename "$OZEL")"
+  sed 's/^/  /' "$OZEL/URETIM_DURDUR"
+  cat <<'DUR'
+
+  Bu bir hata değil, hesap sahibinin kararı. ŞİMDİ DUR ve oturumu bitir:
+    - araştırma yapma, dosya okuma, alt ajan / iş parçacığı açma, bölüm üretme;
+    - hiçbir depoya dosya yazma, commit ya da push yapma; bu anahtarı aşmayı ya da silmeyi deneme;
+    - son mesajın tek cümle olsun: "Üretim hesap sahibinin kararıyla durduruldu; bu oturumda iş yapılmadı."
+DUR
+  exit 3
+fi
+
 cd "$WOJAK" || { sert "cd $WOJAK"; exit 1; }
 
 # 3. Python paketleri (sessiz)
