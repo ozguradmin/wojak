@@ -139,7 +139,7 @@ of the background is not dark or empty; the object or place of the story is visi
 pointing at something that is neither shown nor named is a MUST). (2) Text and face are never under the Shorts buttons, title or outside the frame; at most two
 balanced rows. (3) Faces: flat ready-made wojak family, costume fits era and role, same head size, gaze INTO the frame (left character
 -> right, right character -> left; any face looking toward the frame edge is a MUST), and the last line's face visibly differs at phone
-size. (4) Evidence: three different real photos, the strongest first, the subject inside the crop and recognisable at 390 px, no modern
+size. (4) Evidence: three different real photos (two are fine when no third one shows the story's place or object), the strongest first, the subject inside the crop and recognisable at 390 px, no modern
 clutter that breaks the story. (5) Scenes static, hard cuts, no effect, no label, watermark on every frame, total not a whole second.
 Score 1-10: 10 = stops the thumb at first sight and shows no flaw; 8 = a follower finds nothing odd at normal phone viewing; 6 =
 understandable but dull or careless; 4 = something is unreadable or wrong. The overall is capped by the weakest visible element. Then
