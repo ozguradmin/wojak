@@ -57,7 +57,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Başlık:** Kütahya'da insan fiyatının yazılı olduğu antik duvar
 - **Replikler:** "Duvarda insanın fiyatı yazıyor!" · "İnsanın fiyatı olur mu?" · "Köle yazıyor, eşek yazıyor..." · "Köle kaç para?" · "İki eşek ediyormuş..."
 - **Hikâye:** Yaklaşık 1.700 yıl önce yuvarlak pazar yerinin duvarına azami fiyatlar kazınmış. Listede bir kölenin fiyatı iki eşeğinkine denk.
-- **Son kare:** yazının kendisi: `Aizanoi round building Diocletian's price edict (1993).jpg` (CC BY 4.0, Mark Landon); yapı: `Macellum of Aizanoi.jpg` (CC BY-SA 3.0, Htkava) ya da dikey `Aizanoi Macellum june 2008 2341.jpg` (CC BY-SA 4.0, Dosseman; bakılmadı)
+- **Fotoğraf (24.12'de bakıldı):** 1) yazının kendisi: `Aizanoi round building Diocletian's price edict (1993).jpg` (CC BY 4.0, Mark Landon) · 2) `Aizanoi Macellum june 2008 2341.jpg` (CC BY-SA 4.0, Dosseman; dikey 2832x4256, yazılı duvar ve sütun) · 3) `Macellum of Aizanoi.jpg` (CC BY-SA 3.0, Htkava; yuvarlak yapının bütünü). Arka plan 2'nin duvarı; aynı yazarın `… 2320-2342` dosyaları da serbest (kategori: Aizanoi Macellum)
 - **Dikkat:** "Köle" sözü açıklamada geçsin, izleyici bağlamı anlasın. "Dünyanın ilk borsası" sık yazılıyor ama tartışmalı, kesin söyleme. Fiyatlar imparatorun koyduğu üst sınırdır (301).
 - **Taraf sorusu:** Sence bugün böyle bir liste çıksa ne yazardı?
 - **Kaynak:** https://www.dunya.com/foto-galeri/gundem/iste-quotdunyanin-ilk-borsasiquot-galeri-42988 · https://en.wikipedia.org/wiki/Aizanoi
@@ -66,7 +66,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Başlık:** Avanos'ta tarlasına verdiği su kaybolan çiftçi
 - **Replikler:** "Baba, toprak suyu yutuyor!" · "Fare deliğidir, kaz orayı" · "Kolum dibine yetişmiyor" · "Işık tut bakayım" · "Baba... Aşağıda şehir var!"
 - **Hikâye:** 1972'de bir çiftçi, tarlasına verdiği suyun nereye kaybolduğunu ararken yeraltı şehrini bulur.
-- **Son kare:** `Özkonak Underground City.jpg` (CC BY-SA 3.0)
+- **Fotoğraf (24.12'de bakıldı):** 1) `Özkonak Underground City.jpg` (CC BY-SA 3.0, Bernard Gagnon: yuvarlak taş kapı ve oda, çok güçlü) · 2) `Özkonak - Untergrundstadt 4.jpg` (CC BY-SA 3.0; dikey 1200x1600, tünel ağzı; sağ üstteki mavi oku kırp) · arka plan `Avanos özkonak.jpg` (CC BY-SA 4.0, Efe2707; 4884x3000, koyunlu kaya vadisi, sol yarısı). `Untergrundstadt 1` ve `2` tabela, kullanma
 - **Dikkat:** Bulan kişinin adı verilmez. "60 bin kişi" gibi sayılar tartışmalı, kullanma.
 - **Taraf sorusu:** Sen o deliğe girer miydin, yoksa kapatır mıydın? · **Kardeşi:** Çatalhöyük'ün sekisi (3,8 kat)
 - **Kaynak:** https://en.wikipedia.org/wiki/%C3%96zkonak_underground_city · https://showcaves.com/english/tr/subterranea/Ozkonak.html · https://www.atlasobscura.com/places/ozkonak-underground-city
@@ -75,7 +75,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Başlık:** Antalya'da iki bin yıldır sönmeyen ateş
 - **Replikler:** "Su döktüm, ateş sönmüyor!" · "Üstüne toprak at!" · "Topraktan yine çıktı!" · "Odunları çek o zaman" · "Odun yok, taş yanıyor..."
 - **Hikâye:** Çıralı'da kayaların arasından çıkan alev antik çağdan beri yanıyor.
-- **Son kare:** `Eternal Flames Of Yanartas` (Commons curid 97977794; CC BY-SA 4.0, Free To Use Sounds; dikey 4000x6000)
+- **Fotoğraf (24.12'de bakıldı):** 1) `Chimera Fire 00230 nevit.jpg` (CC BY-SA 3.0, Nevit Dilmen; dikey 2112x2816, kayadan çıkan tek alev, çok güçlü) · 2) `Eternal Flames Of Yanartas.jpg` (CC BY-SA 4.0, Free To Use Sounds; dikey 4000x6000) · 3) `Flammen Chimaira.JPG` (CC BY-SA 3.0, Wusel007; 4000x3000, gündüz kaya ve alevler). Arka plan 3'ün sağ yarısı: ilk karede alev görünsün
 - **Dikkat:** Söndürünce kendiliğinden yeniden yandığı yalnız gezi yazılarında: "anlatılana göre". Sebebi yerden çıkan doğal gaz. İzleyiciye ateşi söndürmeyi denemesini önerme.
 - **Taraf sorusu:** Sen bu ateşin yanında gece kalır mıydın?
 - **Kaynak:** https://www.kemer.bel.tr/en/historical-places/yanartas.html · https://www.discoverwildlife.com/environment/mount-chimaera-turkey
@@ -84,7 +84,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Başlık:** Van'da yılda bir gece açıldığı anlatılan kaya kapı
 - **Replikler:** "Baba, kaya açıldı!" · "Çabuk çık, kapanacak!" · "İçerisi altın dolu..." · "Bırak altını, çık!" · "Bir avuç daha alayım" · "Kızım? Ses ver kızım!"
 - **Hikâye:** Anlatılana göre çoban kız yılda bir gece açılan kapıdan girip altın toplar, kapı kapanır. Bir yıl sonra heybesiyle taş kesilmiş bulunur.
-- **Son kare:** `Door of Mher 001.jpg` (CC BY-SA 4.0)
+- **Fotoğraf (24.12'de bakıldı):** `Door of Mher 001.jpg` (CC BY-SA 4.0, Ben Men Lyun; dikey 3024x4032). Kapı karede küçük: 1) kapıya sıkı kırpım (1920'lik hâlden) · 2) fotoğrafın bütünü. Arka plan yine bu kaya, kapı üst yarıda görünsün
 - **Dikkat:** Kahraman kız, çoban değneği için dönen erkek değil. Niş aslında 2.800 yıllık yazıtlı bir Urartu tapınağı: bunu açıklamada söyle. Ermeni geleneğinde başka bir anlatısı var, tartışmaya girme.
 - **Taraf sorusu:** Sen olsan ikinci heybe için içeride kalır mıydın? · **Kardeşi:** Sarıkız (6,4 kat)
 - **Kaynak:** https://kureansiklopedi.com/tr/detay/meher-kapisi-c8ac0 · https://www.dha.com.tr/yerel-haberler/van/tusba/meher-kapi-projesine-tkb-destegi-urartu-miras-2874678
@@ -93,7 +93,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
 - **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
 - **Hikâye:** 1969'da bir idam mahkûmu bir yıl boyunca parmaklığı keser, çarşaftan iple duvarı aşıp denize atlar. Birkaç gün sonra ekmek isterken yakalanır.
-- **Son kare:** `Sinop 14426.jpg` (CC BY-SA 2.0, Panegyrics of Granovetter: parmaklıklı pencereler); yedek: `Sinop Prison cell doors 9398.jpg` (CC BY-SA 4.0, Dosseman)
+- **Fotoğraf (24.12'de bakıldı):** 1) `Sinop Prison cell doors 9398.jpg` (CC BY-SA 4.0, Dosseman; sıra sıra demir kapılar, çok güçlü) · 2) `Sinop 14426.jpg` (CC BY-SA 2.0, Panegyrics of Granovetter; parmaklıklı pencereler, duvar) · 3) `Sinop Prison corridors 9392.jpg` (CC BY-SA 4.0, Dosseman; boş koğuş). Arka plan 2: "duvarın altı deniz" sözü duvarla anlaşılıyor
 - **Dikkat:** Adını ve suçunu anma (yakınları yaşıyor olabilir). Polisin evi ayrıntısı tek kaynakta: "anlatılana göre" de. "Kimse kaçamadı" deme, üç firar anlatılıyor.
 - **Taraf sorusu:** Sen olsan kapıyı çalıp ekmek ister miydin? · **Kardeşi:** Alanya'nın üç taşı (5,8 kat)
 - **Kaynak:** https://www.gzt.com/tarih/turkiyenin-alcatrazi-sinop-cezaevi-2739649 · https://aslibora.blogspot.com/2014/10/basn-one-egilmesin-sinop-cezaevi.html
