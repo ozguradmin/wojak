@@ -34,6 +34,11 @@
 
 ## 2. Hesap sahibinin kararları (hakemlerden önce gelir; en yenisi üstte)
 
+- **24.12 Biçim:** hesap sahibi yalnız konunun değil "video editlemesinden video formatına, videoların üzerindeki metne kadar" her
+  şeyin, özellikle YouTube için, iyileştirilmesini istedi. Yeni bölümler **tam ekran** (`layout: full`) ve **kısa replikli**: 4-6
+  replik, çoğu 3-4 kelime, yaklaşık 2 saniyede bir kesme, 3 kanıt fotoğrafı, toplam 13,9 sn (§6, ölçüler STIL §T). Eskiden kalan
+  "ortada kare", "13,5-14,0 sn", "0,5'in katı", "üç nokta yok", "height 0,48", "2 kanıt" kurallarına uyma. Hareket, efekt, etiket ve
+  yapay zekâ görseli yine yok. İlk 10 bölümden sonra eski biçimle karşılaştırılacak (`izlenme_ozet.py` ikisini ayrı yazar).
 - **23.12 İzlenme:** "Şu anki videolar pek izlenme almıyor, nadiren 1-2 tanesi izlenebiliyor; sistemi geliştir, gerekirse komple
   değiştir." §5 (iki şart, 8 aday, kör okuyucu puanı) ve §7 (tutan iskelet) bölümlerin gerçek izlenmesiyle yeniden yazıldı;
   kaynaklı ve puanlı konu listesi KONU_HAVUZU §A0. Aynı akşam ilk mesaj, yapımcının ve üç alt ajanın istemleri de bu kurallarla
@@ -101,12 +106,13 @@
 - **Araştırmacı bütçesi (31.10; araştırmacılar oturum maliyetinin ~%40'ı, $5-8):** en çok **2 iş parçacığı** (olgu,
   görsel); ayrı "konu tarama" oturumu açma, adayları §5 ile sen çıkar, araştırmacıya yalnız seçilen konu + 1 yedek
   gitsin. Görsel avı en çok ~15 araç çağrısı: yalnız `tools/commons.py madde|kategori|ara|bilgi|indir`, önce `madde` (Commons sayfasını web_fetch ile
-  açma, bağlamı şişirir); ilk uygun arka plan + 2 kanıt bulununca dur. Bulunamazsa kupür kararını yapımcı verir.
-- **İki bağımsız hakem alt ajanı** (taze bağlam, dosyaya dokunmaz): görsel sadakat (orijinallerle kare kare, ölçerek) ve
-  takipçi + senaryo + olgu (kaynak URL'lerini açarak ≥ 5 olgu). İstemler: `docs/is_akislari/kisa_reel.js` içindeki
-  JUDGE_VISUAL / JUDGE_FOLLOWER; okuma listesi olarak hakeme yalnız bu dosyayı ve `STIL.md` §0, §14'ü ver.
-  Puan çapaları: 10 = orijinalden ayırt edilemez, 8 = uzun süreli takipçi telefonda hiçbir şey fark etmez, 6 = düzgün taklit.
-  En zayıf görünen öğe genel puanı sınırlar.
+  açma, bağlamı şişirir); ilk uygun arka plan + 3 kanıt bulununca dur. Bulunamazsa kupür kararını yapımcı verir.
+- **İki bağımsız hakem alt ajanı** (taze bağlam, dosyaya dokunmaz): görsel (telefonda okunuyor mu, yüz ve duygu, kırpım, kanıt; ölçü
+  STIL §T) ve takipçi + senaryo + olgu (kaynak URL'lerini açarak ≥ 5 olgu). İstemler: `docs/is_akislari/kisa_reel.js` içindeki
+  JUDGE_VISUAL / JUDGE_FOLLOWER; okuma listesi olarak hakeme yalnız bu dosyayı ve `STIL.md` §T'yi ver. **Eski kare reel'lerle
+  karşılaştırma yok** (24.12): siyah bant olmaması, büyük yazı, kısa replik ve "..." kusur değildir.
+  Puan çapaları: 10 = telefonda ilk bakışta durdurur, hiçbir kusur görünmez; 8 = takipçi hiçbir şeyi yadırgamaz; 6 = anlaşılıyor ama
+  sönük ya da özensiz. En zayıf görünen öğe genel puanı sınırlar.
 
 **Turlar.**
 - Tur 1 iki hakemden **≥ 8 ve MUST yok** ise 2. tur YAPILMAZ: SHOULD'ları uygula, `check` + kendi kare kontrolünle doğrula.
@@ -114,7 +120,8 @@
 - **En fazla 2 tur** (23.12; önce 3). Hakem puanıyla izlenme arasında ilişki yok (78 bölüm): cila turu para harcar, izlenme
   getirmez. 3. tur yalnız olgu hatası, bozuk görüntü ya da şart kusuru (replikte özel ad, izsiz son kare; §5) kaldıysa yapılır. Çıta
   geçilmediyse ya da son turdaki düzeltme yeniden puanlanmadıysa → `BEKLET`.
-- Hakemler çelişirse orijinaller ne yapıyorsa o yapılır. Hakemin önerdiği sayıyı kareye bakmadan uygulama.
+- Hakemler çelişirse §6 ve STIL §T ne diyorsa o yapılır. Hakemin önerdiği sayıyı kareye bakmadan uygulama. Hakem repliği uzatmanı
+  isterse uzatma: anlaşılmayan şeyi başka kısa bir sözle anlat.
 
 **BEKLET** (bölüm klasöründe `BEKLET` dosyası, içinde **tek satırlık neden**) şu durumlardan biri varsa yazılır: çocuk,
 son 10 yılda ölmüş kişi, yaşayan özel kişi, süren dava, hakem çıtası geçilmedi ya da MUST kaldı, kanıt/arka plan/kupürde
@@ -152,7 +159,7 @@ bakar): `tr` → `wojak-ozel/teslim/<id>/`, `en` → `wojak-en-ozel/teslim/<id>/
    planı §9'a göre hazırla (`episodes/<id>/gorsel.py`).
 6. **Karakterler:** §10. Her PNG'yi tam boyda aç, `yon` ile kaydet, ters köşe varyantını hazırla.
 7. **Döngü:** `python -m wojak check episodes/<id>` (hiç `[stil]` uyarısı yok; çıktıyı `grep -v "^ "` ile süzme, `[stil]`
-   satırları girintilidir) → `python -m wojak frames episodes/<id>` → **tek bir şerit/temas sayfasına** bak →
+   satırları girintilidir) → `python -m wojak frames episodes/<id>` → `serit_telefon.jpg`'ye bak (Shorts düğmeleri üstünde) →
    `python -m wojak render episodes/<id>` → `python -m wojak bakis episodes/<id>` → `out/<id>/kareler/bakis.jpg`'ye bak →
    `python -m wojak teslim episodes/<id>` (düzeltme turunda bilinçli `--zorla`).
 8. **Ön kontrol (~3 dk):** §11'deki liste. Hakemden önce bulunan her sorun bir tur kazandırır.
@@ -171,10 +178,13 @@ Kabuk komutlarını toplu çalıştır (tek betikte birden çok adım); tek tek 
 
 **İlk komut:** `python tools/izlenme_ozet.py <özel-depo>` (tek ekran: medyan, tutanlar, tutmayanlar, son 7 bölüm). Oradaki
 `kat` = bölümün ilk 48 saati ÷ komşu bölümlerin medyanı. Ham izlenmeye değil `kat`'a bak. Aşağıdaki liste eskirse araç geçerlidir.
+24.12'den beri iki ölçü daha verir: **kaldı** (akışta kaydırmadan izleyenlerin tahmini yüzdesi: 65 üstü iyi, 55 altı kötü; ilk kare ve
+ilk repliğin notu) ve **kaçış** (son bölümlerde izleyicinin hangi replikte gittiği; o replik uzun ya da boştur, benzerini yazma).
 
 **Veri ne diyor.** 2B bölümlerin 48 saat medyanı 7 bin; 73 bölümden 8'i bütün izlenmenin yarısını getirdi. Fark konu ve hikâyede.
 İzlenmeyle **ilişkisi çıkmayanlar:** yapımcının kendi konusuna verdiği puan (50 bölümün hepsi 8-10 almıştı; ilişki 0,01),
-hakemlerin kalite puanı, müzik, haftanın günü, aynı gün başka video çıkması, videonun süresi. Bunlarla uğraşma.
+hakemlerin kalite puanı, müzik, haftanın günü, aynı gün başka video çıkması. Bunlarla uğraşma. **İlişkisi çıkan:** kaydırmadan
+izleyenlerin yüzdesi ile izlenme yüzdesi (ikisinin çarpımı ile izlenme 0,68). İkisini de ilk replik ve kısa yazı yükseltir (§6, §7).
 
 | Tuttu (`kat`) | Tutmadı (`kat`) |
 |---|---|
@@ -202,7 +212,8 @@ yüksek puanlısı %55** ihtimalle 2 katı geçiyor; tutmama ihtimali %31'den %7
   iki bölümü eledi.
 
 **Günün seçimi (~4 dk):**
-1. `docs/KONU_HAVUZU.md` **§A0**'ı oku: kaynağı bulunmuş, replikleri yazılmış, kör puanı verilmiş konular, en yüksek puan üstte.
+1. `docs/KONU_HAVUZU.md` **§A0**'ın ilk 10 konusunu oku (komut dosyanın başında): kaynağı bulunmuş, kısa replikleri yazılmış, kör puanı
+   verilmiş konular, en yüksek puan üstte. ↻ işaretli olan seçilmeden önce kör okuyucuya bir kez verilir.
    En üstteki kullanılmamış 8 konu bugünün adaylarıdır. Yapılmış mı diye `teslim/` klasöründe grep'le.
 2. Kendi adayın varsa (tutan bir bölümün kardeşi, mevsim, yıldönümü) repliklerini yaz ve kör okuyucuya puanlat.
 3. İki şartı geçenlerin **en yüksek puanlısını** seç. Aradaki fark 1 puan ve altıysa önce tutan bölümün kardeşi, sonra son 3
@@ -218,7 +229,8 @@ son karedeki fotoğraf. Hangisini istediğini, eski puanları ve bu bölümü an
 > institution, place). iz: that object or place still stands in Turkey today and a visitor can go and see it. Then give 1-10.
 > cekim: how likely an ordinary Turkish viewer is to watch to the end, replay it and send it to a friend. ilk: how strongly the FIRST
 > line alone stops someone from scrolling away. Also acik (1 or 0): a viewer who has never heard the legend understands what happened
-> from the lines alone. sorun: the weakest point in one short Turkish sentence.
+> from the lines alone (0 if the danger, or whose grave/what thing it is, never appears in the lines). sorun: the weakest point in one
+> short Turkish sentence. Very short, broken-off lines are the house style: never ask for longer lines.
 > Scale anchors. "Bu taşı denize atarsam idamdan kurtulacak mıyım? / Üç taşın var, olmazsa uçurumdan atılırsın / Bir şey olmaz,
 > deniz hemen aşağıda / Bekle, taş neden denize ulaşmıyor?" = cekim 8, ilk 8. "Tunç yılanlara dokunan olursa şehri yılan basar / Bir
 > şey olmaz, tunç kendiliğinden kırılmaz / Bir padişah yılanın çenesini kırınca yılanlar çıkmış / Bekle, kimse yokken üç baş nasıl
@@ -231,6 +243,9 @@ Sokullu (0,2 kat) 6-8,5. Sınır 13 olarak kalır. Aynı metnin puanı turdan tu
 değişebilir, bu yüzden değiştirdiğin repliği yeniden puanlat.
 **Okuyucuların en sık dört itirazı (60'tan fazla taslak):** "o, onu, şahları" kimi anlatıyor belli değil · cevap ikinci replikte
 verildiği için sona merak kalmıyor · son soru baştan bilinen şeyi yeniden soruyor · ilk cümle sakin bir bilgi cümlesi.
+**Kısa repliklerde yeni itirazlar (24.12, 50 taslak):** hikâyenin anahtarı ekrandan düşmüş (Alanya'dan "idam" çıkınca puan 16'dan 13'e
+indi) · son söz az sonra görünecek fotoğrafı tarif ediyor · en çarpıcı sayı hiç geçmiyor · "çocuk haber verir, büyük inanmaz"
+kalıbı arka arkaya gelince aynı video sanılıyor.
 
 **Damarlar:**
 1. **Türkiye'de belli bir yerin insan efsanesi ya da ürkütücü izi.** Haftada en az 4. En çok izlenen beş 2B bölümün beşi de böyle.
@@ -268,9 +283,13 @@ olay (güncel olay yalnız aşağıdaki "Gündem" yolundan girer). Bunlar BEKLET
 - **Tutmayanlar:** "Bu köprü bin yıl durur, dört sütunuyla birlikte" · "Kuşatma var ama miğferim yuvarlandı, inip alayım" ·
   "Evet efendi, deneme seferleri başladı" · "Şliman Bey Truva'da Priamos'un hazinesini bulmuş".
 - Kural: sıradan biri karşısındakine somut, değerli ya da tehlikeli bir şey söyler. Özel ad, kurum adı, belirsiz zamir yok.
+- **Kısa hâli (24.12'den beri böyle yaz, en çok 6 kelime):** "Kızımı ikiye böleceğim" · "Duvarda insanın fiyatı yazıyor!" · "Baba, kaya
+  açıldı!" · "Günahı olan burada sıkışır" · "Örtüyü sakın kaldırma!". İmkânsız ya da yasak bir şeyi düz söyler. Gündelik iş cümlesi
+  durdurmaz ("Dal çatıya dayandı, keselim").
 
-**YouTube başlığı:** en çok 60 karakter; yerin adını içerir ("Mardin'deki medresenin duvarından çıkmayan kırmızı lekeler",
-"Alanya Kalesi'nde idam mahkûmuna üç taş verilirmiş"); tek merak boşluğu; kişi adı yok.
+**YouTube başlığı:** en çok 60 karakter, 45-55 iyi; yerin adını içerir ("Mardin'deki medresenin duvarından çıkmayan kırmızı lekeler",
+"Alanya Kalesi'nde idam mahkûmuna üç taş verilirmiş"); tek merak boşluğu; kişi adı yok. Akışta başlığın yalnız ilk satırı rahat okunur:
+**tuhaf olan şey ilk 40 karakterde** geçsin. 70 karakteri geçen üç başlığın üçü de en az tutan videolar arasında (kaldı %46-50).
 
 **Veri dosyaları** (özel depo):
 - `istatistik.csv` (YouTube, günlük): yukarıdaki araç okur; elle baştan okuma.
@@ -303,23 +322,30 @@ başlığıyla GUNDEM.md §5'in 12 maddesi (evet + kanıt; RTÜK listesine bakı
 `gundem/<id>/` olarak kopyala (aynı teslim commit'i). Herkese açık depoya gündem bölümü girmez; `DERS_KUTUSU`'na
 yazacağın derste olayı ve kişileri anma.
 
-## 6. Format (STIL §0 + §15 özü)
+## 6. Format (24.12'den beri tam ekran ve kısa replik; ölçüler STIL §T)
 
-- Siyah 9:16 tuval, ortada 1080x1080 kare (y 420-1500). Toplam **13,5-14,0 sn**, bütün süreler **0,5 sn'nin katı**.
-- Sıra: diyalog (3-5 sahne, 2,0-3,0 sn; ilk sahne 2,5-3,0) → isteğe bağlı **tek** ara kart 1,5 sn (yalnız ileri zaman:
-  "Bir süre sonra", "Birkaç gün sonra"; en: "... later") → **kanıt en sonda** 2-3 görsel, her biri 1,5 sn (son 1,5-2,0).
-  Kanıttan sonra hiçbir şey yok. Kanıt ~10,5-11,0 sn'de başlar.
-- Her sahne durağan, sert kesme. Zoom, Ken Burns, kaydırma, sarsıntı, flaş, pop-in, fade, ses efekti YOK.
-- Her diyalog sahnesinde yalnız konuşan karakter; iki kişi, aynı yer, aynı an; **A hep solda, B hep sağda**.
-- Replik: karakterin kendi ağzından, şimdiki zaman, konuşma dili; 1-11 kelime (medyan 5); **nokta ve üç nokta yok**, ünlem
-  neredeyse yok; en çok 2 satır. Okuma kuralı: kelime/3,5 + 0,4 ≤ süre + 0,15 (2,0 sn ≈ 6 kelime, 2,5 ≈ 7, 3,0 ≈ 9).
-  Anlatıcı, özet, tarih/yer yazısı, etiket çipi, alıntı bandı yok.
-- Tek arka plan fotoğrafı (en çok 2; ikincisi karttan sonra), doğal renk, karartma/gri ton yok, hafif yumuşak.
-- Ters köşe: **aynı karakter, aynı kutu, yüz varyantı** + fark etme sorusu ya da dramatik ironi; cevabı son kanıt sessizce
-  verir.
-- Kanıt tam genişlik (1080), y=960'a ortalı, 537-816 px yükseklik; kenarlık, bant, ok, ızgara, kolaj yok.
-- Filigran her karede (kart ve kanıt dahil); renderer koyar. Font Avenir Bold Italic (Poppins'e düşerse kanal değil).
+- **`layout: full`:** 1080x1920'nin tamamı dolu, siyah bant yok. Yazının, başın ve kanıtın yerini ve boyunu motor koyar; `height`,
+  `text_y`, `text_size` yazma.
+- **Toplam 13,9 sn** (kısa hikâyede 12,9). Tam sayıya denk getirme: 14,0'lık dosyayı YouTube 15 sn sayıyor. Süreler 0,1'in katı.
+- **Sıra:** 4-6 replik → araya isterse **tek** kart (~1,2 sn, yalnız ileri zaman: "Bir süre sonra", "Birkaç gün sonra"; en: "... later")
+  → **3 kanıt fotoğrafı** (en az 2; her biri 1,2-2,0 sn, birlikte 4-5 sn) → biter. İlk kanıt en geç ~9,9. saniyede.
+- **Replik:** en çok **6 kelime, çoğu 3-4**; hepsi birlikte en çok 22, hedef 14-20. Süre = kelime ÷ 3,5 + 0,4 sn (3 kelime 1,3 ·
+  4 kelime 1,6 · 5 kelime 1,9 · 6 kelime 2,2); ilk replik en çok 2,4 sn. Karakterin kendi ağzından, olayın ortasında, konuşma diliyle.
+  Sonda nokta yok; yarım kalan söz için "..." ve bağıran için "!" olur. Sansür gerektiren kelimeyi repliğe koyma ("vurdular", "can
+  verdi", "bıçakladılar" gibi karşılığını seç): ekrandaki yıldız okumayı yavaşlatıyor.
+- Anlatıcı, özet, tarih/yer yazısı, etiket çipi, alıntı bandı yok. Her sahne durağan, sert kesme. Zoom, kaydırma, sarsıntı, flaş,
+  pop-in, fade, ses efekti YOK.
+- Her diyalog sahnesinde yalnız konuşan kişi; iki kişi, aynı yer; **A hep solda, B hep sağda**. Karttan sonra ya da son replikte
+  üçüncü bir kişi gelebilir (fırıncı, asker, bugünkü ziyaretçi).
+- **Son replik:** aynı kişi, **değişmiş yüz** (motor %10 yakınlaştırır), dehşetin ya da pişmanlığın olduğu anda biter; cevabı
+  açıklamaz, fotoğraf cevaplar.
+- **Arka plan:** tek gerçek fotoğraf (en çok 2; ikincisi karttan sonra), kareye kırpılmamış geniş kaynak, yüksekliği ≥ ~1010 px. Motor
+  soldaki konuşana fotoğrafın solunu, sağdakine sağını gösterir; olmadıysa sahneye `focus: [0.3, 0.5]` yaz.
+- **Kanıt:** en güçlü fotoğraf **ilk sırada**, üçü birbirinden farklı (yer, ayrıntı, yakın plan). Dikey fotoğraf ekranı doldurur, yatay
+  olan kareye yakın kırpılır: konu kırpımın dışında kalıyorsa `focus`, belge/gazete/harita ise `kirp: false`. Bant, ok, ızgara yok.
+- Filigran her karede; renderer koyar. Font Avenir Bold Italic (Poppins'e düşerse kanal değil).
 - Ses: tek parça müzik (aşağıdaki tablo), ~−14 LUFS (gerçek tepe ≤ −1,5 dBTP; §2, 31.10), efekt yok, döngü yok.
+- `en` kanalı açılırsa aynı biçim geçerlidir.
 
 **Müzik (13.11): sırayla klasik, sonra konuya göre.** Kanalın önceki bölümü `klasik` değilse bu bölüm `klasik`; klasikse
 aşağıdaki tablodan konuya uyan öteki parça (hesap sahibi: "hepsini kullan, eski klasiğe daha çok öncelik ver", tr ve en).
@@ -354,7 +380,27 @@ Hepsi aynı ailedendir (kamışlı um-pa-pa, eski plak sesi); render seviyeyi ke
 
 ## 7. Senaryo, başlık, hikâye metni
 
-**Tutan iskelet (23.12, önce bunu dene):** en çok izlenen bölümlerin hepsi şöyle:
+**Kısa yazma (24.12; önce bunu oku).** Hesabın kısa replikli videoları uzun repliklilerden belirgin biçimde iyi tutuldu (STIL §T). İki
+kişi olayı **anlatmaz, yaşar:** bağırır, uyarır, yalvarır, itiraf eder.
+- 4-6 replik, çoğu 3-4 kelime, en çok 6; hepsi 14-20 kelime. Bir replik tek bir şey söyler. Bağlaçlı, açıklamalı cümle yok.
+- **Kısaltırken tehlikeyi ve hikâyenin anahtarını atma.** Kim neden tehlikede, bu kimin mezarı, bu lekeler neyin: replikten anlaşılmalı.
+- **İlk söz** imkânsız, yasak ya da ürkütücü bir şeyi düz söyler. **Orta replikler** en çok izleyici kaybedilen yerdir: bilgi verme,
+  gerilimi artır (itiraz, uyarı, yanlış karar).
+- **Son söz** yeni bir kayıp, haber ya da dönüş getirir ("Baba... Kum bitti", "Burası polisin evi", "Kızım? Ses ver kızım!"). Az
+  sonra görünecek fotoğrafı tarif etmez, cevabı açıklamaz; fotoğraf cevaplar.
+- Çarpıcı bir sayı varsa bir kez ekranda geçsin: replikte ("On yedi metre ileride") ya da kartta ("132 yıl sonra").
+- "Bir şey olmaz" ve "Bekle, ... neden ...?" kalıpları 60'tan fazla bölümde kullanıldı, artık şart değil. Aynı kalıbı (ör. "çocuk haber
+  verir, büyük inanmaz") arka arkaya iki bölümde kullanma.
+
+Örnekler (yeni biçim; hazır konular §A0'da böyle yazılı):
+- "Baba, kaya açıldı!" / "Çabuk çık, kapanacak!" / "İçerisi altın dolu..." / "Bırak altını, çık!" / "Bir avuç daha alayım" / "Kızım? Ses ver
+  kızım!" / kapalı kaya kapı
+- "Baba, gemi parçalanacak!" / "Dümeni bırak, yalan söylüyorsun" / "Orada sakin bir koy var!" / "Atın onu denize!" / [Bir süre sonra] /
+  "Burası... Çarşaf gibi" / koy
+- "Amca, bu lekeler neden çıkmıyor?" / "Sakın silme oğlum" / "Neyin lekesi bu?" / "Burada bir sultan can verdi" / "Su döktükçe
+  kızarıyor!" / lekeli duvar
+
+**Tutan iskelet (23.12):** en çok izlenen bölümlerin hepsi şöyle; altındaki uzun replikler eski biçimdir, iskeleti al, sözü kısalt:
 1. *Tehlike ya da yasak:* sıradan biri sorar ya da yalvarır ("Bu taşı denize atarsam idamdan kurtulacak mıyım?").
 2. *Kural ya da haksızlık:* öteki soğuk bir gerçek söyler ("Üç taşın var, olmazsa uçurumdan atılırsın").
 3. *Yanılgı:* biri kendinden emin yanlış karar verir ("Bir şey olmaz, deniz hemen aşağıda" · "Sus, yalan söylüyorsun").
@@ -366,7 +412,7 @@ Hepsi aynı ailedendir (kamışlı um-pa-pa, eski plak sesi); render seviyeyi ke
 Bilgi soran son cümle zayıftır ("Bekle, Geta'nın sütunu nereye gitti?"): kimsenin canı yanmıyor. Her replikten kişi, hanedan ve
 yer adını sil; cümle yine çalışıyorsa doğru yazılmıştır (§5).
 
-**En çok izlenenlerin tamamı (kalıp olarak oku, cümleyi kopyalama):**
+**En çok izlenenlerin tamamı (eski uzun biçim; hikâyenin kuruluşuna bak, cümleyi kopyalama):**
 - *23 kat:* "Amca, duvardaki bu lekeler neden hiç çıkmıyor?" / "Silme oğlum, burada öldürülen sultanın kanıymış derler" / "Bir şey
   olmaz, su döküp silerim" / [Birkaç dakika sonra] / "Bekle, su döktükçe lekeler neden kızarıyor?" / leke fotoğrafı
 - *6,7 kat:* "Mahkûmu çukura atın, aslanlar aç bekliyor" / "Ne olur atmayın, dünyada kimsem yok" / "Bu çukurdan kimse sağ
@@ -383,7 +429,7 @@ okununca anlamı değişsin ya da ağırlaşsın.
 
 **Öteki iskeletler** (onaylı):
 - *C2fa (dramatik ironi):* A masum/ironik niyet → B uyarır → A geçiştirir ("Bir şey olmaz, ...") → kart → aynı kutuda yüz
-  değişir, fark eder → 2 kanıt.
+  değişir, fark eder → kanıtlar.
 - *A-B-A-B soru-cevap:* son replik bir soru, cevabı son kanıt.
 
 **İşe yarayanlar:**
@@ -407,7 +453,8 @@ karşılaştır); fiil kaynağa uyar ("teklif eden", "gördüğünü söyleyen")
 **Hikâye metni** (`pinned_comment`): 150-250 kelime, ≤ ~1.950 karakter (Instagram açıklaması kredi ve notlarla ≤ 2.200),
 3-6 paragraf, ansiklopedi dili. İlk cümle: "X olayı, YYYY yılında [yer]'de yaşanan ve ... olarak bilinen bir olaydır."
 Kronolojik; kişiler unvanıyla tanıtılır; yaygın yanlış anlatıyı kaynağıyla düzelt (efsane düzeltme ters köşeye ağırlık
-verir). Yabancı dilli son kare için "Videonun son karesi ... sayfasıdır" + Türkçesi. Son satır yorum getiren soru.
+verir). Yabancı dilli son kare için "Videonun son karesi ... sayfasıdır" + Türkçesi. **Son paragraf yalnız yorum getiren soru olsun**
+(tek cümle, iki taraflı): araç onu YouTube yorumunun ilk satırına taşır, çünkü uzun yorumun sonu kapalı kalıyor ve görünmüyor (24.12).
 
 ## 8. `episode.yaml` iskeleti
 
@@ -415,18 +462,18 @@ verir). Yabancı dilli son kare için "Videonun son karesi ... sayfasıdır" + T
 id: <id>                       # en: en-<id>
 # kanal: en                    # yalnız İngilizce kanal
 title: "<başlık>"
+layout: full                   # tam ekran (24.12'den beri zorunlu); height, text_y, text_size YAZMA: motor koyar
 music: klasik                  # sıra (§6): önceki bölüm klasikse konuya göre kanal | gizem | merak | ironik | destansi | masal
-scenes:
-  - {type: dialog, duration: 3.0, bg: img/arka.jpg, blur: 1.7,
-     chars: [{img: chars/a.png, side: left, height: 0.50}], text: "Kanca, olay anında"}
-  - {type: dialog, duration: 2.5, bg: img/arka.jpg, blur: 1.7,
-     chars: [{img: chars/b.png, side: right, height: 0.50}], text: "Cevap ya da uyarı"}
-  - {type: dialog, duration: 2.5, bg: img/arka.jpg, blur: 1.7,
-     chars: [{img: chars/a.png, side: left, height: 0.50}], text: "Tırmanış, bilgi ekilir"}
-  - {type: dialog, duration: 2.5, bg: img/arka.jpg, blur: 1.7,      # ters köşe: B, aynı kutu, yüz varyantı
-     chars: [{img: chars/b_sok.png, side: right, height: 0.50}], text: "Bekle, ... nasıl ...?"}
-  - {type: evidence, duration: 1.5, images: [img/kanit_1.jpg]}
-  - {type: evidence, duration: 2.0, images: [img/kanit_2.jpg]}      # son kare
+scenes:                        # örnek: 5 replik + kart + 3 kanıt = 13,9 sn
+  - {type: dialog, duration: 1.9, bg: img/arka.jpg, chars: [{img: chars/a.png, side: left}], text: "Baba, kaya açıldı!"}
+  - {type: dialog, duration: 1.6, bg: img/arka.jpg, chars: [{img: chars/b.png, side: right}], text: "Çabuk çık, kapanacak!"}
+  - {type: dialog, duration: 1.6, bg: img/arka.jpg, chars: [{img: chars/a.png, side: left}], text: "İçerisi altın dolu..."}
+  - {type: dialog, duration: 1.5, bg: img/arka.jpg, chars: [{img: chars/b.png, side: right}], text: "Bırak altını, çık!"}
+  - {type: card, duration: 1.1, text: "Bir yıl sonra"}
+  - {type: dialog, duration: 1.9, bg: img/arka.jpg, chars: [{img: chars/b_sok.png, side: right}], text: "Kızım neden taş olmuş?"}
+  - {type: evidence, duration: 1.5, images: [img/kanit_1.jpg]}                       # en güçlü fotoğraf ilk sırada
+  - {type: evidence, duration: 1.4, images: [img/kanit_2.jpg], focus: [0.3, 0.5]}    # konu soldaysa
+  - {type: evidence, duration: 1.4, images: [img/kanit_3.jpg]}                       # belge/gazete ise kirp: false
 cover_scene: 1
 cover_at: 0.5
 caption: |
@@ -444,7 +491,8 @@ sources:
   - "<olgu kaynağı, ne doğruladığı>: <URL>"
   - "GÖRSEL img/kanit_2.jpg (son kare) — '<Commons dosya adı>', <yazar>, <lisans şablonu>: <URL>. Değişiklik: <kırpım, renk>"
 ```
-Ayrıntı ve tam örnek: `episodes/pera-palas-anahtar-1979/episode.yaml`. Süreler toplamı 14,0; `faces:` alanı YOK.
+Süreler toplamı **13,9** (ya da 12,9); `faces:` alanı YOK. `img/arka.jpg` geniş kaynak fotoğraftır: kareye kırpma, yüksekliği ≥
+~1010 px olsun. `credits`, `sources`, `ek_maddeler` örneği: `episodes/pera-palas-anahtar-1979/episode.yaml` (biçimi eskidir).
 
 ## 9. Görseller: lisans, kaynak, arka plan, kanıt, son kare
 
@@ -470,13 +518,15 @@ benzer kategori adlarını listeler). Arama bütün kelimeleri ister: 1-2 kelime
 
 **Arka plan.** Olayın gerçek yeri, tanınır açıdan, gün ışığı, renkli; yoksa aynı türden yer (dönem gemisi, eski film
 fotoğrafı "<yer> (1993)"). Modern öğe yok: tabela, şerit, araba, korkuluk, kablo, turist, çöp kutusu; tek konuşmacılı
-sahnede karşı yarı hep açıktadır, oraya da bak. Kenarda yarım kalan yapı parçasını kırpımla at. Hedef: parlaklık ~115-130,
+sahnede karşı yarı hep açıktadır, oraya da bak. Kenarda yarım kalan yapı parçasını kırpımla at. **Tam ekranda (24.12):** kaynağı kareye
+kırpma; 9:16 kırpımda yerin tanınan parçası **üst yarıda** görünsün (alt yarıyı konuşan kapatır), gökyüzünden ibaret kalmasın. Hedef: parlaklık ~115-130,
 doygunluk 0,20-0,27 (en çok 0,30; gün batımı/kartpostal göğü reddedilir), kenar Laplace varyansı ~20 (720 ölçeği, yazısız
 bölgede ya da `img/` dosyasında ölç). Blur: küçültülmüş keskin taş/iç mekân 1,2-1,8; yaprak/gökyüzü/zaten yumuşak 2,2-3,0.
 Renk: `ImageEnhance.Color(0,6-0,85)` + `Brightness(0,9-0,95)`; değişikliği `credits`'e yaz.
 
-**Kanıt.** 1080 genişlik, 537-816 px yükseklik; kareye sığdırılan daha uzun görsel yanlarda bant bırakır, önceden kırp.
-Telefonda okunmalı (390 px'te bak): manşet büyük harf yüksekliği ≥ 35 px, nesne kadrajın çoğunda, sıkı kırpım. 1,5 kattan
+**Kanıt (24.12: 3 fotoğraf).** Kırpımı motor yapar (dikey fotoğraf ekranı doldurur, yatay olan kareye yakın kırpılır); önceden kırpman
+gerekmez, konu yandaysa `focus` ver. Kaynağın kısa kenarı ≥ 1000 px olsun. İlk kanıt hikâyedeki şeyin **kendisi**, sıkı ve yakın; ikincisi
+yerin genel görünüşü, üçüncüsü başka bir ayrıntı ya da açı. Telefonda okunmalı (390 px'te bak): manşet büyük harf yüksekliği ≥ 35 px, nesne kadrajın çoğunda, sıkı kırpım. 1,5 kattan
 fazla büyütmeden kaçın. Belgeyi tam satırda kes. Gazete sayfasında komşu haberlere bak (çocuk ölümü vb. kadraja girmesin).
 Kimliği doğrulanmamış belge kullanma (birim numarasını, arşiv kimliğini kontrol et). İki kanıt aynı fotoğraftan olmasın.
 Soluk taramada yalnız `autocontrast`/gama; manşet piksellerine dokunma. Dikey nesneyi 1080x816'ya nesnesiz kenarı uzatarak
@@ -501,8 +551,8 @@ Olayın kendi nesnesi yoksa benzer dönem nesnesi olduğunu metinde ve `ek_madde
   yüz çizimini büyütülmüş tuvalde yap). Düz MS-Paint ailesi: gölgeli/ressamsı çizimi düzleştir ya da kullanma.
 - Dönem: fes 1829 sonrası; turuncu/kırmızı silindir takke telefonda fes okunur; ülke işareti (ponpon, yazı) silinir.
   Uygun dönem karakteri yoksa RAPOR'da bilinen kusur. A ve B farklı taban yüz olsun ("tek ailede iki yüz" olmasın).
-- Boy: `height` 0,42-0,55 (medyan 0,48; 0,55 üstü `[stil]` uyarısı). İki konuşmacı aynı `height` (yazı bloğu sabit kalsın).
-  Uzun başlıklı (kavuk, fes, taç, kask) karakterde PNG'yi göğüsten/sakalın altından kes: yüz büyür; çene kesilmesin.
+- Boy (24.12): `height` yazma, motor başı her sahnede aynı boya ve yere getirir. Uzun başlıkta (kavuk, fes, kask) yüz küçük kaldıysa
+  karaktere `olcek: 1.15` (0,85-1,25), taşıyorsa `olcek: 0.9`. Büst PNG'si göğüsten kesik olsun; altı motor uzatır.
 - **Ters köşe yüzü** telefonda (390 px, eşik 40) yüz bölgesinin **≥ %0,40**'ı değişmeli. Çalışan tarif: iri yuvarlak göz +
   küçük göz bebeği, iç ucu kalkık kalın kaş, "O" ağız, alında 4-5 düzensiz mavi çizgi (yanağa değil: gözyaşı sanılır),
   başın önünde kontur dışında ~20 px uzakta 3 damla. Yalnız ter damlası yetmez (en kanalında defalarca 7'de kaldı).
@@ -521,8 +571,8 @@ Olayın kendi nesnesi yoksa benzer dönem nesnesi olduğunu metinde ve `ek_madde
 **TR (13 bölüm, sıklık sırasıyla):**
 1. Ters köşe yüz değişimi telefonda %0,40 altı ya da yüz başlık altında küçük (7/13) → §10 tarifi, PNG'yi göğüsten kes.
 2. Arka plan keskin/doygun ya da modern öğeli (7/13) → Laplace ~20, doygunluk ≤ 0,27, kırpımı iki yarıdan kontrol et.
-3. Satır sonunda yetim kelime ya da özel adın bölünmesi (6/13) → 55 px'te satır ~26-27 karakterde kırılır; virgülde elle
-   `\n` ya da kısalt ("THY"); `frames` şeridine bakmadan render etme.
+3. Satır sonunda yetim kelime ya da özel adın bölünmesi (6/13) → tam ekranda satır ~22 karakter, en çok iki satır; virgülde elle
+   `\n` ya da kısalt; `frames` şeridine bakmadan render etme.
 4. Başlık (6/13): ters köşeyi söylüyor (MUST), fiil kaynaktan gevşek, somut yer yok, kapak cevabı veriyor.
 5. Olgu/alıntı kesinliği (6/13): kısaltılmış alıntı (MUST), tarih kaynakla uyumsuz, tartışmalı pay kesin hüküm gibi.
 6. Kanıt telefonda soluk/küçük (3/13), dönem dışı kostüm (3/13), sansürün bozduğu kelime (2/13).
@@ -538,8 +588,9 @@ Olayın kendi nesnesi yoksa benzer dönem nesnesi olduğunu metinde ve `ek_madde
 **Ön kontrol listesi (render'dan sonra, hakemden önce; tek betikte):**
 - Ses: `ffmpeg -i teslim/<id>/<id>.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2` → −15 ile
   −14 LUFS arası, tepe ≤ −1,5. −29 civarı çıkarsa eski kod çalışıyordur: `git pull`.
-- Süre ffprobe ile (render satırındaki süre yanlış basabilir); kesmeler 0,5 ızgarasında, sahneler durağan.
-- Telefon boyu (390 px) şerit: yetim kelime, yüz değişimi, kanıt okunurluğu, modern öğe, kostüm dönemi.
+- Süre ffprobe ile: 13,9 (ya da 12,9), 14,0 değil; sahneler durağan.
+- `serit_telefon.jpg`: yüz ve yazı düğmelerin ve başlığın altında kalmıyor; yetim kelime, yüz değişimi, kanıt okunurluğu, modern öğe,
+  kostüm dönemi. İlk kareye tek başına bak: yazı, yüz ve yer yarım saniyede anlaşılıyor mu?
 - `bakis.jpg`: herkes içeri bakıyor, çeneler ve baş tepeleri kadrajda.
 - Sansür: `grep -nE '\*|!|[a-zçğıöşü]0[a-zçğıöşü]' teslim/<id>/metinler/*.txt` ile bozuk kelime ara. TR (1.11): hassas
   kelimenin sansürü kasıtlıdır, yumuşatma; yalnız özel ad ya da sıradan kelime bozulduysa (Kanlıca, "sözünü kesti") düzelt.
@@ -549,14 +600,15 @@ Olayın kendi nesnesi yoksa benzer dönem nesnesi olduğunu metinde ve `ek_madde
 
 ## 12. Teslim öncesi kontrol listesi
 
-**Yapı:** `check` uyarısız · 13,5-14,0 sn, 0,5 ızgarası · tek kart, ileri zaman · kanıt sonda, sonrasında hiçbir şey yok.
+**Yapı:** `layout: full` · `check` uyarısız · 13,9 (ya da 12,9) sn · 4-6 replik, her biri ≤ 6 kelime, toplam ≤ 22 · tek kart, ileri
+zaman · 3 kanıt sonda, en güçlüsü önce, sonrasında hiçbir şey yok.
 **Konu ve hikâye (23.12):** §5'in iki şartı "evet", kör puan ≥ 13/20 · replikte özel ad yok · hikâyeyi bilmeyen biri repliklerden anlıyor · son replik pişmanlık ya da dehşet, bilgi sorusu değil ·
 son kare izin bugünkü fotoğrafı · sabit yorumun son sorusu iki taraflı.
 **Replik:** iki kişi, aynı yer ve an, A solda B sağda · ilk replik kanca · son diyalog ters köşe (aynı kutu, yüz varyantı)
-· nokta/üç nokta yok, yetim kelime yok · hiçbir replik olguyla çelişmiyor, gerçek kişiye uydurma söz yok.
+· sonda nokta yok, yetim kelime yok, ekranda sansür yıldızı yok · hiçbir replik olguyla çelişmiyor, gerçek kişiye uydurma söz yok.
 **Karakter:** düz hazır wojak, filigransız · duyguya uygun yüz, kötü yüz yalnız kötüde · `yon` kayıtlı, `bakis.jpg` temiz ·
-yüz değişimi ≥ %0,40 · boy 0,42-0,55 · kostüm döneme uygun ya da kusur RAPOR'da.
-**Arka plan ve kanıt:** tek (en çok iki) renkli gerçek fotoğraf, modern öğe yok · kanıtlar 1080 genişlik, 537-816 px, ek
+yüz değişimi ≥ %0,40 · başlar aynı boyda, düğmelerin altında değil (`serit_telefon.jpg`) · kostüm döneme uygun ya da kusur RAPOR'da.
+**Arka plan ve kanıt:** tek (en çok iki) renkli gerçek fotoğraf, geniş kaynak, modern öğe yok · kanıtların konusu kırpımın içinde, ek
 yok · son kare izin bugünkü gerçek fotoğrafı; aynı yer, fotoğraf ya da kompozisyon son 5 bölümde yok (§9).
 **Ses, kapak:** müzik §6 sırasına ve tablosuna uygun (`check`'in ilk satırı, müzik sırası uyarısı yok) ~−14 LUFS, efekt yok · `kapak.jpg` doğru sahne, etiketsiz.
 **Metinler:** başlık sonu söylemiyor · hikâye 150-250 kelime, soruyla biter · açıklama ≤ 2.200 karakter · `metinler/*.txt`

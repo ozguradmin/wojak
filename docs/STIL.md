@@ -1,5 +1,6 @@
 # Tarihsel Wojak "olay" reel'leri: ölçülmüş stil rehberi
 
+> **Yeni bölüm yapıyorsan önce §T'yi oku (24.12.2026): biçim artık tam ekran ve kısa replikli.** Kalanı eski kare düzenin ölçüleridir.
 > **Bu belge üretimin ölçü kaynağıdır.** 30 orijinal reel (5,9M–28,1M izlenme) kare kare ölçülerek yazıldı;
 > render varsayılanları (`wojak/config.py`) ve `python -m wojak check` stil denetimi buna göre ayarlıdır.
 > Konu seçimi ve zamanlama için: [`GUNDEM.md`](GUNDEM.md), [`KONSEPT.md`](KONSEPT.md). Referans videolar
@@ -21,7 +22,39 @@
 
 ---
 
-## 0. Altın kurallar (tek bakışta)
+## T. Tam ekran düzeni (24.12.2026'dan beri yeni bölümlerin biçimi)
+
+> **Bu bölüm §0-§15'in önündedir.** §0-§15, hesabın 2023-24'teki kare düzeninin ölçüleridir (`layout: square`). Eski bölümler öyle
+> kalır, motor onları birebir aynı üretir. Aşağıda değiştirilmeyen her kural geçerlidir: sahneler durağan, sert kesme; ekranda yalnız
+> konuşan kişi; A hep solda, B hep sağda; anlatıcı, tarih, etiket yok; kanıt en sonda, ondan sonra hiçbir şey yok; efekt yok, tek müzik.
+
+**Neden değişti.** Shorts akışında izleyici kalmaya ilk bir iki saniyede karar veriyor. Kare düzende ekranın %44'ü siyahtı, yazı ekranın
+yirmide biri kadardı, yüz küçüktü ve replikler 5-9 kelimeydi. Hesabın 2025-26 videolarında kısa replikli olanlar uzun repliklilerden
+belirgin biçimde iyi tutuldu ("kaydırmadan izledi" ortalama %72 karşı %62; izlenme yüzdesi %134 karşı %100). Tutma eğrilerinde de en
+büyük kayıp 2. ve 3. repliklerde: uzun ve bilgi veren orta bölüm izleyiciyi götürüyor.
+
+| Öğe | Değer | Kim yapar |
+|---|---|---|
+| Düzen | `layout: full`, 1080x1920'nin tamamı dolu | sen yazarsın |
+| Toplam süre | **12,9 ya da 13,9 sn**. YouTube süreyi yukarı yuvarlar: 14,0'lık dosya 15 sn sayılır, izlenme yüzdesi düşer | sen |
+| Replik | 4-6 tane; her biri **en çok 6 kelime, çoğu 3-4**; hepsi birlikte en çok 22, hedef 14-20 | sen |
+| Replik süresi | kelime ÷ 3,5 + 0,4 sn; 1,2-2,6 sn arası, 0,1'in katı; ilk replik en çok 2,4 | sen |
+| Noktalama | sonda nokta yok; yarım kalan söz için "...", bağıran için "!" olur | sen |
+| Kart | en çok bir tane, 0,9-1,5 sn (1,2) | sen |
+| Kanıt | 3 gerçek fotoğraf (en az 2), her biri 1,2-2,0 sn, birlikte 4-5 sn; ilki en geç ~9,9. saniyede; **en güçlüsü ilk sırada** | sen |
+| Yazı | 80 punto Avenir, en çok iki dengeli satır, altı hep y=690 | motor |
+| Baş | tepesi hep y=750, omza kadar ~700 px; boy ve yer otomatik. Küçük ya da büyük kaldıysa karaktere `olcek: 1.15` | motor |
+| Son replik | aynı kişi, **değişmiş yüz**, %10 daha yakından | yüzü sen, yakınlığı motor |
+| Arka plan | kareye kırpılmış `arka.jpg` değil **geniş kaynak fotoğraf** (yüksekliği ≥ ~1010 px); soldaki konuşan aynı fotoğrafın solunu, sağdaki sağını görür. Başka yer istersen `focus: [x, y]` | motor, gerekirse sen |
+| Kanıt kırpımı | dikey fotoğraf ekranı doldurur; yatay fotoğraf kareye yakın kırpılıp kendi bulanık hâlinin üstüne oturur. Konu yandaysa `focus`, belge/gazete/harita ise `kirp: false` | motor, gerekirse sen |
+| Kapalı alan | alttaki ~360 px'i ve sağ kenarı Shorts'un başlığı ve düğmeleri örter; yüz ve yazı bunun dışında kalır. `frames` komutunun `serit_telefon.jpg` çıktısında bak | motor, sen kontrol et |
+
+Hesap sahibinin eski kararları sürüyor: zoom, sarsıntı, flaş, pop-in, ses efekti, etiket çipi, haber bandı yok (9.10); yapay zekâ
+görseli yok, arka plan ve kanıt gerçek fotoğraf, karakter hazır wojak (16.10).
+
+---
+
+## 0. Altın kurallar (tek bakışta; kare düzen)
 
 1. Siyah 9:16 tuval. Ortada 1080x1080 kare (y=420–1500). Siyah bantlar boş kalır.
 2. Bölüm 13,5–14,0 sn sürer. Sıra: diyalog (3–5 sahne) → isteğe bağlı tek bir ara kart → kanıt (2–3 görsel) en sonda. Kanıttan sonra diyalog hiç gelmez (0/30).

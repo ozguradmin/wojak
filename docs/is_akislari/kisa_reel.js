@@ -8,7 +8,7 @@
 //   konu:   'TOPIC: ...'                    (iddia, kişiler, yıl, yer, neden şimdi; viral kaynak varsa ekran görüntüsü yolu)
 //   refs:   'C2kkZ8BsngB, C4V3eMFM6lF, ...' (referans/ içindeki en yakın orijinaller; 3-5 tane)
 //   sp:     '<scratchpad>/uretim/<id>'      (araştırma, hakem çıktıları; repoya girmez)
-//   max_tur: 4                              (hakem turu üst sınırı)
+//   max_tur: 2                              (hakem turu üst sınırı)
 //   ozel:   ''                              (isteğe bağlı: sahibin bu bölüm için notları, tasarım önerisi)
 // }
 
@@ -28,16 +28,17 @@ if (!A.id || !A.konu || !A.sp) throw new Error('args.id, args.konu ve args.sp ge
 const ID = A.id
 const D = A.sp
 const REFS = A.refs || 'C2kkZ8BsngB, C4V3eMFM6lF, C2FriLUM2DR, C12OZjesdVM, C3DeLN1sU7O'
-const MAX = A.max_tur || 4
+const MAX = A.max_tur || 2   // 23.12: hakem puanı izlenmeyle ilişkisiz; en çok 2 tur
 
 const CONTEXT = `Context: we produce 14 s reels for the Instagram account @tarihselwojak (~465K followers; YouTube Shorts copy).
-The owner rated our first attempts 3/10; after we measured the golden-era originals frame by frame (docs/STIL.md is THE spec) and
-remade them, the owner approved four house examples: teslim/van-depremi-azra-bebek, teslim/canakkale-kayip-tabur,
-teslim/kiz-kulesi-efsanesi, teslim/talidomit-turkiye (episodes/<id>/episode.yaml shows how each is built). Every new reel must be at
-least that good. Repo: /home/user/wojak. Read CLAUDE.md, docs/STIL.md fully, docs/OGRENILENLER.md (owner table, §3 failure modes,
-§4 checklist), docs/KONSEPT.md §2-5, docs/INSTAGRAM_ANALIZ.md §5-6, docs/GUNDEM.md §5 and §7, docs/URETIM_REHBERI.md.
+FORMAT SINCE 24 DEC 2026: every new episode is FULL SCREEN with VERY SHORT LINES (layout: full). THE spec is docs/STIL.md §T plus
+docs/KISA_REEL_EL_KITABI.md §6-§8; the older square-format measurements (STIL §0-§15) apply only where §T does not change them. Older
+episodes in teslim/ show how faces, licences and sources are handled, but their layout, line length and timing are out of date.
+Repo: /home/user/wojak. Read CLAUDE.md, docs/STIL.md §T, docs/KISA_REEL_EL_KITABI.md fully, docs/OGRENILENLER.md (owner table, §3
+failure modes), docs/GUNDEM.md §5 and §7, docs/URETIM_REHBERI.md.
 Originals (720x1280 mp4): /home/user/wojak/referans/<code>.mp4; topics in data/instagram_reels.csv.
-Renderer facts: video/audio start at 0.000 and cuts sit on the 0.5 s grid; text is placed 55 px above the speaker's head (visible ink).
+Renderer facts (layout: full): it places head, text and evidence itself; the head top is always at y=750, the text sits right above it;
+never write height, text_y or text_size. frames also writes serit_telefon.jpg, our frames under an approximate Shorts interface.
 episode.yaml extra fields: cover_scene (1-based scene for kapak.jpg) + cover_at (0-1); telif_notu (owner-facing licence note for
 img/telifli/ images); ek_maddeler (extra owner checklist lines); uzun_video (YouTube link of the long version, when it exists).
 Copyrighted evidence (news agency/newspaper/TV/YouTube/artwork) goes in episodes/<id>/img/telifli/ (git-ignored; the owner decides the
@@ -76,11 +77,11 @@ ${TOPIC}
 You are the asset hunter for this episode. Work in ${D}/arastirma/gorseller/ (downloads, contact sheets). Do NOT edit project files.
 LOOK at every candidate image you consider (open it; build contact sheets).
 Find and download candidates (record source page URL, author, licence for each):
-A. EVIDENCE (2-3 images used at the very END, full width): the real photo/document/clipping/headline of the event. Golden-era endings
-   are bold headlines/thumbnails or clippings: find one strong FINAL image that pays off the twist. Copyrighted is acceptable as the
+A. EVIDENCE (3 images used at the very END, full screen): real photos of the thing itself, today. The strongest one comes FIRST: a tight,
+   close view of the object the story is about; then the place; then another detail or angle. Short side >= 1000 px. Copyrighted is acceptable as the
    channel's practice (keep the source URL; it goes to img/telifli/ and the owner decides).
-B. BACKGROUND: ONE real colour photo of the real place (or a close equivalent) for all dialogue scenes (CC/PD preferred, >= 1080 px
-   short side, natural colours). Give 3 ranked options (tools/bg_ara.py helps).
+B. BACKGROUND: ONE real colour photo of the real place (or a close equivalent) for all dialogue scenes (CC/PD preferred, uncropped
+   wide source, >= 1010 px high, natural colours; its recognisable part must survive a 9:16 crop and sit in the upper half). Give 3 ranked options (tools/bg_ara.py helps).
 C. CHARACTERS (clean flat MS-Paint wojak family only, READY-MADE clothed drawings): python tools/wojak_site.py search/sheet/get and
    python tools/wojak_lib.py search/sheet/get (search by role + costume + era, never by nationality: "Turkey"-tagged library images are
    mostly political caricatures). Check assets/kit/* (klasik and others have face variants). For each of the two speakers propose a
@@ -99,11 +100,15 @@ house examples in teslim/.
 Design (decide yourself, justify in the report): the channel's hit pattern is dramatic irony + a "wait, what?!" twist with a face
 variant; 17 of the 19 10M+ reels are Turkey-set. Victims are real people: no mockery, no gore; the twist must never ridicule
 disability or grief. Roles may be dramatized; real people get no invented specific claims beyond the sources.
-HARD RULES (docs/STIL.md; renderer defaults already match it, do not override them):
-- 13.5-14.0 s, all durations multiples of 0.5 s; dialogue 2.0-3.0 s (first 2.5-3.0); optional single forward-time card 1.5 s; 2-3
-  evidence images at the very END (1.5 s each, last may be 2.0); nothing after evidence.
-- Two speakers in the same place and time; A always left, B always right; one character per dialogue scene; present tense, first
-  person, colloquial Turkish; 1-11 words (median 5); no '.' or '…'; twist = same character, same box, face variant.
+HARD RULES (docs/STIL.md §T; renderer defaults already match it, do not override them):
+- layout: full. Total 13.9 s (12.9 for a short story), never a whole second; durations multiples of 0.1 s; line = words / 3.5 + 0.4 s
+  (1.2-2.6, first line <= 2.4); optional single forward-time card ~1.2 s; 3 evidence photos at the very END (1.2-2.0 s each, the
+  strongest first); nothing after evidence.
+- 4-6 lines, most 3-4 words, never more than 6, at most 22 words in total. Two ordinary people in the middle of the event: they shout,
+  warn, beg, confess; they never explain. First line = a danger, a ban or something impossible. Keep the danger and the key of the
+  story in the lines (who is in danger and why). Last line = same character, changed face, a new loss or turn, cut off at the moment
+  of dread; it never describes the photo that follows. No trailing period; '...' and '!' are fine. No word that gets a censor star.
+- A always left, B always right; one character per dialogue scene; present tense, first person, colloquial Turkish; no proper names.
 - Clean flat MS-Paint wojak only, ready-made clothed; LOOK at every PNG and register the direction THE FILE ITSELF faces (nose
   and pupils as drawn; not where it should look, the renderer mirrors): python -m wojak yon <png> --yon sag|sol|on. Never write
   faces: in episode.yaml. After render run python -m wojak bakis episodes/${ID} and look at out/${ID}/kareler/bakis.jpg: the left
@@ -116,28 +121,29 @@ HARD RULES (docs/STIL.md; renderer defaults already match it, do not override th
   comment, Hidden Words reminder, related long video); cover_scene = the strongest frame.
 - Do not edit code under wojak/ or tools/ (report bugs instead). Do not touch other episodes. Do not commit.
 Work loop: python -m wojak check episodes/${ID} (no [stil] warnings) -> python -m wojak frames episodes/${ID} -> LOOK -> python -m wojak
-render episodes/${ID} -> python -m wojak teslim episodes/${ID}. Then build ${D}/yanyana.jpg (our frames at 0.5, 3.0, 6.0, 9.0, 11.5,
-13.0 s next to 2 originals at the same scale) and look at it honestly, plus 1:1 crops of every face. Write your full report to
+render episodes/${ID} -> python -m wojak teslim episodes/${ID}. Then look honestly at out/${ID}/kareler/serit_telefon.jpg and at 1:1
+crops of every face. Write your full report to
 ${D}/son_uretici_raporu.md and return it: scene list (time, background, character+face, line), title, story text, sources, image
-licences, characters used (source ids), what you could not do, side-by-side sheet path.`
+licences, characters used (source ids), what you could not do.`
 
 const JUDGE_VISUAL = `${CONTEXT}
 
-You are an independent, harsh VISUAL-FIDELITY judge for episode ${ID} (teslim/${ID}/${ID}.mp4, kapak.jpg). Do NOT edit any project
+You are an independent, harsh VISUAL judge for episode ${ID} (teslim/${ID}/${ID}.mp4, kapak.jpg). Do NOT edit any project
 files; work only in ${D}/hakem/<ROUND>/gorsel/. Producer report: ${D}/son_uretici_raporu.md.
-Method (mandatory): extract frames every 0.5 s from our reel and from at least 3 of these originals: ${REFS} (always include
-C2kkZ8BsngB and C4V3eMFM6lF); also compare with the approved teslim/van-depremi-azra-bebek reel. Build same-scale side-by-side sheets
-(the 1080 square at identical scale) plus zoomed crops of every character face next to the originals' characters, and LOOK carefully.
-Measure what you claim (text block centre and gap above the head, character height and centre x, background luminance/saturation/
-softness, evidence size and placement, cut times via frame difference, in-scene motion). Run python -m wojak check episodes/${ID}
-and python -m wojak bakis episodes/${ID}, then open out/${ID}/kareler/bakis.jpg: every face (nose and pupils) must point INTO the
-frame (left character -> right, right character -> left); any face looking toward the frame edge is a MUST.
-Score 1-10: 10 = indistinguishable from a golden-era original; 8 = a long-time follower would notice nothing off at normal phone
-viewing; 6 = a decent imitation; 4 = obviously not the channel. Sub-scores: format/timing/text, characters (flat MS-Paint wojak
-family, ready-made costume fit, size, inward gaze, visible face-variant change at phone size), background, evidence, cover. The
-overall is capped by the weakest visible element. Then list concrete fixes ordered by impact, MUST or SHOULD, with exact
-values/assets/paths, achievable with the repo's tools (no code edits under wojak/). Return overall, scores, fixes, blockers (empty if
-none).`
+Do NOT compare with the old square reels: no black bars, large text, short lines, '...' and full-screen photos are the intended new form.
+Method (mandatory): extract one frame per scene plus the very first frame; run python -m wojak check episodes/${ID}, python -m wojak
+frames episodes/${ID} and python -m wojak bakis episodes/${ID}; open serit_telefon.jpg (our frames under an approximate Shorts
+interface) and bakis.jpg, plus a crop of every character face, and LOOK at phone size (390 px wide). Measure what you claim.
+Check: (1) FIRST FRAME: within half a second a stranger sees who speaks, reads the line and recognises the kind of place; the visible part
+of the background is not dark or empty. (2) Text and face are never under the Shorts buttons, title or outside the frame; at most two
+balanced rows. (3) Faces: flat ready-made wojak family, costume fits era and role, same head size, gaze INTO the frame (left character
+-> right, right character -> left; any face looking toward the frame edge is a MUST), and the last line's face visibly differs at phone
+size. (4) Evidence: three different real photos, the strongest first, the subject inside the crop and recognisable at 390 px, no modern
+clutter that breaks the story. (5) Scenes static, hard cuts, no effect, no label, watermark on every frame, total not a whole second.
+Score 1-10: 10 = stops the thumb at first sight and shows no flaw; 8 = a follower finds nothing odd at normal phone viewing; 6 =
+understandable but dull or careless; 4 = something is unreadable or wrong. The overall is capped by the weakest visible element. Then
+list concrete fixes ordered by impact, MUST or SHOULD, with exact values/assets/paths, achievable with the repo's tools (no code edits
+under wojak/). Return overall, scores, fixes, blockers (empty if none).`
 
 const JUDGE_FOLLOWER = `${CONTEXT}
 
@@ -147,12 +153,16 @@ You are an independent, harsh judge with a different lens: a long-time TURKISH f
 Episode ${ID}. Do NOT edit any project files; work only in ${D}/hakem/<ROUND>/takipci/. Producer report: ${D}/son_uretici_raporu.md;
 research: ${D}/arastirma/olgular.md.
 Method (mandatory): watch our reel as a sequence (a frame per scene at mid-scene, lines in order at real durations) and do the same
-for at least 3 of: ${REFS}; read docs/STIL.md §3 and §14. Judge in Turkish-native terms: hook within 1 s; every line sounds like real
-spoken Turkish (register, word order, no translationese, no narration, no '.' or '…'); A/B exchange; does the last dialogue line land
-as a "wait, what?!" with a face variant; topic pull and comment bait (title per KONSEPT §4, not AI slop; caption). STORY CHECK
+for the older hits listed in the handbook §7 (story construction only; their long lines are out of date). Judge in Turkish-native terms:
+hook within 1 s; every line sounds like something a person would really shout, beg or whisper there (register, word order, no
+translationese, no narration, no explaining); 4-6 lines of at most 6 words; tension rises in the middle lines; the last line brings a new
+loss or turn with a changed face and does not describe the photo that follows; topic pull and comment bait (title <= 60 characters, not
+AI slop; the closing question has two sides). NEVER ask for longer lines: if something is unclear, give an equally short replacement.
+STORY CHECK
 (23.12, tested on the real view data of 61 episodes). Each miss is a MUST: (1) NO proper name (person, dynasty, nation, institution,
-place) in any dialogue line; (2) the last frame is today's real photo of the place or object the story is about, and a visitor can
-still see it in Turkey; (3) a viewer who has never heard the legend understands what happened from the lines alone. SHOULD: the FIRST
+place) in any dialogue line; (2) the first evidence photo is today's real photo of the place or object the story is about, and a visitor can
+still see it in Turkey; (3) a viewer who has never heard the legend understands from the lines who is in
+danger and what happened. SHOULD: the FIRST
 line alone stops the scroll (an ordinary person, a concrete danger, ban or impossibility); one visible object is set up early and
 changes meaning at the end; an ordinary unnamed person's life or loved one is in danger, or the trace itself is eerie; an
 irreversible mistake or injustice; a last line of regret or horror that works even when heard alone, not an information question.
@@ -160,8 +170,8 @@ Say plainly if the topic itself is weak: a well-made reel on a weak topic gets n
 URLs in 'sources' and verify at least 5 key facts used on screen, in the title and in the story text (names, years, positions,
 numbers); flag contradictions between lines, evidence, title and story text; check that contested claims are phrased safely; respect
 toward victims. Story text: 150-250 words, encyclopedic first sentence, chronological, ends with a question; Turkish spelling/grammar
-(also teslim/${ID}/metinler/*.txt after censoring). Score 1-10 with the same anchors (10 = as gripping as a golden-era original;
-8 = a follower would notice nothing off). List concrete fixes ordered by impact, MUST/SHOULD, with exact new Turkish
+(also teslim/${ID}/metinler/*.txt after censoring). Score 1-10 (10 = you would watch it twice and send it to a friend; 8 =
+a follower would notice nothing off; 6 = clear but dull). List concrete fixes ordered by impact, MUST/SHOULD, with exact new Turkish
 lines/titles/texts. Return overall, scores, fixes, blockers (empty if none).`
 
 const FIX = `${CONTEXT}
@@ -183,14 +193,15 @@ Fixes:
 <FFIX>
 
 Apply every blocker and MUST fix, then the SHOULD fixes unless one breaks a HARD RULE or the facts (then explain). Where the judges
-conflict, follow what the golden-era originals do (look). Keep everything the judges praised; never undo an earlier round's fix.
-HARD RULES: 13.5-14.0 s, durations multiples of 0.5 s; dialogue 2.0-3.0 s; optional single forward-time card 1.5 s; 2-3 evidence
-images at the very END; A always left, B always right, one character per dialogue scene, present tense, colloquial, 1-11 words, no
-'.' or '…'; twist = same character, same box, face variant; clean flat ready-made MS-Paint wojak only, gaze registered; one real
+conflict, follow docs/STIL.md §T. Keep everything the judges praised; never undo an earlier round's fix.
+HARD RULES: layout: full; total 13.9 (or 12.9) s, durations multiples of 0.1 s; 4-6 lines of at most 6 words, at most 22 words in total,
+never lengthen a line to satisfy a judge; optional single forward-time card ~1.2 s; 3 evidence photos at the very END, the strongest
+first; A always left, B always right, one character per dialogue scene, colloquial, no trailing period, no proper names; the last line
+has a changed face; clean flat ready-made MS-Paint wojak only, gaze registered; one real
 colour background (max 2); no zoom/shake/flash/pop/sfx/label/banner; music per the handbook §6 order (klasik every other episode, otherwise the topic's mood); facts never contradicted; story text 150-250 words
 ending with a question; licences in sources/credits; copyrighted evidence in img/telifli/ with telif_notu. No code edits under
 wojak/ or tools/; no other episodes; no commit.
-Work loop: check (no [stil] warnings) -> frames -> LOOK -> render -> teslim; rebuild ${D}/yanyana.jpg and look at it. Overwrite
+Work loop: check (no [stil] warnings) -> frames -> LOOK -> render -> teslim and look at serit_telefon.jpg. Overwrite
 ${D}/son_uretici_raporu.md with your full report and return it.`
 
 const SCORE = {

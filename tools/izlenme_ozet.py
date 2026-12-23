@@ -8,6 +8,12 @@
     kat = bölümün ilk 48 saatteki izlenmesi / aynı biçimdeki (2B ya da 3B) en yakın 14 komşu bölümün medyanı
 Ham izlenmeye bakmak yanıltır: kanal dönem dönem daha az gösteriliyor; `kat` konunun kendi gücünü gösterir.
 kat 3 ve üstü = tutan konu (kardeşini yap); 0,6 ve altı = tutmayan tür (seçme).
+
+24.12: iki ölçü daha.
+    kaldı = akışta karşısına çıkıp kaydırmadan izleyenlerin tahmini yüzdesi (Studio'daki "kaldı"; ±3 puan). İlk repliği ve ilk
+            kareyi ölçer: 65 ve üstü iyi, 55'in altı kötü. Veri yayından 2-3 gün sonra gelir.
+    kaçış = son bölümlerde ilk replikte ve ondan sonraki en kötü sahnede saniyede giden izleyici (`tutma.csv` + bölümün
+            süreleri). İlk replikte %7-8, sonrasında %3-4,5 olağandır; üstündeki replik uzun ya da boş demektir.
 """
 from __future__ import annotations
 
@@ -16,6 +22,46 @@ import csv
 import statistics as st
 import sys
 from pathlib import Path
+
+BOLUMLER = Path(__file__).resolve().parent.parent / "episodes"
+
+
+def bolum_yaml(ad: str) -> dict:
+    """Bölümün düzeni ve sahne süreleri; dosya yoksa boş."""
+    yol = BOLUMLER / ad / "episode.yaml"
+    if not yol.exists():
+        return {}
+    import yaml
+    try:
+        return yaml.safe_load(yol.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        return {}
+
+
+def egriler(depo: Path) -> dict[str, list[int]]:
+    yol = (depo if depo.is_dir() else depo.parent) / "tutma.csv"
+    if not yol.exists():
+        return {}
+    with open(yol, encoding="utf-8-sig", newline="") as f:
+        return {r["bolum"]: [int(x) for x in r["egri"].split()] for r in csv.DictReader(f)}
+
+
+def kacis(egri: list[int], sahneler: list[dict]) -> list[tuple[float, dict]]:
+    """Sahne başına saniyede kaybedilen izleyici yüzdesi. Eğri videonun süresine oranla ölçülüdür; YouTube süreyi yukarı
+    yuvarladığı için (14,0 -> 15) son noktalar videonun bitiminden sonrasını gösterir, payda o yüzden yuvarlanmış süredir."""
+    import math
+    toplam = sum(float(s.get("duration", 0)) for s in sahneler)
+    if not toplam or len(egri) < 20:
+        return []
+    olcek = math.floor(toplam + 1)
+    al = lambda sn: egri[min(len(egri) - 1, max(0, round(sn / olcek * (len(egri) - 1))))]
+    out, t = [], 0.0
+    for s in sahneler:
+        d = float(s.get("duration", 0))
+        a, b = al(t), al(t + d)
+        out.append((100 * (a - b) / a / d if a and d else 0.0, s))
+        t += d
+    return out
 
 
 def sayi(x: str) -> float | None:
@@ -42,7 +88,8 @@ def oku(depo: Path) -> list[dict]:
         # 48 saatlik ölçü yoksa: 2 günden genç videoda bugünkü sayı alt sınırdır (işaretlenir), eskide ölçü yok
         genc = ilk48 is None and yas < 2.2
         out.append({**r, "_v": ilk48 if ilk48 is not None else (toplam if genc else None), "_top": toplam, "_yas": yas,
-                    "_genc": genc, "_3b": r["bolum"].startswith("3d-"), "_sn": sayi(r.get("ort_izleme_sn", ""))})
+                    "_genc": genc, "_3b": r["bolum"].startswith("3d-"), "_sn": sayi(r.get("ort_izleme_sn", "")),
+                    "_kaldi": sayi(r.get("kaldi_tahmini", "") or ""), "_apv": sayi(r.get("ort_izleme_yuzde", ""))})
     out.sort(key=lambda r: r["yayin"])
     return out
 
@@ -68,8 +115,8 @@ def main() -> int:
     olcum = [r for r in rows if r.get("_kat")]
 
     def satir(r: dict) -> str:
-        sn = f"{r['_sn']:4.1f} sn" if r["_sn"] else "   -   "
-        return (f"  {r['_kat']:5.1f}x  48s {bin_(r['_v'], 7)}{'+' if r['_genc'] else ' '} toplam {bin_(r['_top'], 8)}  {sn}  "
+        kal = f"kaldı %{r['_kaldi']:.0f}" if r["_kaldi"] else "kaldı  - "
+        return (f"  {r['_kat']:5.1f}x  48s {bin_(r['_v'], 7)}{'+' if r['_genc'] else ' '} toplam {bin_(r['_top'], 8)}  {kal}  "
                 f"{'3B' if r['_3b'] else '2B'}  {r['yayin'][:10]}  {r['bolum']}: {r['baslik'][:64]}")
 
     for ad, tur in (("2B", False), ("3B", True)):
@@ -77,6 +124,21 @@ def main() -> int:
         if g:
             son = g[-10:]
             print(f"{ad}: {len(g)} bölüm, 48 saat medyanı {bin_(st.median(g))}, son {len(son)} bölümün {bin_(st.median(son))}")
+    # 24.12'den beri yeni düzen (layout: full) eski kare düzenle ayrı ayrı izlenir: biçim işe yaradı mı?
+    iki = [r for r in rows if not r["_3b"]]
+    for r in iki:
+        r["_tam"] = bolum_yaml(r["bolum"]).get("layout") == "full"
+    tam = [r for r in iki if r["_tam"]]
+    if tam:
+        def med(g, k):
+            v = [r[k] for r in g if r[k]]
+            return f"{st.median(v):.0f}" if v else "-"
+        eski = [r for r in iki if not r["_tam"]][-30:]
+        for ad, g in ((f"Tam ekran, {len(tam)} bölüm", tam), (f"Eski kare, son {len(eski)} bölüm", eski)):
+            v48 = [r["_v"] for r in g if r["_v"] and not r["_genc"]]
+            print(f"  {ad}: 48 saat medyanı {bin_(st.median(v48)) if v48 else '-'}, kaldı %{med(g, '_kaldi')}, izlenme yüzdesi %{med(g, '_apv')}")
+        if len(tam) < 10:
+            print("  (10 tam ekran bölümden önce karar verme: tek video konusuna göre 20 kat oynuyor)")
     sirali = sorted(olcum, key=lambda r: -r["_kat"])
     print(f"\nTUTANLAR (kat en yüksek {a.ilk}): ortak yanlarını bul, kardeşini yap (el kitabı §5)")
     print("\n".join(satir(r) for r in sirali[: a.ilk]))
@@ -84,6 +146,18 @@ def main() -> int:
     print("\n".join(satir(r) for r in sirali[-a.ilk:]))
     print("\nSON 7 BÖLÜM (alt tür tekrarına bak)")
     print("\n".join(satir(r) if r.get("_kat") else f"     -   {r['yayin'][:10]}  {r['bolum']}: {r['baslik'][:64]}" for r in rows[-7:]))
+    eg = egriler(a.depo)
+    kac = []
+    for r in reversed(iki):
+        if r["bolum"] in eg and len(kac) < 7:
+            k = kacis(eg[r["bolum"]], bolum_yaml(r["bolum"]).get("scenes") or [])
+            if k:
+                kac.append((r, k[0][0], max(k[1:-1] or k, key=lambda x: x[0])))
+    if kac:
+        print("\nKAÇIŞ (son bölümler, saniyede giden izleyici): ilk replik | sonrasındaki en kötü sahne")
+        for r, ilk, (oran, s) in kac:
+            ne = s.get("text") or ("kanıt fotoğrafı" if s.get("type") == "evidence" else s.get("type"))
+            print(f"  %{ilk:4.1f} | %{oran:4.1f}  {r['bolum']}: \"{' '.join(str(ne).split())}\"")
     return 0
 
 

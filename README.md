@@ -60,7 +60,8 @@ episode.yaml ──► sahne kompozisyonu (Pillow) ──► kare kare animasyon
    └──► paylasim.md + metinler/*.txt: Instagram açıklaması (hikâye dahil), YouTube başlık/açıklama/sabit yorum, TikTok
 ```
 
-- **Format:** 1080x1920 siyah tuval, ortada 1080x1080 görsel (altın dönem videolarından ölçüldü).
+- **Format:** 24.12.2026'dan beri tam ekran (`layout: full`, `wojak/tam.py`, ölçüler STIL §T): geniş gerçek fotoğraf, büyük yüz, büyük yazı, kısa replik.
+  Eski bölümler `layout: square`: 1080x1920 siyah tuval, ortada 1080x1080 görsel (altın dönem videolarından ölçüldü).
 - **Yazı:** Poppins Bold Italic, beyaz + siyah kontur (orijinallerle birebir eşleşiyor), dengeli satır kırma.
 - **Sahne tipleri:** `dialog` (arka plan + karakter + replik), `card` ("Bir süre sonra"), `evidence` (gerçek fotoğraflar, 1-4'lü ızgara, haber bandı/etiket).
 - **Sansür:** `wojak/censor.py` — başlık ve sabit yorumda hassas kelimeler (`*ldürüldü`, `c!nayet`, `t3c4v*z`).

@@ -16,6 +16,7 @@ from . import config
 
 SCENE_TYPES = {"dialog", "card", "evidence", "image"}
 TEXT_STYLES = {"outline", "bubble", "bubble_dark", "none"}
+LAYOUTS = {"square", "full"}
 
 
 class EpisodeError(ValueError):
@@ -33,6 +34,7 @@ class Character:
     faces: str | None = None     # PNG'nin KENDİ baktığı yön (right/left/front; sag/sol/on), olması gereken yön değil;
                                  # data/karakter_yon.json'da kayıt varsa kayıt geçerli (kısa reel)
     pop: bool = False            # sahne başında "pop-in" (altın dönemde YOK: sabit görüntü, sert kesme)
+    olcek: float = 1.0           # yalnız layout: full; otomatik boyun çarpanı (baş küçük ya da büyük kaldıysa 0.85-1.25)
 
 
 @dataclass
@@ -59,6 +61,7 @@ class Scene:
     darken: float = 0.0          # 0..1 arka planı karart
     blur: float = config.BG_BLUR  # arka plan yumuşatma (px; altın dönem fotoğrafları yumuşak, karakter keskin)
     grayscale: bool = False
+    kirp: bool = True            # yalnız layout: full kanıtı; belge, gazete, harita için false (kırpılmaz)
     shake: float = 0.0           # 0 = yok; 6-14 px dramatik sarsıntı
     flash: bool = False          # sahne başında beyaz flaş
     banner: str | None = None    # kanıt sahnesi haber bandı
@@ -84,7 +87,7 @@ class Episode:
     dir: Path
     title: str
     scenes: list[Scene]
-    layout: str = "square"       # square | full
+    layout: str = "square"       # square (eski: ortada kare, üstte altta siyah bant) | full (tam ekran, wojak/tam.py)
     watermark: str | None = config.WATERMARK
     top_text: str | None = None
     music: Music | None = None
@@ -232,6 +235,9 @@ def load(path: str | Path) -> Episode:
             m["ad"], m["file"] = ad, str(kisa)
         m["file"] = _resolve(base, m["file"], "music")
         music = Music(**m)
+    layout = str(raw.get("layout") or "square")
+    if layout not in LAYOUTS:
+        raise EpisodeError(f"bilinmeyen layout '{layout}' (geçerli: {sorted(LAYOUTS)})")
     kanal = str(raw.get("kanal") or "tr")
     if kanal not in config.KANALLAR:
         raise EpisodeError(f"bilinmeyen kanal '{kanal}' (geçerli: {sorted(config.KANALLAR)})")
@@ -240,7 +246,7 @@ def load(path: str | Path) -> Episode:
         dir=base,
         title=raw.get("title", base.name),
         scenes=scenes,
-        layout=raw.get("layout", "square"),
+        layout=layout,
         watermark=raw.get("watermark", config.KANALLAR[kanal]["watermark"]),
         top_text=raw.get("top_text"),
         music=music,

@@ -1,4 +1,6 @@
 > Her oturumda okunacak dosya artık docs/KISA_REEL_EL_KITABI.md; bu dosya ihtiyaç halinde başvuru içindir.
+> **24.12.2026'dan beri biçim tam ekran ve kısa repliktir (STIL §T).** Buradaki kare düzen, 0,5 sn ızgarası, 14 sn, replik uzunluğu ve kanıt
+> genişliği maddeleri eski biçimindir; onlara uyma.
 > Oturum oturum "Ek dersler" notları `docs/arsiv/OGRENILENLER_oturum_notlari_2026-10.md` içinde; yeni dersler `docs/DERS_KUTUSU.md`'ye.
 
 # Öğrenilenler: kısa reel'de 3/10'dan 8/10'a

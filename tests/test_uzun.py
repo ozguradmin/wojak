@@ -1977,9 +1977,10 @@ def test_short_youtube_aciklamasi_hikayeyi_tasir():
     ep = load(KOK / "episodes/kiz-kulesi-efsanesi")
     t = pack.texts(ep)
     d = t["youtube_aciklama"]
-    assert d.startswith(t["youtube_baslik"]) and t["youtube_sabit_yorum"] in d
-    assert "sabit yorumda" not in d
-    assert d.index(t["youtube_sabit_yorum"]) < d.index("Görseller:") < d.index("#shorts")
+    paragraflar = t["youtube_sabit_yorum"].split("\n\n")   # yorumda soru en başta, açıklamada sonda (24.12)
+    assert d.startswith(t["youtube_baslik"]) and all(p in d for p in paragraflar)
+    assert paragraflar[0].endswith("?") and "sabit yorumda" not in d
+    assert max(d.index(p) for p in paragraflar) < d.index("Görseller:") < d.index("#shorts")
     assert len(d) <= pack.LIMITS["youtube_desc"]
     uzun = dict(t, youtube_aciklama="x" * 5001)
     assert [w for w in pack.warnings(uzun) if "5000" in w]

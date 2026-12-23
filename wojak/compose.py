@@ -197,6 +197,9 @@ def _overlay(ep: Episode, scene: Scene, box: int, char_tops: list[int] | None = 
 
 
 def build_layers(ep: Episode, scene: Scene, box: int = config.BOX) -> Layers:
+    if ep.layout == "full":
+        from . import tam
+        return tam.build_layers(ep, scene)
     if scene.type == "card":
         bg = Image.new("RGBA", (box, box), (0, 0, 0, 255))
     elif scene.type == "evidence":

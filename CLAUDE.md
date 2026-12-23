@@ -23,8 +23,9 @@ with the house-sound engine `tools/ev_sesi/`). Which mood for which topic: `docs
 The production pipeline for **@tarihselwojak** (Instagram ~465K followers, plus YouTube): Turkish "olay"
 videos told with wojak characters (history, mysteries, legends, carefully handled current events).
 
-- **Short reels:** 14 s, 1080x1920, measured "golden-era" style. Four approved episodes are the reference
-  set: `van-depremi-azra-bebek`, `canakkale-kayip-tabur`, `kiz-kulesi-efsanesi`, `talidomit-turkiye`
+- **Short reels (since 24.12.2026):** 1080x1920 FULL SCREEN (`layout: full`), 4-6 very short lines (max 6 words), three real
+  photos at the end, 13.9 s in total. Spec: `docs/STIL.md` §T and `docs/KISA_REEL_EL_KITABI.md` §6-§8. The older square,
+  measured "golden-era" style (`layout: square`) stays only for existing episodes. Its four approved episodes: `van-depremi-azra-bebek`, `canakkale-kayip-tabur`, `kiz-kulesi-efsanesi`, `talidomit-turkiye`
   (`derinkuyu` and `dyatlov-gecidi` are old-style first attempts; `nusret-mayin-gemisi` was dropped).
 - **Long-form YouTube (in progress):** 8-10 min, 1920x1080 30 fps, -14 LUFS, narrator Murat + second voice
   Aylin (Cartesia sonic-3), constant motion. First video: the long version of `talidomit-turkiye`.

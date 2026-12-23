@@ -87,7 +87,8 @@ def cmd_bakis(a) -> None:
     for i, s in enumerate(ep.scenes):
         if s.type != "dialog" or not s.chars:
             continue
-        im = Image.open(render.still(ep, i, out_dir / f"bakis_{i + 1:02d}.jpg", at=0.9, square=True)).resize((w, w))
+        im = Image.open(render.still(ep, i, out_dir / f"bakis_{i + 1:02d}.jpg", at=0.9, square=True))
+        im = im.resize((w, round(w * im.height / im.width)))
         c = s.chars[0]
         cx = c.x if c.x is not None else {"left": 0.2, "right": 0.8}.get(c.side, 0.5)
         hedef = "SAGA" if cx < 0.42 else "SOLA" if cx > 0.58 else "ONE/serbest"
@@ -96,7 +97,7 @@ def cmd_bakis(a) -> None:
         kutular.append(im)
     if not kutular:
         sys.exit("diyalog sahnesi yok")
-    sayfa = Image.new("RGB", (w * len(kutular), w), "black")
+    sayfa = Image.new("RGB", (w * len(kutular), kutular[0].height), "black")
     for i, im in enumerate(kutular):
         sayfa.paste(im, (i * w, 0))
     sayfa.save(out_dir / "bakis.jpg", quality=88)
@@ -156,12 +157,18 @@ def cmd_frames(a) -> None:
              for i in range(len(ep.scenes))]
     # Hepsini tek bir şeritte birleştir (hızlı göz kontrolü için)
     ims = [Image.open(p) for p in paths]
-    w = 360
-    strip = Image.new("RGB", (w * len(ims), w), "black")
+    w, h = 360, round(360 * ims[0].height / ims[0].width)
+    strip = Image.new("RGB", (w * len(ims), h), "black")
     for i, im in enumerate(ims):
-        strip.paste(im.resize((w, w)), (i * w, 0))
+        strip.paste(im.resize((w, h)), (i * w, 0))
     strip.save(out_dir / "serit.jpg", quality=88)
     print(f"-> {out_dir}/serit.jpg")
+    if ep.layout == "full":   # aynı şerit Shorts arayüzünün altında: yüz ve yazı örtülüyor mu
+        from . import tam
+        for i, im in enumerate(ims):
+            strip.paste(tam.telefon(im).resize((w, h)), (i * w, 0))
+        strip.save(out_dir / "serit_telefon.jpg", quality=88)
+        print(f"-> {out_dir}/serit_telefon.jpg  (Shorts düğmeleri ve başlığı yaklaşık yerinde)")
 
 
 def cmd_paket(a) -> None:

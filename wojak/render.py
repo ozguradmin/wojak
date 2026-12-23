@@ -42,13 +42,13 @@ class SceneRenderer:
         z = 1 + (self.scene.zoom - 1) * ease_in_out(t)
         if abs(z - 1) < 1e-4:
             return self.layers.bg.copy()
-        b = self.box
-        w = b / z
+        bw, bh = self.layers.bg.size   # kare düzende BOX x BOX, tam ekranda 1080x1920
+        w, h = bw / z, bh / z
         px, py = self.scene.pan
-        cx = b / 2 + px * (b - w) / 2
-        cy = b / 2 + py * (b - w) / 2
-        region = (cx - w / 2, cy - w / 2, cx + w / 2, cy + w / 2)
-        return self.layers.bg.resize((b, b), Image.BILINEAR, box=region)
+        cx = bw / 2 + px * (bw - w) / 2
+        cy = bh / 2 + py * (bh - h) / 2
+        region = (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
+        return self.layers.bg.resize((bw, bh), Image.BILINEAR, box=region)
 
     def frame(self, i: int) -> Image.Image:
         sc = self.scene
@@ -80,9 +80,9 @@ class SceneRenderer:
             dx, dy = self.rng.uniform(-amp, amp), self.rng.uniform(-amp, amp)
             shaken = Image.new("RGBA", im.size, (0, 0, 0, 255))
             z = 1 + 2 * sc.shake / self.box  # kenar boşluğu görünmesin
-            big = im.resize((round(self.box * z),) * 2, Image.BILINEAR)
-            off = (big.width - self.box) // 2
-            shaken.paste(big, (round(-off + dx), round(-off + dy)))
+            big = im.resize((round(im.width * z), round(im.height * z)), Image.BILINEAR)
+            ox, oy = (big.width - im.width) // 2, (big.height - im.height) // 2
+            shaken.paste(big, (round(-ox + dx), round(-oy + dy)))
             im = shaken
         if sc.flash and sec < self.FLASH_SEC:
             a = int(255 * (1 - sec / self.FLASH_SEC))
@@ -102,7 +102,7 @@ def _fill_bg(box_img: Image.Image) -> Image.Image:
 
 
 def _canvas_frame(box_img: Image.Image, top: Image.Image | None, square: bool, fill: bool = False) -> bytes:
-    if square:
+    if square or box_img.height == config.CANVAS_H:   # tam ekran kare zaten tuvalin kendisi
         return box_img.convert("RGB").tobytes()
     canvas = _fill_bg(box_img) if fill else Image.new("RGB", (config.CANVAS_W, config.CANVAS_H), (0, 0, 0))
     canvas.paste(box_img.convert("RGB"), (0, config.BOX_Y))
@@ -118,7 +118,10 @@ def render(ep: Episode, out_dir: Path | None = None, *, square: bool = False, fp
     square=True -> 1080x1080 (IG akış/gönderi); aksi halde 1080x1920 (Reels/Shorts).
     preview=True -> yarım çözünürlük, hızlı ön izleme.
     fill=True -> üst/alt siyah bantlar karenin bulanık hâliyle dolar (kenarlık A/B testi).
+    layout: full bölümlerde ikisi de yok: tuvalin tamamı zaten dolu.
     """
+    if ep.layout == "full" and (square or fill):
+        raise RuntimeError("--square ve --dolgu yalnız kare düzende (layout: square); bu bölüm tam ekran")
     if shutil.which("ffmpeg") is None:
         raise RuntimeError("ffmpeg bulunamadı (apt install ffmpeg)")
     out_dir = Path(out_dir or config.OUT / ep.id)
@@ -162,6 +165,8 @@ def render(ep: Episode, out_dir: Path | None = None, *, square: bool = False, fp
 def still(ep: Episode, scene_index: int, out: Path, at: float = 0.6, square: bool = False,
           fill: bool = False) -> Path:
     """Tek bir sahneden kare (kapak/ön izleme) çıkarır."""
+    if ep.layout == "full":
+        square = fill = False
     sc = ep.scenes[scene_index]
     sr = SceneRenderer(ep, sc, config.BOX, config.FPS)
     i = min(sr.n - 1, round(at * sr.n))

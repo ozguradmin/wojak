@@ -1,22 +1,20 @@
 # BÖLÜM ŞABLONU — kopyala: python -m wojak new <bolum-id>
-# Ölçü kaynağı: docs/STIL.md (30 orijinal reel kare kare ölçüldü). `python -m wojak check` stil denetimi yapar.
+# Kurallar: docs/KISA_REEL_EL_KITABI.md §6-§8, ölçüler docs/STIL.md §T (24.12.2026: tam ekran, kısa replik).
 #
-# KALIP (orijinallerin 26/30'u): AYNI MEKÂNDA İKİ KİŞİ KONUŞUR
-#   A hep SOLDA, B hep SAĞDA; her diyalog sahnesinde yalnız o an konuşan görünür.
-#   Replikler şimdiki zaman, birinci ağız, günlük dil; anlatıcı/tarih/etiket YOK; nokta ve üç nokta YOK.
-#   1. replik = kanca (olay anından bir soru ya da masum/ironik niyet)
-#   son diyalog = ters köşe: aynı karakter, aynı kutu, YÜZ VARYANTI + "Bekle, ... neden ...?" tipi fark etme
-#   [isteğe bağlı] tek ara kart: yalnız ileri zaman atlaması ("Bir süre sonra", "Birkaç saat sonra")
-#   KANIT en sonda: 2-3 gerçek görsel, her biri 1,5 sn; son görsel tercihen Türkçe haber başlığı. Kanıttan sonra hiçbir şey yok.
-# SÜRE: toplam 13,5-14,0 sn; tüm süreler 0,5 sn'nin katı; diyalog 2,0-3,0 (ilk sahne 2,5-3,0); kart 1,5; kanıt 1,5.
-# GÖRÜNTÜ: tek arka plan fotoğrafı (en fazla 2, ikincisi karttan sonra), renkli, gerçek; zoom/sarsıntı/flaş/karartma/ses efekti YOK.
-# KARAKTER: kütüphaneden temiz düz çizim wojak (tools/wojak_site.py, tools/wojak_lib.py, assets/kit/klasik);
-#   bakış yönü kayıtlı olsun (python -m wojak yon <png> --yon sag|sol|on) — render içeri çevirir.
+# KALIP: AYNI YERDE İKİ KİŞİ, OLAYIN ORTASINDA. A hep SOLDA, B hep SAĞDA; ekranda yalnız konuşan görünür.
+#   4-6 replik, çoğu 3-4 kelime (en çok 6), hepsi en çok 22 kelime. Anlatıcı, tarih, etiket yok. Sonda nokta yok; "..." ve "!" olur.
+#   1. replik = tehlike, yasak ya da imkânsız bir şey. Son replik = değişmiş yüz, yeni bir kayıp ya da haber; fotoğrafı tarif etmez.
+#   [isteğe bağlı] tek kart: yalnız ileri zaman ("Bir süre sonra").
+#   KANIT en sonda: 3 gerçek fotoğraf, en güçlüsü ilk sırada. Sonrasında hiçbir şey yok.
+# SÜRE: toplam 13,9 sn (kısa hikâyede 12,9), 14,0 değil. Replik = kelime / 3,5 + 0,4 sn; kart 1,2; kanıt 1,2-2,0.
+# GÖRÜNTÜ: geniş kaynak fotoğraf (kareye kırpma, yüksekliği en az ~1010 px); height, text_y, text_size yazma, motor koyar.
+#   Zoom, sarsıntı, flaş, karartma, ses efekti, yapay zekâ görseli YOK.
 #
-# Tüm yollar bu klasöre göredir. Karakter: assets/characters/<isim>.png -> img: <isim>
+# Tüm yollar bu klasöre göredir. Karakter: assets/characters/<isim>.png -> img: <isim>. Bakış yönü kayıtlı olsun (python -m wojak yon).
 
 id: sablon
-title: "<Olay adı> (Olayı yorumlara yazdım)"
+title: "<Yer adı + tuhaf olan şey, en çok 60 karakter>"
+layout: full
 
 # Müzik sırayla (docs/KISA_REEL_EL_KITABI.md §6): kanalın önceki bölümü klasik değilse klasik (eski kanal sesi, tr ve en);
 # klasikse konuya göre kanal (hüzün, imza vals; kararsızsan bu) | gizem | merak | ironik | destansi | masal.
@@ -24,40 +22,20 @@ title: "<Olay adı> (Olayı yorumlara yazdım)"
 music: klasik
 
 scenes:
-  # 1) KANCA — A (sol). Kapak karesi genelde bu sahneden.
-  - type: dialog
-    duration: 2.5
-    bg: img/mekan.jpg
-    chars:
-      - {img: /home/user/wojak/assets/kit/klasik/sakin.png, side: left}
-    text: "Gece yarısı oldu hadi ayin yapalım"
-
-  # 2) CEVAP — B (sağ)
-  - type: dialog
-    duration: 2.5
-    bg: img/mekan.jpg
-    chars:
-      - {img: karakter_b, side: right}
-    text: "Tamam"
-
-  # 3) TERS KÖŞE — B, aynı kutu, yüz varyantı (ör. assets/kit/klasik/terli.png -> cok_terli.png)
-  - type: dialog
-    duration: 2.5
-    bg: img/mekan.jpg
-    chars:
-      - {img: karakter_b_korku, side: right}
-    text: "Bekle, ev neden sallanıyor?"
-
-  # 4-6) KANIT — gerçek görseller; tam genişlik, ortalı, etiket/bant YOK
-  - type: evidence
-    duration: 1.5
-    images: [img/gercek_1.jpg]
-  - type: evidence
-    duration: 1.5
-    images: [img/gercek_2.jpg]
-  - type: evidence
-    duration: 1.5
-    images: [img/haber_basligi.jpg]
+  # 1) TEHLİKE — A (sol). Akışta görünen ilk kare budur: yazı, yüz ve yer yarım saniyede anlaşılsın.
+  - {type: dialog, duration: 1.6, bg: img/arka.jpg, chars: [{img: /home/user/wojak/assets/kit/klasik/sakin.png, side: left}], text: "Baba, kaya açıldı!"}
+  # 2) UYARI — B (sağ)
+  - {type: dialog, duration: 1.5, bg: img/arka.jpg, chars: [{img: karakter_b, side: right}], text: "Çabuk çık, kapanacak!"}
+  # 3-5) GERİLİM: itiraz, yalvarma, yanlış karar
+  - {type: dialog, duration: 1.5, bg: img/arka.jpg, chars: [{img: /home/user/wojak/assets/kit/klasik/sakin.png, side: left}], text: "İçerisi altın dolu..."}
+  - {type: dialog, duration: 1.5, bg: img/arka.jpg, chars: [{img: karakter_b, side: right}], text: "Bırak altını, çık!"}
+  - {type: dialog, duration: 1.6, bg: img/arka.jpg, chars: [{img: /home/user/wojak/assets/kit/klasik/sakin.png, side: left}], text: "Bir avuç daha alayım"}
+  # 6) BEDEL — aynı kişi, YÜZ VARYANTI (ör. assets/kit/klasik/cok_terli.png)
+  - {type: dialog, duration: 1.8, bg: img/arka.jpg, chars: [{img: karakter_b_korku, side: right}], text: "Kızım? Ses ver kızım!"}
+  # 7-9) KANIT — gerçek fotoğraflar; en güçlüsü ilk. Konu yandaysa focus: [0.3, 0.5]; belge, gazete, harita ise kirp: false
+  - {type: evidence, duration: 1.5, images: [img/kanit_1.jpg]}
+  - {type: evidence, duration: 1.5, images: [img/kanit_2.jpg]}
+  - {type: evidence, duration: 1.4, images: [img/kanit_3.jpg]}
 
 caption: |
   <Olay adı> (<yıl>)

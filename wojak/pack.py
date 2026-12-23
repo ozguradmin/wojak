@@ -44,6 +44,18 @@ def _plain_title(title: str) -> str:
     return re.sub(r"\s*\([^)]*(?:yorum|comment)[^)]*\)", "", title, flags=re.IGNORECASE).strip()
 
 
+def _soru_basa(hikaye: str) -> str:
+    """Yorumda kapanış sorusu en başa gelir (24.12): YouTube uzun yorumu birkaç satırdan sonra kapatır, sondaki soruyu
+    ancak yorumu açan görür. Metin soruyla bitmiyorsa olduğu gibi kalır."""
+    par = [p.strip() for p in re.split(r"\n\s*\n", hikaye) if p.strip()]
+    if len(par) < 2 or not par[-1].endswith("?"):
+        return hikaye
+    m = re.search(r"(?:^|(?<=[.!?…]\s))[^.!?…]+\?$", par[-1])
+    soru = m.group(0).strip() if m else par[-1]
+    kalan = par[-1][:len(par[-1]) - len(soru)].strip()
+    return "\n\n".join([soru, *par[:-1], *([kalan] if kalan else [])])
+
+
 def texts(ep: Episode) -> dict[str, str]:
     """Platform metinleri. Hassas kelimeler censor.metin ile (üslup; hukuki koruma değildir)."""
     k = config.KANALLAR[ep.kanal]
@@ -60,7 +72,7 @@ def texts(ep: Episode) -> dict[str, str]:
         "youtube_aciklama": "\n\n".join(x for x in (
             head, f"{k['uzun']}: {ep.uzun_video}" if ep.uzun_video else "", story, credit,
             hashtags(ep, LIMITS["youtube_tags"] - 1) + " #shorts") if x),   # 2 konu + #shorts (eskiden 8 + #shorts)
-        "youtube_sabit_yorum": story,
+        "youtube_sabit_yorum": _soru_basa(story),
         "tiktok_aciklama": "\n\n".join(x for x in (head, story, credit, tags) if x),
     }
 
