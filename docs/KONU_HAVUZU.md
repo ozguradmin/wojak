@@ -42,7 +42,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 2. Antalya, Aspendos · kör puan 16 ↻
 - **Başlık:** Aspendos'ta kızını ikiye bölmeye karar veren kral
-- **Replikler:** "Kızımı ikiye böleceğim" · "Tiyatroyu bunun için yapmadım!" · "Öteki usta yarısına razı" · "O alsın, yeter ki yaşasın!" · "Kızımı seven senmişsin..."
+- **Replikler:** "Kızımı ikiye böleceğim" · "Yapmayın, yarışı ben kazandım!" · "Öteki usta da kazandı" · "O alsın, yeter ki yaşasın!" · "Kızımı seven senmişsin..."
 - **Hikâye:** Anlatılana göre kral, kızını şehre en yararlı eseri yapana verecektir. İki usta eşit çıkınca kızı ikiye bölmeye karar verir; vazgeçen, kızı gerçekten sevendir.
 - **Son kare:** `Aspendos Amphitheatre.jpg` (CC BY-SA 3.0, Saffron Blaze, 4256x2832; çok güçlü)
 - **Dikkat:** Kral yalnız karar verir, kılıç inmez, kan yok. Bazı anlatılarda bölme hiç geçmez: "bir anlatıya göre" de.
@@ -60,7 +60,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 4. Sinop, Tarihi Cezaevi · kör puan 16
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
-- **Replikler:** "Parmaklığı kestim, ses çıkarma" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Burası polisin evi"
+- **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
 - **Hikâye:** 1969'da bir idam mahkûmu bir yıl boyunca parmaklığı keser, çarşaftan iple duvarı aşıp denize atlar. Birkaç gün sonra ekmek isterken yakalanır.
 - **Son kare:** `Sinop 14426.jpg` (CC BY-SA 2.0, Panegyrics of Granovetter: parmaklıklı pencereler); yedek: `Sinop Prison cell doors 9398.jpg` (CC BY-SA 4.0, Dosseman)
 - **Dikkat:** Adını ve suçunu anma (yakınları yaşıyor olabilir). Polisin evi ayrıntısı tek kaynakta: "anlatılana göre" de. "Kimse kaçamadı" deme, üç firar anlatılıyor.
@@ -123,7 +123,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 11. Marmaris, Orhaniye Kızkumu · kör puan 15 ↻
 - **Başlık:** Marmaris'te denizin ortasında aniden biten kum yolu
-- **Replikler:** "Baba, korsanlar geliyor!" · "Denize kum dök, üstünde yürü!" · "Kum beni taşır mı?" · "Taşır, durma, koş!" · [kart: Bir süre sonra] · "Baba... Kum bitti"
+- **Replikler:** "Baba, korsanlar geliyor!" · "Eteğine kum doldur, denize dök!" · "Kum beni taşır mı?" · "Döktüğün yere bas, yürü!" · [kart: Bir süre sonra] · "Baba... Kum bitti"
 - **Hikâye:** Anlatılana göre korsanlardan kaçan ve yüzme bilmeyen kız, eteğindeki kumu denize döküp üstünde yürür. Kum karşıya varmadan biter.
 - **Son kare:** `Kiz kumu 1380682 Nevit.jpg` (CC BY-SA 3.0: denizin ortasında yürüyen insanlar); yedek: `Kızkumu 02.jpg` (CC BY-SA 4.0)
 - **Dikkat:** Boğulma gösterilmez. Kum yolu doğal bir oluşum, açıklamada bir cümleyle söyle.
@@ -132,7 +132,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 12. Konya, Karapınar obrukları · kör puan 15
 - **Başlık:** Konya'da bir gecede tarlayı yutan çukur
-- **Replikler:** "Baba, toprak gürlüyor!" · "Gök gürültüsüdür, yat" · [kart: Sabah olunca] · "Dur, sakın adım atma!" · "Baba, tarlamız nerede?"
+- **Replikler:** "Baba, toprak gürlüyor!" · "Gök gürültüsüdür, yat" · [kart: Sabah olunca] · "Dur, sakın adım atma!" · "Koca tarla çukura gitmiş!"
 - **Hikâye:** Karapınar'da çiftçiler gece gök gürültüsü gibi bir ses duyar, sabah tarlada dev bir çukur açılmıştır.
 - **Son kare:** `Meyil obruğu.JPG` (CC BY-SA 4.0, Okhilal); yedek: `Trockene Riesendoline bei Çıralı (Karapinar, Provinz Konya).jpg` (CC BY-SA 4.0, Christian1311)
 - **Dikkat:** Fotoğraf daha eski, doğal bir obruktur: "o tarla" deme, "Karapınar'daki obruklardan biri" de. Kişi adı yok.
@@ -168,7 +168,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 16. Mersin, Adamkayalar · kör puan 14
 - **Başlık:** Mersin'de uçurumun duvarında bekleyen on yedi kişi
-- **Replikler:** "Uçurumda adamlar var!" · "Oraya keçi bile çıkamaz" · "On yedi kişi saydım" · "İp atın, çekelim onları!" · "Hiçbiri kıpırdamıyor..."
+- **Replikler:** "Uçurumda adamlar var!" · "Oraya keçi bile çıkamaz" · "On yedi kişi saydım" · "İp atın, çekelim onları!" · "Dur... Bunlar taştan oyulmuş!"
 - **Hikâye:** Derin bir vadinin dik kayasına oyulmuş on yedi insan kabartması yaklaşık iki bin yıldır yerinde duruyor.
 - **Son kare:** `Adamkayalar.jpg` (CC BY-SA 4.0, Quara7; dikey 3024x4032, 2020; kayadaki insanlar net, çok güçlü); yedek: `Adamkayalar1.jpg` (CC BY 3.0, küçük)
 - **Dikkat:** On bir erkek, dört kadın, iki çocuk, ayrıca bir keçi ve bir kartal. Tarihleme kaynağa göre değişiyor: "yaklaşık" de. Defineciler zarar vermiş. Oraya inmeyi özendirme, yol tehlikeli.
@@ -177,7 +177,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 17. Ürgüp, Üç Güzeller · kör puan 14
 - **Başlık:** Kapadokya'da taş kesildiği anlatılan üç kişilik aile
-- **Replikler:** "Babam bizi buldu, koş!" · "Çocuğu bana ver!" · "Yetişemeyiz, sıkı sarıl!" · "Taş olalım, ayrılmayalım" · [kart: Toz dağılınca] · "Bu kayalar demin yoktu!"
+- **Replikler:** "Babam evlendiğimizi öğrendi, koş!" · "Çocuğu bana ver!" · "Yetişemeyiz, sıkı sarıl!" · "Taş olalım, ayrılmayalım" · [kart: Toz dağılınca] · "Bu kayalar demin yoktu!"
 - **Hikâye:** Anlatılana göre kralın kızı çobanla kaçar, çocukları olur. Askerler yetişince kadın taş olmayı diler; anne, baba ve çocuk üç peribacasına döner.
 - **Son kare:** `Üç Güzeller-Ürgüp (3).jpg` (CC BY-SA 3.0, Ji-Elle; dikey 3240x4320, çok güçlü); yedek: `Üç Güzeller-Ürgüp (1).jpg`
 - **Dikkat:** Farklı anlatıları var (üç kız kardeş): "anlatılana göre" de. Çocuğa şiddet gösterilmez. Peribacaları doğal oluşum, açıklamada bir cümle.
@@ -222,7 +222,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 22. Tarsus, susmayan davul (Şahmeran) · kör puan 13 ↻
 - **Başlık:** Tarsus'ta davul susarsa yılanların geleceği anlatılır
-- **Replikler:** "Davulu sakın susturma!" · "Düğün bitti dede" · "Yılanlar şahlarını düğünde sanıyor" · "Gerçeği öğrenirlerse?" · [kart: Gece olunca] · "Dede, yerden ses geliyor..."
+- **Replikler:** "Davulu sakın susturma!" · "Düğün bitti dede" · "Yılanlar şahlarını düğünde sanıyor" · "Siz onu öldürmüştünüz..." · [kart: Gece olunca] · "Dede, yerden ses geliyor..."
 - **Hikâye:** Anlatılana göre yılanların kralı düğüne gidiyorum deyip çıkar, Tarsus'ta öldürülür. Yılanlar davul sesi sürdükçe onu düğünde sanır; davul susarsa şehri basacakları anlatılır.
 - **Son kare:** `20250206 Şahmeran heykeli.jpg` (CC0, Basak, 1920x1920: şehrin ortasındaki heykel)
 - **Dikkat:** Okuyucular "kral neden düğünde sanılıyor" kısmını karışık buldu: hikâye metni bunu ilk cümlede açsın. Yılan Kalesi'yle aynı efsane, ikisi arasında en az 30 gün. Kasım 2026'daki televizyon ve kayıp kız olayına değinme.
@@ -258,7 +258,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 26. Bitlis, Ahlat Selçuklu Mezarlığı · kör puan 12
 - **Başlık:** Ahlat'ta ovada ayakta bekleyen dev taşlar
-- **Replikler:** "Gece o ovaya girme" · "Bomboş yer, kim var?" · "Ayakta bekliyorlar" · "Kim bekliyor amca?" · [kart: Gece olunca] · "Binlercesi... Hepsi ayakta!"
+- **Replikler:** "Gece o ovaya girme" · "Bomboş yer, kim var?" · "Ayakta bekliyorlar" · "Kim bekliyor amca?" · [kart: Gece olunca] · "Binlercesi... Hepsi mezar taşı!"
 - **Hikâye:** Ahlat'ta yaklaşık 900 yıllık mezarlıkta binlerce taş ayakta duruyor, bazıları üç metreyi geçiyor.
 - **Son kare:** `Ahlat Gravestones 0633.jpg` (CC BY-SA 4.0, Dosseman, 4288x2848; taşların arasından, çok güçlü); yedek: `Tombstones of Ahlat, general view.jpg` (CC BY-SA 4.0)
 - **Dikkat:** Mezarlık: saygılı ton. Boy için "üç metreyi geçen" de (kaynaklar 3,5 ile 4,5 arasında). Taş sayısı yaklaşık 8.200.
@@ -294,10 +294,10 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 30. Yalova, Yürüyen Köşk · kör puan 10 ↻
 - **Başlık:** Yalova'da bir dal kesilmesin diye yürütülen köşk
-- **Replikler:** "Bu dal evi yıkacak!" · "Kesemeyiz, Gazi izin vermiyor" · "Ev mi yıkılsın yani?" · "Hayır, evi yürüteceğiz" · "Koca evi mi?!"
+- **Replikler:** "Bu dal evi yıkacak!" · "Kesmek yasak, emir var" · "Ev mi yıkılsın yani?" · "Altına ray döşeyin" · "Koca evi mi yürüteceğiz?!"
 - **Hikâye:** 1930'da Atatürk, köşke dayanan çınar dalının kesilmesine izin vermez. Köşk, altına döşenen tramvay raylarıyla yaklaşık beş metre kaydırılır.
 - **Son kare:** `Atatürk Yürüyen Köşk, Yalova, Türkiye.jpg` (CC BY-SA 4.0, vlyalcin, 3024x2800; çınarın dalı köşkün üstünde görünüyor, çok güçlü)
-- **Dikkat:** Konuşanlar yalnız bahçıvan ve ustabaşı; Atatürk çizilmez, ağzına söz konmaz; replikte yalnız "Gazi" diye anılır, adı açıklamada geçer. Köşkün bugünkü işletmesiyle ilgili siyasi tartışmaya girme. Ölçü 4,80 metre, tarih Ağustos 1930.
+- **Dikkat:** Konuşanlar yalnız bahçıvan ve ustabaşı; Atatürk çizilmez, ağzına söz konmaz; replikte anılmaz ("emir var" yeter), adı açıklamada geçer. Köşkün bugünkü işletmesiyle ilgili siyasi tartışmaya girme. Ölçü 4,80 metre, tarih Ağustos 1930.
 - **Taraf sorusu:** Sen dalı mı keserdin, evi mi yürütürdün?
 - **Kaynak:** https://www.cumhuriyet.com.tr/haber/ataturkun-dali-kesilmesin-diye-kosku-tasittigi-cinar-agaci-400-yasinda-1136954 · https://listelist.com/yuruyen-kosk-hikayesi · https://hurriyetdailynews.com/walking-mansion-now-open-to-visitors-52898
 
@@ -343,7 +343,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 
 ### 35. Giresun Çanakçı, Kuşköy · kör puan 13 ↻
 - **Başlık:** Giresun'da ıslıkla konuşan köy
-- **Replikler:** "Dağ ıslık çalıyor!" · "Komşum o, çaya çağırıyor" · "Islıkla mı konuşuyorsunuz?" · "Senin adını da söyledim" · [kart: Biraz sonra] · "Dağ beni adımla çağırdı!"
+- **Replikler:** "Dağ ıslık çalıyor!" · "Komşum o, çaya çağırıyor" · "Islıkla mı konuşuyorsunuz?" · "Sus da dinle..." · [kart: Biraz sonra] · "Dağ beni adımla çağırdı!"
 - **Hikâye:** Derin vadilerde sesini duyuramayan köylüler yüzyıllardır ıslıkla konuşur. Kuş dili 2017'de UNESCO'nun acil koruma listesine girdi.
 - **Son kare:** **köyün fotoğrafı aranacak**
 - **Dikkat:** "Herkes" değil, bilenler azalıyor: açıklamada söyle. Gerçek ıslık kaydı telifli olabilir, kullanma.
