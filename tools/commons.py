@@ -9,7 +9,7 @@
     python tools/commons.py ia-ara "Lusitania warning 1915" [-n 10]
 
 Her oturum bu yardımcıyı /tmp altında yeniden yazıyordu (docs/OGRENILENLER.md, 21-28.10.2026); dersler burada:
-- Küçük resim yalnız STANDART genişlikte (960/1280/1920): Commons onları önbellekten verir. Başka bir `iiurlwidth`
+- Küçük resim yalnız STANDART genişlikte (960/1280/1920/3840): Commons onları önbellekten verir. Başka bir `iiurlwidth`
   (790/1800/2400) ya da özgünden büyük/eşit genişlik `thumbnail_unscaled` özgün yolu döndürüyor ve 429'da kalıyor
   (goeben-fes-1914 / pera-palas, 28.10). Küçük resim inmezse md5 özgün yoluna düşülür (21-25.10'da çalışan yol).
 - İstekler arası en az ~3 sn; 429/503'te Retry-After'a uy, yoksa 15/30/60 sn geri çekil, en fazla 4 deneme.
@@ -36,7 +36,7 @@ INDEX = "https://commons.wikimedia.org/w/index.php"
 UPLOAD = "https://upload.wikimedia.org/wikipedia/commons"
 IA_ARA = "https://archive.org/advancedsearch.php"
 UA = "OpenImageLicenseHelper/1.0 python-requests"
-STANDART = (960, 1280, 1920)
+STANDART = (960, 1280, 1920, 3840)   # 3840 yalnız sıkı kırpım için (24.12'de denendi, 200 dönüyor)
 ARALIK = 3.0          # istekler arası en az (sn); 28.10'da ~3 sn arayla 4. aramada 429 görüldü -> geri çekilme şart
 DENEME = 4
 GERI_CEKIL = 15.0     # 15, 30, 60 sn

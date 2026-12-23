@@ -58,6 +58,8 @@ def test_commons_yalniz_standart_genislik(commons):
     assert commons.genislik_sec(1280, 4928) == 1280
     assert commons.genislik_sec(1000, 4928) == 1280
     assert commons.genislik_sec(1920, 1500) == 1280      # özgünden küçük olmalı
+    assert commons.genislik_sec(1920, 6000) == 1920      # 3840 yalnız açıkça istenince
+    assert commons.genislik_sec(3840, 4288) == 3840
     assert commons.genislik_sec(1280, 1280) == 960       # eşit = özgün yol
     assert commons.genislik_sec(1280, 905) is None       # küçük dosya: md5 özgün yolundan
     with pytest.raises(ValueError):

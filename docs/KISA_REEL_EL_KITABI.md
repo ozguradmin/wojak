@@ -107,6 +107,9 @@
   görsel); ayrı "konu tarama" oturumu açma, adayları §5 ile sen çıkar, araştırmacıya yalnız seçilen konu + 1 yedek
   gitsin. Görsel avı en çok ~15 araç çağrısı: yalnız `tools/commons.py madde|kategori|ara|bilgi|indir`, önce `madde` (Commons sayfasını web_fetch ile
   açma, bağlamı şişirir); ilk uygun arka plan + 3 kanıt bulununca dur. Bulunamazsa kupür kararını yapımcı verir.
+- **`web_fetch` yalnız `web_search` sonucunda ya da açtığı bir sayfada gördüğü adresi açar (24.12).** Havuzdan ya da dosyadan okunan
+  adresi doğrudan açmaya çalışma: önce sayfanın başlığını ya da konuyu `web_search` ile ara, çıkan adresi aç. Araştırmacıya ve hakeme
+  adresle birlikte sayfa başlığını da ver.
 - **İki bağımsız hakem alt ajanı** (taze bağlam, dosyaya dokunmaz): görsel (telefonda okunuyor mu, yüz ve duygu, kırpım, kanıt; ölçü
   STIL §T) ve takipçi + senaryo + olgu (kaynak URL'lerini açarak ≥ 5 olgu). İstemler: `docs/is_akislari/kisa_reel.js` içindeki
   JUDGE_VISUAL / JUDGE_FOLLOWER; okuma listesi olarak hakeme yalnız bu dosyayı ve `STIL.md` §T'yi ver. **Eski kare reel'lerle
@@ -513,7 +516,8 @@ açıklamaya "Son kare canlandırmadır; söz <yayın>, <tarih>" / en: "The fina
 **Kaynak sırası.** Commons (`commons.py`) → Internet Archive (kitap/gazete taraması:
 `archive.org/download/<id>/page/n<leaf>_w2000.jpg` ya da `_w4000`; sayfa → leaf için `<id>_page_numbers.json`, metin için
 `<id>_djvu.txt`) → LOC. Openverse güvenilmez (zaman aşımı); Chronicling America/loc.gov bu ortamdan 403 verebilir.
-Commons'ta küçük resmi yalnız standart genişlikte iste (temas sayfası 330/500; kullanılacak görsel 1920, araçta varsayılan);
+Commons'ta küçük resmi yalnız standart genişlikte iste (temas sayfası 330/500; kullanılacak görsel 1920, araçta varsayılan;
+sıkı kırpım gerekiyorsa `--genislik 3840` indir, kırp, bölüme yalnız kırpılmışı koy);
 `thumbnail_unscaled` dönen yol 429'da kalır. `commons.py` bunu ve geri çekilmeyi zaten yapar.
 **En hızlı yol (23.12): `commons.py madde "<yer>" "<ikinci yer>"`.** Yerin Türkçe ve İngilizce Vikipedi maddesindeki fotoğrafları
 boyut ve lisansıyla tek seferde listeler, arama motoruna uğramaz. Beğendiğin dosyanın kategorisinde daha iyisi olabilir: sonra `kategori`.
