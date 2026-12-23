@@ -30,8 +30,12 @@
 
 **Neden değişti.** Shorts akışında izleyici kalmaya ilk bir iki saniyede karar veriyor. Kare düzende ekranın %44'ü siyahtı, yazı ekranın
 yirmide biri kadardı, yüz küçüktü ve replikler 5-9 kelimeydi. Hesabın 2025-26 videolarında kısa replikli olanlar uzun repliklilerden
-belirgin biçimde iyi tutuldu ("kaydırmadan izledi" ortalama %72 karşı %62; izlenme yüzdesi %134 karşı %100). Tutma eğrilerinde de en
-büyük kayıp 2. ve 3. repliklerde: uzun ve bilgi veren orta bölüm izleyiciyi götürüyor.
+belirgin biçimde iyi tutuldu ("kaydırmadan izledi" ortalama %72 karşı %62; izlenme yüzdesi %134 karşı %100).
+
+**Tutma eğrileri ne diyor (24.12, 69 kısa bölüm; `tutma.csv`).** Saniyede giden izleyici: ilk replik %7,6 · orta replikler %4,9 · kart %2,6 ·
+**son replik %2,1** · birinci fotoğraf %5,4 · ikinci fotoğraf %7,8. Yani dönüş anı izleyiciyi tutuyor, ilk replik ve fotoğraf bölümü
+kaybediyor: ilk replik kısa, fotoğraf bölümü en çok 4,2 sn. Eski bölümlerde replik başına 4 ile 8 kelime arasında fark çıkmadı; kısa
+repliğin asıl gerekçesi yukarıdaki 2025-26 karşılaştırmasıdır. Yani yeni biçim iyi temellendirilmiş bir **denemedir**; ilk 10 bölümden sonra ölçülür.
 
 | Öğe | Değer | Kim yapar |
 |---|---|---|
@@ -41,7 +45,7 @@ büyük kayıp 2. ve 3. repliklerde: uzun ve bilgi veren orta bölüm izleyiciyi
 | Replik süresi | kelime ÷ 3,5 + 0,4 sn; 1,2-2,6 sn arası, 0,1'in katı; ilk replik en çok 2,4 | sen |
 | Noktalama | sonda nokta yok; yarım kalan söz için "...", bağıran için "!" olur | sen |
 | Kart | en çok bir tane, 0,9-1,5 sn (1,2) | sen |
-| Kanıt | 3 gerçek fotoğraf (en az 2), her biri 1,2-2,0 sn, birlikte 4-5 sn; ilki en geç ~9,9. saniyede; **en güçlüsü ilk sırada** | sen |
+| Kanıt | 3 gerçek fotoğraf (en az 2), her biri 1,0-1,7 sn, **birlikte 3,3-4,2 sn**; **en güçlüsü ilk sırada** ve en uzunu | sen |
 | Yazı | 80 punto Avenir, en çok iki dengeli satır, altı hep y=690 | motor |
 | Baş | tepesi hep y=750, omza kadar ~700 px; boy ve yer otomatik. Küçük ya da büyük kaldıysa karaktere `olcek: 1.15` | motor |
 | Son replik | aynı kişi, **değişmiş yüz**, %10 daha yakından | yüzü sen, yakınlığı motor |

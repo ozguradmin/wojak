@@ -43,10 +43,10 @@ def klasor(tmp_path, monkeypatch):
     return tmp_path / "b"
 
 
-def _bolum(klasor: Path, replikler=None, kanit=("yatay", "dikey", "yatay"), sureler=(1.5, 1.5, 1.4), ek=""):
+def _bolum(klasor: Path, replikler=None, kanit=("yatay", "dikey", "yatay"), sureler=(1.5, 1.4, 1.3), ek=""):
     replikler = replikler or [("a", "left", 1.9, "Baba, kaya açıldı!"), ("b", "right", 1.9, "Çabuk çık, kapanacak!"),
-                              ("a", "left", 1.9, "İçerisi altın dolu..."), ("b", "right", 1.8, "Bırak altını, çık!"),
-                              ("b2", "right", 2.0, "Kızım? Ses ver kızım!")]
+                              ("a", "left", 1.9, "İçerisi altın dolu..."), ("b", "right", 1.9, "Bırak altını, çık!"),
+                              ("b2", "right", 2.1, "Kızım? Ses ver kızım!")]
     s = [f'  - {{type: dialog, duration: {d}, bg: img/arka.jpg, chars: [{{img: img/{k}.png, side: {y}}}], text: "{t}"}}'
          for k, y, d, t in replikler]
     s += [f"  - {{type: evidence, duration: {d}, images: [img/{k}.jpg]}}" for k, d in zip(kanit, sureler)]
@@ -116,6 +116,10 @@ def test_iyi_bolum_uyarisiz_kotu_bolum_uyarili(klasor):
     u = "\n".join(denetim.tam_stil(kotu))
     for beklenen in ("kelime (en çok 6", "yıldızlı kelime", "ilk replik 2.9", "yüz aynı kalmış", "tek kanıt", "toplam 14.00"):
         assert beklenen in u, (beklenen, u)
+
+
+def test_uzun_kanit_bolumu_uyarilir(klasor):
+    assert any("kanıt bölümü 4.8" in x for x in denetim.tam_stil(_bolum(klasor, sureler=(1.6, 1.6, 1.6))))
 
 
 def test_karanlik_ilk_kare_uyarilir(klasor):

@@ -102,8 +102,8 @@ variant; 17 of the 19 10M+ reels are Turkey-set. Victims are real people: no moc
 disability or grief. Roles may be dramatized; real people get no invented specific claims beyond the sources.
 HARD RULES (docs/STIL.md §T; renderer defaults already match it, do not override them):
 - layout: full. Total 13.9 s (12.9 for a short story), never a whole second; durations multiples of 0.1 s; line = words / 3.5 + 0.4 s
-  (1.2-2.6, first line <= 2.4); optional single forward-time card ~1.2 s; 3 evidence photos at the very END (1.2-2.0 s each, the
-  strongest first); nothing after evidence.
+  (1.2-2.6, first line <= 2.4); optional single forward-time card ~1.2 s; 3 evidence photos at the very END (1.0-1.7 s each,
+  3.3-4.2 s together, the strongest first and longest; viewers leave fastest during the photos); nothing after evidence.
 - 4-6 lines, most 3-4 words, never more than 6, at most 22 words in total. Two ordinary people in the middle of the event: they shout,
   warn, beg, confess; they never explain. First line = a danger, a ban or something impossible. Keep the danger and the key of the
   story in the lines (who is in danger and why). Last line = same character, changed face, a new loss or turn, cut off at the moment

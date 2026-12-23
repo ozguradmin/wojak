@@ -150,7 +150,8 @@ def muzik_sirasi(ep: Episode, onceki: tuple[str, str] | None) -> list[str]:
 # replikli 6 video ortalama %72 "kaydırmadan izledi" ve %134 izlenme yüzdesi aldı, uzun replikli 7 video %62 ve %100.
 TAM_DIYALOG = (1.2, 2.6)
 TAM_KART = (0.9, 1.5)
-TAM_KANIT = (1.2, 2.0)
+TAM_KANIT = (1.0, 1.7)
+TAM_KANIT_TOPLAM = 4.3       # 24.12, 69 videonun tutma eğrisi: fotoğraf bölümünde saniyede %5-8 izleyici gidiyor (son replikte %2)
 TAM_REPLIK = (4, 6)          # replik sayısı
 TAM_KELIME = 6               # replik başına en çok
 TAM_TOPLAM = 22              # bütün repliklerde en çok
@@ -207,6 +208,9 @@ def tam_stil(ep: Episode) -> list[str]:
         out.append("[stil] son replikte yüz aynı kalmış; aynı kişinin korkmuş ya da donup kalmış hâlini kullan")
     if k and len(k) < 2:
         out.append("[stil] tek kanıt var; 2-3 gerçek fotoğraf (3 tercih)")
+    if (ks := sum(s.duration for _, s in k)) > TAM_KANIT_TOPLAM + 0.01:
+        out.append(f"[stil] kanıt bölümü {ks:.1f} sn (en çok {TAM_KANIT_TOPLAM - 0.1:.1f}); izleyici en hızlı fotoğraflarda gidiyor: "
+                   f"fotoğrafları kısalt ya da toplamı 12,9'a indir")
     kalan = -ep.duration % 1
     if not 0.04 <= kalan <= 0.21:
         out.append(f"[stil] toplam {ep.duration:.2f} sn; 12,9 ya da 13,9 olsun. YouTube süreyi yukarı yuvarlıyor: 14,0 sn'lik "
