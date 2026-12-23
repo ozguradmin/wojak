@@ -80,7 +80,8 @@ def fit_text(text: str, font_path, size: int, max_w: int, max_lines: int = 3,
         size -= 2
     f = font(str(font_path), min_size)
     stroke = max(1, round(min_size * stroke_ratio))
-    return f, balanced_wrap(text, f, max_w, 8, stroke) or [text], stroke
+    # Hiç sığmıyorsa da satırlar ayrı döner: içinde '\n' kalan metni Linux'ta raqm ölçemez ("raqm_layout() failed").
+    return f, balanced_wrap(text, f, max_w, 8, stroke) or [ln.strip() for ln in text.split("\n")], stroke
 
 
 def text_block(text: str, *, font_path=config.FONT_DIALOG, size: int = 76, max_w: int = 820,

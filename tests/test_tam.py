@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw
 KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOK))
 
-from wojak import config, denetim, episode, facing, pack, render, tam  # noqa: E402
+from wojak import config, denetim, episode, facing, pack, render, tam, text  # noqa: E402
 
 
 def _bust(yol: Path, renk) -> Path:
@@ -86,7 +86,13 @@ def test_konusan_kendi_yanindan_gorur(klasor):
     assert tam.odak(ep.scenes[0]) == (0.8, 0.5)
 
 
-def test_yazi_en_cok_iki_satir_ve_kenara_tasmaz():
+def test_yazi_en_cok_iki_satir_ve_kenara_tasmaz(monkeypatch):
+    olc = text._width
+
+    def raqm_gibi(s, *a):   # Linux'ta raqm, içinde satır sonu olan metinde çöker; Windows'ta ölçer, hata görünmez
+        assert "\n" not in s, repr(s)
+        return olc(s, *a)
+    monkeypatch.setattr(text, "_width", raqm_gibi)
     lines, punto = tam.satirlar("Çabuk çık, kapanacak!")
     assert len(lines) == 1 and punto == tam.YAZI_BOY
     uzun = "Yılanlar şahlarını hâlâ düğünde\nsanıyor demek ki"   # elle kırım sığmıyorsa araç kendisi böler
