@@ -147,6 +147,10 @@
   "faces": "right",
   "file": "episodes/bodrum-mozole-1522/chars/komutan.png"
  },
+ "0f418f4c71cc054e1cc862f33c1f0a58ddf9faa0": {
+  "faces": "right",
+  "file": "episodes/van-meher-kapi/chars/baba_bagiran.png"
+ },
  "0f4c17a4c0ba793b930f32054c86a8555b00962b": {
   "faces": "right",
   "file": "episodes/en-great-moon-hoax/chars/b_smug.png"
@@ -626,6 +630,10 @@
  "4d7a3b2f078ed7a0f6792ebadc76f7d8906a9e15": {
   "faces": "right",
   "file": "episodes/hosap-kalesi-usta/chars/usta_sok.png"
+ },
+ "4df23f82767b0f8ef9b522699d11b4734a034691": {
+  "faces": "right",
+  "file": "episodes/van-meher-kapi/chars/kiz_hevesli.png"
  },
  "4ebf3132cd5f9fa2dd852116eb28041e030e963e": {
   "faces": "right",
@@ -1151,6 +1159,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/eczaci_v2_konusuyor_yari.png"
  },
+ "8937a6de4c71aae2d4dd285a357059cfe4418968": {
+  "faces": "right",
+  "file": "episodes/van-meher-kapi/chars/kiz_saskin.png"
+ },
  "8a9f8082eb5ed357eae6294f97543bc904101151": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/temsilci_gergin_konusuyor.png"
@@ -1615,6 +1627,10 @@
   "faces": "right",
   "file": "episodes\\karun-hazinesi-bros\\chars\\mufettis_sok.png"
  },
+ "c9bb510550607343ea31d2c3998b90d8076c12a3": {
+  "faces": "right",
+  "file": "episodes/van-meher-kapi/chars/baba_telas.png"
+ },
  "c9bd1927d467567081fca89e8e1c33b720122da4": {
   "faces": "right",
   "file": "episodes/anemas-zindani-1376/chars/imparator_sakin.png"
@@ -1646,6 +1662,10 @@
  "cd14514ac357a09199333d8aeec627c9334dd254": {
   "faces": "front",
   "file": "episodes/en-d-b-cooper/chars/b_hemsire.png"
+ },
+ "cf24f52adb39dc88f68ec3f3225d4c2b2454d0d1": {
+  "faces": "right",
+  "file": "episodes/van-meher-kapi/chars/baba_sok.png"
  },
  "d03ab21e7fce8820dbc8a6f1e245dae632ac5310": {
   "faces": "right",

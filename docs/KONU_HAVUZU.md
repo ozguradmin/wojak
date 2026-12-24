@@ -80,15 +80,6 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu ateşin yanında gece kalır mıydın?
 - **Kaynak:** https://www.kemer.bel.tr/en/historical-places/yanartas.html · https://www.discoverwildlife.com/environment/mount-chimaera-turkey
 
-### 6. Van, Meher Kapı · kör puan 14,0
-- **Başlık:** Van'da yılda bir gece açıldığı anlatılan kaya kapı
-- **Replikler:** "Baba, kaya açıldı!" · "Çabuk çık, kapanacak!" · "İçerisi altın dolu..." · "Bırak altını, çık!" · "Bir avuç daha alayım" · "Kızım? Ses ver kızım!"
-- **Hikâye:** Anlatılana göre çoban kız yılda bir gece açılan kapıdan girip altın toplar, kapı kapanır. Bir yıl sonra heybesiyle taş kesilmiş bulunur.
-- **Fotoğraf (24.12'de bakıldı):** `Door of Mher 001.jpg` (CC BY-SA 4.0, Ben Men Lyun; dikey 3024x4032). Kapı karede küçük: 1) kapıya sıkı kırpım (1920'lik hâlden) · 2) fotoğrafın bütünü. Arka plan yine bu kaya, kapı üst yarıda görünsün
-- **Dikkat:** Kahraman kız, çoban değneği için dönen erkek değil. Niş aslında 2.800 yıllık yazıtlı bir Urartu tapınağı: bunu açıklamada söyle. Ermeni geleneğinde başka bir anlatısı var, tartışmaya girme.
-- **Taraf sorusu:** Sen olsan ikinci heybe için içeride kalır mıydın? · **Kardeşi:** Sarıkız (6,4 kat)
-- **Kaynak:** https://kureansiklopedi.com/tr/detay/meher-kapisi-c8ac0 · https://www.dha.com.tr/yerel-haberler/van/tusba/meher-kapi-projesine-tkb-destegi-urartu-miras-2874678
-
 ### 7. Sinop, Tarihi Cezaevi · kör puan 13,9 (tek okuma)
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
 - **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
@@ -402,6 +393,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Van, Meher Kapı ✅ `van-meher-kapi` (24.12)
 - İstanbul, Topkapı Sarayı Cellat Çeşmesi ✅ `topkapi-cellat-cesmesi` (23.12)
 
 ### 13'ün altında kalanlar (kaynağı var; replikleri yeniden yazılıp 13'ü geçerse kullanılır)
