@@ -44,15 +44,6 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen saçından bir tutam bırakır mıydın?
 - **Kaynak:** https://www.ntv.com.tr/galeri/seyahat/dunyanin-en-ilginc-muzelerinden-biri-kapadokya-sac-muzesi,BVjHgsPDikW6qBj_gfjSlw · https://hurriyetdailynews.com/hair-museum-exhibits-thousands-of-hairs-156250
 
-### 2. Hasankeyf, Zeynel Bey Türbesi · kör puan 14,7
-- **Başlık:** Hasankeyf'te tekerlek üstünde yürüyen koca türbe
-- **Replikler:** "Dede, koca türbe yürüyor!" · "Taş yürür mü oğlum?" · "Dün nehrin kenarındaydı!" · [kart: Biraz sonra] · "Sahiden yürüyor... Sudan kaçıyor!"
-- **Hikâye:** Yaklaşık 550 yıllık, 1.100 tonluk türbe 2017'de baraj suyu altında kalmasın diye sökülmeden, lastik tekerlekli taşıyıcılarla iki kilometre öteye götürülür.
-- **Fotoğraf:** üçü de hazır, bu sırayla (24.12'de gözle bakıldı): `Bajarê Heskîfê 2.jpg` (kamu malı, VOA, 28.5.2020, 6000x4000: türbe **yeni yerinde**, gölün kıyısında; solda duruyor, `focus` sola) · `Zeynel Bey Türbesi.jpg` (CC0, Hamdigumus, 2013, 5184x3456: eski yerinde, uçurumun dibinde) · `Bajarê Heskîfê.jpg` (kamu malı, VOA, 2020: eski vadi su altında). Taşınma anının serbest fotoğrafı yok, varmış gibi yazma
-- **Dikkat:** Baraj siyasetine girme. Taşınma tarihi 12 Mayıs 2017.
-- **Taraf sorusu:** Sence taşımak mı doğruydu, yerinde bırakmak mı?
-- **Kaynak:** https://cnnturk.com/turkiye/tarihi-turbe-2-kilometre-tasinacak-595781 · https://www.cnnturk.com/turkiye/zeynel-bey-turbesi-yeni-yerinde-636126
-
 ### 3. Kütahya, Aizanoi pazar yeri · kör puan 14,3
 - **Başlık:** Kütahya'da insan fiyatının yazılı olduğu antik duvar
 - **Replikler:** "Duvarda insanın fiyatı yazıyor!" · "İnsanın fiyatı olur mu?" · "Köle yazıyor, eşek yazıyor..." · "Köle kaç para?" · "İki eşek ediyormuş..."
@@ -393,6 +384,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Hasankeyf, Zeynel Bey Türbesi ✅ `hasankeyf-yuruyen-turbe` (25.12)
 - Van, Meher Kapı ✅ `van-meher-kapi` (24.12)
 - İstanbul, Topkapı Sarayı Cellat Çeşmesi ✅ `topkapi-cellat-cesmesi` (23.12)
 

@@ -615,6 +615,10 @@
   "faces": "right",
   "file": "episodes\\kasikci-elmasi\\chars\\bulan_sok.png"
  },
+ "4d522ed047fc1ab26741856a9106093628b3b535": {
+  "faces": "right",
+  "file": "episodes/hasankeyf-yuruyen-turbe/chars/dede_sakin.png"
+ },
  "4d5ea552653ae23efef3e6891adeda9082685739": {
   "faces": "left",
   "file": "episodes/en-nyt-flying-machine-1903/chars/b_sakin.png"
@@ -1047,6 +1051,10 @@
   "faces": "right",
   "file": "episodes/kanlidivane-aslan-cukuru/chars/mahkum_sakin.png"
  },
+ "7b0ab8e29a252155a6cf7d34b7f92d01a09ee32a": {
+  "faces": "right",
+  "file": "episodes/hasankeyf-yuruyen-turbe/chars/torun_konusan.png"
+ },
  "7b2d999ea814c9c272f35c0821385c05dec6c1c4": {
   "faces": "right",
   "file": "episodes/cendere-dorduncu-sutun/chars/lejyoner_sok.png"
@@ -1346,6 +1354,10 @@
  "a0cc99f9cb2c5ac781fbd6a6ca8262e515e17a49": {
   "faces": "right",
   "file": "episodes/en-dancing-plague-1518/chars/a_sakin.png"
+ },
+ "a12293e79df39f8a8635ca96956c992cac8dba45": {
+  "faces": "right",
+  "file": "episodes/hasankeyf-yuruyen-turbe/chars/torun_bagiran.png"
  },
  "a12641a46abee1e6989ebab18780bad8f386bcfc": {
   "faces": "right",
@@ -1679,6 +1691,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/anlatici_gozyasli.png"
  },
+ "d145ff4189f4dab3bf5776cfe7e253a977dfeb5a": {
+  "faces": "right",
+  "file": "episodes/hasankeyf-yuruyen-turbe/chars/torun_sok.png"
+ },
  "d1f3aa04d3287ce79f3de8c43370e598063edb90": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/sakin.png"
@@ -1862,6 +1878,10 @@
  "ea13a194cb4d979c0c6efedc7df2348c1ecfe682": {
   "faces": "right",
   "file": "episodes\\gobeklitepe-mezar-tasi\\chars\\koylu_merakli.png"
+ },
+ "ea4ba80fb0d7391e8b77c5b790dfd55edb49f353": {
+  "faces": "right",
+  "file": "episodes/hasankeyf-yuruyen-turbe/chars/dede_sok.png"
  },
  "eb6a7a9b97e5d89d81d429ecbffeb95ebc51f405": {
   "faces": "right",
