@@ -44,12 +44,12 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen saçından bir tutam bırakır mıydın?
 - **Kaynak:** https://www.ntv.com.tr/galeri/seyahat/dunyanin-en-ilginc-muzelerinden-biri-kapadokya-sac-muzesi,BVjHgsPDikW6qBj_gfjSlw · https://hurriyetdailynews.com/hair-museum-exhibits-thousands-of-hairs-156250
 
-### 3. Kütahya, Aizanoi pazar yeri · kör puan 14,3
+### 3. Kütahya, Aizanoi pazar yeri · kör puan 14,0 (yeni son söz, 26.12, iki okuma; eski sözler aynı okumalarda 12 ve 12)
 - **Başlık:** Kütahya'da insan fiyatının yazılı olduğu antik duvar
-- **Replikler:** "Duvarda insanın fiyatı yazıyor!" · "İnsanın fiyatı olur mu?" · "Köle yazıyor, eşek yazıyor..." · "Köle kaç para?" · "İki eşek ediyormuş..."
+- **Replikler:** "Duvarda insanın fiyatı yazıyor!" · "Eşeğin fiyatı da yazıyor" · "Köle kaç para?" · "İki eşek ediyor" · "Efendim... beni neden pazara getirdin?"
 - **Hikâye:** Yaklaşık 1.700 yıl önce yuvarlak pazar yerinin duvarına azami fiyatlar kazınmış. Listede bir kölenin fiyatı iki eşeğinkine denk.
 - **Fotoğraf (24.12'de bakıldı):** 1) yazının kendisi: `Aizanoi round building Diocletian's price edict (1993).jpg` (CC BY 4.0, Mark Landon) · 2) `Aizanoi Macellum june 2008 2341.jpg` (CC BY-SA 4.0, Dosseman; dikey 2832x4256, yazılı duvar ve sütun) · 3) `Macellum of Aizanoi.jpg` (CC BY-SA 3.0, Htkava; yuvarlak yapının bütünü). Arka plan 2'nin duvarı; aynı yazarın `… 2320-2342` dosyaları da serbest (kategori: Aizanoi Macellum)
-- **Dikkat:** "Köle" sözü açıklamada geçsin, izleyici bağlamı anlasın. "Dünyanın ilk borsası" sık yazılıyor ama tartışmalı, kesin söyleme. Fiyatlar imparatorun koyduğu üst sınırdır (301).
+- **Dikkat (26.12 olgu denetimi):** İki eşek yalnız 16-40 yaş erkek köle (30.000 denarius) ve binek eşeği (15.000) için, tavan fiyat olarak doğru; yük eşeği 7.000. Burada köle satıldığına kanıt yok. "Köle" sözü açıklamada geçsin, izleyici bağlamı anlasın. "Dünyanın ilk borsası" sık yazılıyor ama tartışmalı, kesin söyleme. Fiyatlar imparatorun koyduğu üst sınırdır (301).
 - **Taraf sorusu:** Sence bugün böyle bir liste çıksa ne yazardı?
 - **Kaynak:** https://www.dunya.com/foto-galeri/gundem/iste-quotdunyanin-ilk-borsasiquot-galeri-42988 · https://en.wikipedia.org/wiki/Aizanoi
 
@@ -62,7 +62,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o deliğe girer miydin, yoksa kapatır mıydın? · **Kardeşi:** Çatalhöyük'ün sekisi (3,8 kat)
 - **Kaynak:** https://en.wikipedia.org/wiki/%C3%96zkonak_underground_city · https://showcaves.com/english/tr/subterranea/Ozkonak.html · https://www.atlasobscura.com/places/ozkonak-underground-city
 
-### 5. Antalya, Çıralı Yanartaş · kör puan 14,0
+### 5. Antalya, Çıralı Yanartaş · kör puan 14,0 (sonraki dört okuma: 25.12'de 12 ve 12, 26.12'de 11 ve 11; sözleri yenilenmeden seçme)
 - **Başlık:** Antalya'da iki bin yıldır sönmeyen ateş
 - **Replikler:** "Su döktüm, ateş sönmüyor!" · "Üstüne toprak at!" · "Topraktan yine çıktı!" · "Odunları çek o zaman" · "Odun yok, taş yanıyor..."
 - **Hikâye:** Çıralı'da kayaların arasından çıkan alev antik çağdan beri yanıyor.
@@ -71,7 +71,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu ateşin yanında gece kalır mıydın?
 - **Kaynak:** https://www.kemer.bel.tr/en/historical-places/yanartas.html · https://www.discoverwildlife.com/environment/mount-chimaera-turkey
 
-### 7. Sinop, Tarihi Cezaevi · kör puan 13,9 (tek okuma)
+### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
 - **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
 - **Hikâye:** 1969'da bir idam mahkûmu bir yıl boyunca parmaklığı keser, çarşaftan iple duvarı aşıp denize atlar. Birkaç gün sonra ekmek isterken yakalanır.
@@ -97,15 +97,6 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Dikkat:** Odadaki sütunlar kadraja girmesin (biçimleri sorun çıkarır), sağ alttaki filigran da. "Tapınak" kesin değil; uzaylı, kayıp uygarlık yorumu yok. 2025'te bulunan insan yüzlü dikilitaşla karıştırma.
 - **Taraf sorusu:** Sen kazıcı olsan kazmaya devam eder miydin? · **Kardeşi:** Çatalhöyük'ün sekisi (3,8 kat)
 - **Kaynak:** https://tastepeler.org/en/settlements/karahantepe · https://archaeology.org/news/2021/10/21/211022-turkey-karahan-tepe-pillars/
-
-### 10. Şanlıurfa, Balıklıgöl · kör puan 13,3
-- **Başlık:** Şanlıurfa'da tutanın kör olduğu anlatılan balıklar
-- **Replikler:** "Sakın o balığı tutma!" · "Binlerce var, kim anlar?" · "Yiyen kör oluyor" · "Masal bunlar, yağı kızdır" · [kart: Birkaç dakika sonra] · "Gözüm! Hiçbir şey göremiyorum!"
-- **Hikâye:** Anlatılana göre göldeki balıklar kutsaldır, tutan çarpılır, yiyen kör olur. Balığı kızartırken gözüne yağ sıçrayanlar anlatılır.
-- **Son kare:** `Abraham's Pool (2).JPG` (CC BY-SA 4.0, Zhengan; dikey 2736x3648, çok güçlü)
-- **Dikkat:** Kutsal yer: saygılı ton, balıkla alay yok. "Asker balık" adı askerlerin yemesinden gelmiyor; asker, subay hikâyesi anlatma (kaynaksız). "Hiç kimse yemedi" deme.
-- **Taraf sorusu:** Sen o balığı yer miydin? · **Kardeşi:** Mardin'in kan izi (23 kat)
-- **Kaynak:** https://www.haberturk.com/balikligol-baliklarinin-ozelligi-nedir-neden-yenmez-ve-sirri-nedir-3574049 · https://www.sanliurfa63.com/balikligol-un-hikayesi-efsanesi-tarihi-tarihcesi · https://www.geziyoruz.org/balikli-gole-hic-gittiniz-mi/
 
 ### 11. Nevşehir, Hacıbektaş Delikli Taş · kör puan 13,3
 - **Başlık:** Hacıbektaş'ta günahkârın geçemediği anlatılan delik
@@ -384,6 +375,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Şanlıurfa, Balıklıgöl balıkları ✅ `urfa-balikligol-baliklari` (26.12)
 - Hasankeyf, Zeynel Bey Türbesi ✅ `hasankeyf-yuruyen-turbe` (25.12)
 - Van, Meher Kapı ✅ `van-meher-kapi` (24.12)
 - İstanbul, Topkapı Sarayı Cellat Çeşmesi ✅ `topkapi-cellat-cesmesi` (23.12)

@@ -779,6 +779,10 @@
   "faces": "right",
   "file": "episodes/en-roosevelt-bullet-speech/chars/b_sakin.png"
  },
+ "5d077f9ab4bf80ad24220fc6918b5939e3cf2855": {
+  "faces": "right",
+  "file": "episodes/urfa-balikligol-baliklari/chars/adam_siritan.png"
+ },
  "5db077f5bed5be4c375c9f9ebcdef5fcafde5fb9": {
   "faces": "right",
   "file": "episodes/karadeniz-deli-bal/chars/yuzbasi_sakin.png"
@@ -894,6 +898,10 @@
  "6cc312cba452973ecae99211f7ec41155e4bdb89": {
   "faces": "right",
   "file": "episodes/canakkale-kayip-tabur/chars/gazi_yasli.png"
+ },
+ "6cc70eac5d3e301c180a03c98dc3b664c3048be1": {
+  "faces": "right",
+  "file": "episodes/urfa-balikligol-baliklari/chars/kadin_korkan.png"
  },
  "6cd8ca867ca109f4f214b87847e656d50a76350e": {
   "faces": "right",
@@ -1195,6 +1203,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/anlatici_fark.png"
  },
+ "8f0d4c94897bb23199255cef485db83977a81603": {
+  "faces": "right",
+  "file": "episodes/urfa-balikligol-baliklari/chars/kadin_bagiran.png"
+ },
  "8f71004feca1ceb01ab0822371c5831199b8d3e1": {
   "faces": "right",
   "file": "episodes/bergama-kizil-avlu/chars/rahip_sakin.png"
@@ -1247,6 +1259,10 @@
   "faces": "right",
   "file": "episodes/cevri-kalfa-1808/chars/kalfa_kaygi.png"
  },
+ "92d9b7ea614ef84bf3b7205585cb1d62bf41c582": {
+  "faces": "right",
+  "file": "episodes/urfa-balikligol-baliklari/chars/adam_kor.png"
+ },
  "93163cbb4624696d4ec4dd877a6c41e865919a99": {
   "faces": "right",
   "file": "episodes/en-antietam-lost-order-1862/chars/b_sok.png"
@@ -1270,6 +1286,10 @@
  "9561a3f83e3e576d74c4019a419b4621764714a3": {
   "faces": "right",
   "file": "episodes/bodrum-mozole-1522/chars/hosp_sakin.png"
+ },
+ "95f063a2a2f6eb49a0a29e6a0907b02a96acb88a": {
+  "faces": "right",
+  "file": "episodes/urfa-balikligol-baliklari/chars/adam_konusan.png"
  },
  "96a21f1e2806c43475f829d9aa871e54aac25086": {
   "faces": "right",
