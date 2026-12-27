@@ -44,7 +44,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen saçından bir tutam bırakır mıydın?
 - **Kaynak:** https://www.ntv.com.tr/galeri/seyahat/dunyanin-en-ilginc-muzelerinden-biri-kapadokya-sac-muzesi,BVjHgsPDikW6qBj_gfjSlw · https://hurriyetdailynews.com/hair-museum-exhibits-thousands-of-hairs-156250
 
-### 3. Kütahya, Aizanoi pazar yeri · kör puan 14,0 (yeni son söz, 26.12, iki okuma; eski sözler aynı okumalarda 12 ve 12)
+### 3. Kütahya, Aizanoi pazar yeri · kör puan 14,0 (yeni son söz, 26.12 ve 27.12'de dört okuma, hepsi 14)
 - **Başlık:** Kütahya'da insan fiyatının yazılı olduğu antik duvar
 - **Replikler:** "Duvarda insanın fiyatı yazıyor!" · "Eşeğin fiyatı da yazıyor" · "Köle kaç para?" · "İki eşek ediyor" · "Efendim... beni neden pazara getirdin?"
 - **Hikâye:** Yaklaşık 1.700 yıl önce yuvarlak pazar yerinin duvarına azami fiyatlar kazınmış. Listede bir kölenin fiyatı iki eşeğinkine denk.
@@ -71,7 +71,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu ateşin yanında gece kalır mıydın?
 - **Kaynak:** https://www.kemer.bel.tr/en/historical-places/yanartas.html · https://www.discoverwildlife.com/environment/mount-chimaera-turkey
 
-### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
+### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15, 27.12'de 13 ve 13; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
 - **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
 - **Hikâye:** 1969'da bir idam mahkûmu bir yıl boyunca parmaklığı keser, çarşaftan iple duvarı aşıp denize atlar. Birkaç gün sonra ekmek isterken yakalanır.
@@ -107,7 +107,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o delikten geçmeyi dener miydin?
 - **Kaynak:** https://www.haberturk.com/hacibektas-ta-delikli-tas-tan-gecip-kutsal-sayilan-mekanlari-ziyaret-ediyorlar-3512731 · https://www.excursionmania.com/ttd/3798/cilehane-and-the-poets-path-blg-3798
 
-### 12. Antalya, Aspendos · kör puan 13,0
+### 12. Antalya, Aspendos · kör puan 13,0 (27.12'de iki okuma: 11 ve 11; sözleri yenilenmeden seçme)
 - **Başlık:** Aspendos'ta kızını ikiye bölmeye karar veren kral
 - **Replikler:** "Kızımı ikiye böleceğim" · "Tiyatroyu bunun için yapmadım!" · "Öteki usta yarısına razı" · "O alsın, yeter ki yaşasın!" · "Kızımı seven senmişsin..."
 - **Hikâye:** Anlatılana göre kral, kızını şehre en yararlı eseri yapana verecektir. İki usta eşit çıkınca kızı ikiye bölmeye karar verir; vazgeçen, kızı gerçekten sevendir.
@@ -116,7 +116,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen kızı hangi ustaya verirdin?
 - **Kaynak:** https://www.sabah.com.tr/aspendos · https://turkishmuseums.com/blog/detail/the-duel-of-two-architects-a-legend-of-aspendos/10043/4
 
-### 13. Sivas, Kangal Balıklı Çermik · kör puan 13,0
+### 13. Sivas, Kangal Balıklı Çermik · kör puan 13,0 (27.12'de iki okuma: 10 ve 10; sözleri yenilenmeden seçme)
 - **Başlık:** Sivas'ta balıkların yarayı temizlediği anlatılan kaplıca
 - **Replikler:** "Balıklar ayağını yiyor!" · "Zaten yara içindeydi" · "Çek ayağını sudan!" · "Canım hiç acımıyor ki" · [kart: Birkaç gün sonra] · "Yaram nereye gitti?"
 - **Hikâye:** Anlatılana göre ayağı yaralı bir çoban sıcak suya girer, küçük balıklar yarasını temizler, yara iyileşir.
@@ -125,7 +125,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen ayağını o havuza sokar mıydın?
 - **Kaynak:** https://www.hurriyet.com.tr/mahmure/doktor-baliklar-sifa-dagitiyor-34657308 · https://termalrehber.com/kaplicalar/balikli-cermik/ · https://www.kangal.bel.tr/icerik/kangal-balikli-kaplica
 
-### 14. Tarsus, Danyal Makamı · kör puan 13,0
+### 14. Tarsus, Danyal Makamı · kör puan 13,0 (27.12'de iki okuma: 11 ve 12)
 - **Başlık:** Tarsus'ta çalınmasın diye nehrin altına saklanan mezar
 - **Replikler:** "Peygamberin mezarını çalacaklar!" · "Üstünden nehri geçirin" · "Koca nehri mi?" · "Sabaha kadar kazın!" · [kart: Yüzyıllar sonra] · "Caminin altından su sesi geliyor"
 - **Hikâye:** Anlatılana göre mezar çalınmasın diye nehrin yatağı değiştirilir, su mezarın üstünden akıtılır. 2006'da caminin altında kalıntılar bulundu.
@@ -134,7 +134,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bir mezarı nereye saklardın?
 - **Kaynak:** https://kureansiklopedi.com/tr/detay/danyal-peygamber-makami-ea160 · https://en.wikipedia.org/wiki/Mausoleum_of_Danyal
 
-### 15. Bingöl Solhan, Yüzen Adalar · kör puan 13,0
+### 15. Bingöl Solhan, Yüzen Adalar · kör puan 13,0 (27.12'de iki okuma: 10 ve 12)
 - **Başlık:** Bingöl'de yerinde durmayan adalar
 - **Replikler:** "Baba, ada gitmiş!" · "Ada yürür mü oğlum?" · "Dün tam buradaydı!" · "Yanlış yere bakıyorsun" · "Arkana bak, bize geliyor!"
 - **Hikâye:** Solhan'daki küçük gölde, dibe bağlı olmayan üç yeşil adacık rüzgârla yer değiştirir.
@@ -143,14 +143,14 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o adanın üstünde uyur muydun?
 - **Kaynak:** https://www.dha.com.tr/foto-galeri/profesorden-yuzen-adalar-icin-kurallara-uyulmazsa-kaybederiz-uyarisi-2108544 · https://www.haberturk.com/bingol-deki-yuzen-adalar-dort-mevsim-dogaseverleri-agirliyor-3753501
 
-### 16. Marmaris, Orhaniye Kızkumu · kör puan 12,9 (tek okuma)
-- **Başlık:** Marmaris'te denizin ortasında aniden biten kum yolu
-- **Replikler:** "Baba, korsanlar geliyor!" · "Eteğine kum doldur, denize dök!" · "Kum beni taşır mı?" · "Döktüğün yere bas, yürü!" · [kart: Bir süre sonra] · "Baba... Kum bitti"
-- **Hikâye:** Anlatılana göre korsanlardan kaçan ve yüzme bilmeyen kız, eteğindeki kumu denize döküp üstünde yürür. Kum karşıya varmadan biter.
-- **Son kare:** `Kiz kumu 1380682 Nevit.jpg` (CC BY-SA 3.0: denizin ortasında yürüyen insanlar); yedek: `Kızkumu 02.jpg` (CC BY-SA 4.0)
-- **Dikkat:** Boğulma gösterilmez. Kum yolu doğal bir oluşum, açıklamada bir cümleyle söyle.
-- **Taraf sorusu:** Sen olsan denize mi yürürdün, kıyıda mı saklanırdın? · **Kardeşi:** Ölüdeniz (6,0 kat)
-- **Kaynak:** https://www.aa.com.tr/tr/yasam/su-ustunde-yuruyormus-hissi-veren-kizkumu-plajina-ziyaretci-akini/874444 · https://www.hurriyet.com.tr/gundem/turistler-buraya-denizin-ustunde-yurumek-icin-akin-ediyor-40443423
+### 41. Van, Akdamar Adası · kör puan 14,0 (27.12, iki okuma, yeni sözler; fotoğraflara daha bakılmadı)
+- **Başlık:** Van Gölü'nde her gece fener yakılan ada
+- **Replikler:** "Feneri söndürme baba, boğulur!" · "Kime yakıyorsun bu feneri?" · "Işığa doğru yüzüyor!" · "O zaman yolunu şaşırsın" · [kart: Bir süre sonra] · "Baba... Artık sesi gelmiyor"
+- **Hikâye:** Anlatılana göre adadaki kız, her gece kıyıdan yüzerek gelen gence fenerle yol gösterir. Babası öğrenince feneri alıp ışığın yerini değiştirir, genç gölde yolunu kaybeder.
+- **Son kare:** `Akdamar Adası (Van, Türkiye).JPG` (CC BY-SA 3.0); yanına iki fotoğraf daha bulunacak
+- **Dikkat:** Kaynaklar yeniden denetlenecek. Kızın sonu anlatılmaz. Okuyucular yüzenin sevgili olduğunu ve babanın nedenini replikte duymak istiyor. Kızkumu gibi baba, kız ve su hikâyesi: araya en az 3 bölüm girsin.
+- **Taraf sorusu:** Sen o baba olsan feneri söndürür müydün? · **Kardeşi:** Ölüdeniz (6,0 kat)
+- **Kaynak:** denetlenecek (önce Vikipedi "Akdamar Adası" ve Van Valiliği)
 
 ### 13'ün altı: fotoğrafı hazır, sözleri yeniden yazılıp kör okumada 13'ü geçerse kullanılır
 
@@ -375,6 +375,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Marmaris, Orhaniye Kızkumu ✅ `marmaris-kizkumu` (27.12)
 - Şanlıurfa, Balıklıgöl balıkları ✅ `urfa-balikligol-baliklari` (26.12)
 - Hasankeyf, Zeynel Bey Türbesi ✅ `hasankeyf-yuruyen-turbe` (25.12)
 - Van, Meher Kapı ✅ `van-meher-kapi` (24.12)
@@ -386,7 +387,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 |---|---|---|---|
 | Mardin Dara'da toplu mezar | 12,8 | cam zeminin altındaki kemikler; 573-591 hikâyesi yorumdur, çocuk kemikleri var: saygılı ton | kemiklerin serbest fotoğrafı yok; dışarısı `Dara Nekropol Alanı.jpg` (CC0) |
 | Yozgat Gelin Kayası | 12,8 | eşkıyadan kurtulmak için taş olmayı dileyen gelin | serbest fotoğraf yok |
-| Van, Akdamar | 12,5 | kızının fenerini alıp ışığı oynatan baba; okuyucular babanın kim olduğunu ve neden yaptığını ilk iki replikte duymak istiyor | `Akdamar Adası (Van, Türkiye).JPG` (CC BY-SA 3.0) |
+| Van, Akdamar | 12,5 | kızının fenerini alıp ışığı oynatan baba; yeni sözlerle yukarıda 41 numara | `Akdamar Adası (Van, Türkiye).JPG` (CC BY-SA 3.0) |
 | Fethiye, Kayaköy | 12,5 | yüz yıldır boş duran beş yüz ev ve saklanan anahtar; anahtar temsilîdir, siyasi ton yok | Commons "Kayaköy, Fethiye" kategorisi (174 dosya) |
 | Mersin Aynalıgöl (Gilindire) | 12,5 | 1999'da kirpinin peşinden giren çoban dağın içinde göl bulur; ad verme | `Gilindire cave lake.jpg` (CC BY-SA 4.0) |
 | Adana Misis Köprüsü (Lokman Hekim) | 12,5 | ölümsüzlük reçetesi köprüden suya düşer; kaynaklarda fırtına yok | `Misis Bridge - Misis Köprüsü 01.JPG` (CC BY-SA 4.0) |

@@ -179,6 +179,10 @@
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/temsilci2000_gergin.png"
  },
+ "13abcfe39ddc7b4af31c8ded4fd37ab1daff75a1": {
+  "faces": "right",
+  "file": "episodes/marmaris-kizkumu/chars/baba_buyuran.png"
+ },
  "13fda137d0d10e11dd5dd23798d6ba3bdff81146": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/terli.png"
@@ -210,6 +214,10 @@
  "19a3e201655777de248157ec33f97663e63673ed": {
   "faces": "right",
   "file": "episodes/bodrum-mozole-1522/chars/hosp_sok.png"
+ },
+ "19eba5eea12f42522fac900bbde780c03b94f350": {
+  "faces": "right",
+  "file": "episodes/marmaris-kizkumu/chars/kiz_sok.png"
  },
  "1a4e703fa9ac2406f829a206897de84b2496fca7": {
   "faces": "right",
@@ -398,6 +406,10 @@
  "352072bb5d8d0a4bdcef95347d141923cf9a74b0": {
   "faces": "right",
   "file": "assets/characters/koylu_kasketli_biyikli.png"
+ },
+ "353c2fe1f83a32d47bb818da06d7a8cd08dfefd3": {
+  "faces": "right",
+  "file": "episodes/marmaris-kizkumu/chars/baba_telasli.png"
  },
  "353e4c2427f4f4aa6f65498eab3e9aed4639e3fc": {
   "faces": "left",
@@ -1507,6 +1519,10 @@
   "faces": "right",
   "file": "episodes/sardes-migfer/chars/asker_sakin.png"
  },
+ "b2d2974d6cb8455987c1fb161a90e22bf938423e": {
+  "faces": "right",
+  "file": "episodes/marmaris-kizkumu/chars/kiz_korkan.png"
+ },
  "b2e2560974b261781d6a7052580474f02dc170ca": {
   "faces": "right",
   "file": "assets/kit/anne_basortulu2/sakin.png"
@@ -1666,6 +1682,10 @@
  "c9bd1927d467567081fca89e8e1c33b720122da4": {
   "faces": "right",
   "file": "episodes/anemas-zindani-1376/chars/imparator_sakin.png"
+ },
+ "ca07d8a11a4a5837be2faa1eaeaac5f6fbab9492": {
+  "faces": "right",
+  "file": "episodes/marmaris-kizkumu/chars/kiz_bagiran.png"
  },
  "ca74112f568126536d95ad0a7510f36daa49e97e": {
   "faces": "right",
