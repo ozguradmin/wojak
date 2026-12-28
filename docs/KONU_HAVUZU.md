@@ -44,15 +44,6 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen saçından bir tutam bırakır mıydın?
 - **Kaynak:** https://www.ntv.com.tr/galeri/seyahat/dunyanin-en-ilginc-muzelerinden-biri-kapadokya-sac-muzesi,BVjHgsPDikW6qBj_gfjSlw · https://hurriyetdailynews.com/hair-museum-exhibits-thousands-of-hairs-156250
 
-### 3. Kütahya, Aizanoi pazar yeri · kör puan 14,0 (yeni son söz, 26.12 ve 27.12'de dört okuma, hepsi 14)
-- **Başlık:** Kütahya'da insan fiyatının yazılı olduğu antik duvar
-- **Replikler:** "Duvarda insanın fiyatı yazıyor!" · "Eşeğin fiyatı da yazıyor" · "Köle kaç para?" · "İki eşek ediyor" · "Efendim... beni neden pazara getirdin?"
-- **Hikâye:** Yaklaşık 1.700 yıl önce yuvarlak pazar yerinin duvarına azami fiyatlar kazınmış. Listede bir kölenin fiyatı iki eşeğinkine denk.
-- **Fotoğraf (24.12'de bakıldı):** 1) yazının kendisi: `Aizanoi round building Diocletian's price edict (1993).jpg` (CC BY 4.0, Mark Landon) · 2) `Aizanoi Macellum june 2008 2341.jpg` (CC BY-SA 4.0, Dosseman; dikey 2832x4256, yazılı duvar ve sütun) · 3) `Macellum of Aizanoi.jpg` (CC BY-SA 3.0, Htkava; yuvarlak yapının bütünü). Arka plan 2'nin duvarı; aynı yazarın `… 2320-2342` dosyaları da serbest (kategori: Aizanoi Macellum)
-- **Dikkat (26.12 olgu denetimi):** İki eşek yalnız 16-40 yaş erkek köle (30.000 denarius) ve binek eşeği (15.000) için, tavan fiyat olarak doğru; yük eşeği 7.000. Burada köle satıldığına kanıt yok. "Köle" sözü açıklamada geçsin, izleyici bağlamı anlasın. "Dünyanın ilk borsası" sık yazılıyor ama tartışmalı, kesin söyleme. Fiyatlar imparatorun koyduğu üst sınırdır (301).
-- **Taraf sorusu:** Sence bugün böyle bir liste çıksa ne yazardı?
-- **Kaynak:** https://www.dunya.com/foto-galeri/gundem/iste-quotdunyanin-ilk-borsasiquot-galeri-42988 · https://en.wikipedia.org/wiki/Aizanoi
-
 ### 4. Avanos, Özkonak yeraltı şehri · kör puan 14,3
 - **Başlık:** Avanos'ta tarlasına verdiği su kaybolan çiftçi
 - **Replikler:** "Baba, toprak suyu yutuyor!" · "Fare deliğidir, kaz orayı" · "Kolum dibine yetişmiyor" · "Işık tut bakayım" · "Baba... Aşağıda şehir var!"
@@ -71,7 +62,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu ateşin yanında gece kalır mıydın?
 - **Kaynak:** https://www.kemer.bel.tr/en/historical-places/yanartas.html · https://www.discoverwildlife.com/environment/mount-chimaera-turkey
 
-### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15, 27.12'de 13 ve 13; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
+### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15, 27.12'de 13 ve 13, 28.12'de 15 ve 15; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
 - **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
 - **Hikâye:** 1969'da bir idam mahkûmu bir yıl boyunca parmaklığı keser, çarşaftan iple duvarı aşıp denize atlar. Birkaç gün sonra ekmek isterken yakalanır.
@@ -143,7 +134,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o adanın üstünde uyur muydun?
 - **Kaynak:** https://www.dha.com.tr/foto-galeri/profesorden-yuzen-adalar-icin-kurallara-uyulmazsa-kaybederiz-uyarisi-2108544 · https://www.haberturk.com/bingol-deki-yuzen-adalar-dort-mevsim-dogaseverleri-agirliyor-3753501
 
-### 41. Van, Akdamar Adası · kör puan 14,0 (27.12, iki okuma, yeni sözler; fotoğraflara daha bakılmadı)
+### 41. Van, Akdamar Adası · kör puan 14,0 (27.12'de 14 ve 14, 28.12'de 15 ve 13; fotoğraflara daha bakılmadı)
 - **Başlık:** Van Gölü'nde her gece fener yakılan ada
 - **Replikler:** "Feneri söndürme baba, boğulur!" · "Kime yakıyorsun bu feneri?" · "Işığa doğru yüzüyor!" · "O zaman yolunu şaşırsın" · [kart: Bir süre sonra] · "Baba... Artık sesi gelmiyor"
 - **Hikâye:** Anlatılana göre adadaki kız, her gece kıyıdan yüzerek gelen gence fenerle yol gösterir. Babası öğrenince feneri alıp ışığın yerini değiştirir, genç gölde yolunu kaybeder.
@@ -151,6 +142,15 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Dikkat:** Kaynaklar yeniden denetlenecek. Kızın sonu anlatılmaz. Okuyucular yüzenin sevgili olduğunu ve babanın nedenini replikte duymak istiyor. Kızkumu gibi baba, kız ve su hikâyesi: araya en az 3 bölüm girsin.
 - **Taraf sorusu:** Sen o baba olsan feneri söndürür müydün? · **Kardeşi:** Ölüdeniz (6,0 kat)
 - **Kaynak:** denetlenecek (önce Vikipedi "Akdamar Adası" ve Van Valiliği)
+
+### 42. Adana, Misis Köprüsü · kör puan 13,5 (28.12, iki okuma: 12 ve 15, yeni sözler; fotoğraflara daha bakılmadı)
+- **Başlık:** Adana'da ölümsüzlük çaresinin düştüğü köprü
+- **Replikler:** "Ölüme çare buldum!" · "Kimse ölmeyecek mi artık?" · "Hepsi bu kâğıtta yazıyor" · "Köprüde sıkı tut!" · "Kâğıt... Nehir kâğıdı aldı!"
+- **Hikâye:** Anlatılana göre bir hekim ölümsüzlüğün çaresini bulup yazar. Ceyhan Nehri'nin üstündeki köprüden geçerken yazdığı nehre düşer.
+- **Fotoğraf:** Commons "Misis Bridge" kategorisi: `Misis Bridge - Misis Köprüsü 01.JPG` … `10.JPG` (CC BY-SA 4.0, yaklaşık 1824x1160), `Misis Köprüsü Panoramik.jpg` (CC BY-SA 2.5, 2852x1583)
+- **Dikkat:** Hekim Lokman Hekim'dir; adı replikte geçmez. Bazı anlatılarda kâğıdı melek düşürür, bazılarında defterdir: "anlatılana göre" de, melek çizme. Okuyucular sonu önceden tahmin ediyor: son söz güçlenirse yeniden okut.
+- **Taraf sorusu:** Sen ölümsüz olmak ister miydin?
+- **Kaynak:** https://efsane.net/lokman-hekim-efsanesi/ · https://dunyalilar.org/lokman-hekim-efsanesi.html/
 
 ### 13'ün altı: fotoğrafı hazır, sözleri yeniden yazılıp kör okumada 13'ü geçerse kullanılır
 
@@ -375,6 +375,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Kütahya, Aizanoi fiyat duvarı ✅ `kutahya-aizanoi-fiyat-duvari` (28.12)
 - Marmaris, Orhaniye Kızkumu ✅ `marmaris-kizkumu` (27.12)
 - Şanlıurfa, Balıklıgöl balıkları ✅ `urfa-balikligol-baliklari` (26.12)
 - Hasankeyf, Zeynel Bey Türbesi ✅ `hasankeyf-yuruyen-turbe` (25.12)
@@ -390,13 +391,13 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 | Van, Akdamar | 12,5 | kızının fenerini alıp ışığı oynatan baba; yeni sözlerle yukarıda 41 numara | `Akdamar Adası (Van, Türkiye).JPG` (CC BY-SA 3.0) |
 | Fethiye, Kayaköy | 12,5 | yüz yıldır boş duran beş yüz ev ve saklanan anahtar; anahtar temsilîdir, siyasi ton yok | Commons "Kayaköy, Fethiye" kategorisi (174 dosya) |
 | Mersin Aynalıgöl (Gilindire) | 12,5 | 1999'da kirpinin peşinden giren çoban dağın içinde göl bulur; ad verme | `Gilindire cave lake.jpg` (CC BY-SA 4.0) |
-| Adana Misis Köprüsü (Lokman Hekim) | 12,5 | ölümsüzlük reçetesi köprüden suya düşer; kaynaklarda fırtına yok | `Misis Bridge - Misis Köprüsü 01.JPG` (CC BY-SA 4.0) |
 | Bursa Ulu Cami'nin içindeki havuz | 12,5 | evini satmayan kadın efsanesi; kaynağı zayıf | Commons'ta bol |
-| Amasya, Ferhat'ın kanalı | 12,5 | Şirin için dağı delen Ferhat; ölümü gösterme | `Amasya-watercanal-01.JPG` ve devamı (CC BY-SA 4.0) |
+| Amasya, Ferhat'ın kanalı | 12,5 (28.12'de yeni sözlerle 11 ve 12) | Şirin için dağı delen Ferhat; ölümü gösterme | `Amasya-watercanal-01.JPG` ve devamı (CC BY-SA 4.0) |
 | Bozcaada Kalesi | 12,3 | iftirayla sandıkta denize atılan oğul; baltayla kesilen halat ayrıntısını doğrula | `Çanakkale Bozcaada Kalesi.jpg` (CC BY-SA 4.0) |
 | Tunceli, Munzur Gözeleri | 12,0 | çobanın döktüğü sütten fışkıran su; Aleviler için kutsal, saygılı ton | aranacak |
 | Bergama Asklepion | 12,0 | kapıdan çevrilen hasta yılan zehirli süt içip iyileşir; ölmek isteyen sürüm kullanılmaz | yılanlı sütun (Commons'ta ara) |
 | Hatay Titus Tüneli | 12,0 | dağı elle delen esirler; "bin esir" rivayet, kapalı bölüm 130 m | `Titus Tunnel, Seleucia Pieria.jpg` (CC BY-SA 3.0) |
+| Hatay Hıdırbey, Musa Ağacı | 9,5 (28.12) | değnekten yeşerdiği anlatılan dev çınar; okuyucular tehlike yok dedi | aranacak |
 | Karaman Taşkale ambarları | 12,0 | uçuruma oyulmuş 250'den fazla ambar; çoğu artık kullanılmıyor | Commons "Taşkale Tahıl Ambarları" |
 | Bursa Gölyazı, Ağlayan Çınar | 12,0 | efsanenin sonu intihar: o bölüm anlatılmaz | `Ağlayan Çınar, Gölyazı 01.jpg` (CC BY 4.0) |
 | Ayvalık Şeytan Sofrası | 12,0 | kayadaki dev ayak izi; üç ayrı anlatısı var | Commons'ta var (iz demir parmaklık içinde) |

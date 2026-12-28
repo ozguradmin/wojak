@@ -355,6 +355,10 @@
   "faces": "right",
   "file": "episodes/en-lustig-eiffel-tower/chars/b_sok.png"
  },
+ "2cf1e75b9c1b0b1ff2b9430ed7f75126ede83ad5": {
+  "faces": "right",
+  "file": "episodes/kutahya-aizanoi-fiyat-duvari/chars/kole_saskin.png"
+ },
  "2d1f5c5ccbb8de6c3c117c12e80f8a79887ef236": {
   "faces": "right",
   "file": "episodes/hannibal-gebze-yedi-kapi/chars/hizmetkar_sok.png"
@@ -395,6 +399,10 @@
   "faces": "right",
   "file": "episodes/en-slotin-demon-core/chars/b_sakin.png"
  },
+ "3238cce5f0b1e1f3380133cb61b20a8dd6cfc211": {
+  "faces": "right",
+  "file": "episodes/kutahya-aizanoi-fiyat-duvari/chars/kole_sok.png"
+ },
  "3336125c88491e3e0ede365d5ebef926c88a1400": {
   "faces": "right",
   "file": "episodes/karakoy-tunel-1874/chars/esnaf_sakin.png"
@@ -414,6 +422,10 @@
  "353e4c2427f4f4aa6f65498eab3e9aed4639e3fc": {
   "faces": "left",
   "file": "episodes/hosap-kalesi-usta/chars/bey_sakin.png"
+ },
+ "3567cb2cb823bc2a21795b833c77f37dbfb07cc2": {
+  "faces": "right",
+  "file": "episodes/kutahya-aizanoi-fiyat-duvari/chars/kole_tedirgin.png"
  },
  "35d4c572f414dbc2fb2f0e8dac2461c1fec5ab14": {
   "faces": "right",
@@ -1671,6 +1683,10 @@
   "faces": "right",
   "file": "episodes/meryem-ana-evi-1891/chars/b_sakin.png"
  },
+ "c842e4391723bae92b0b2e63a1ffdbf085435ea5": {
+  "faces": "right",
+  "file": "episodes/kutahya-aizanoi-fiyat-duvari/chars/efendi_sakin.png"
+ },
  "c97d9c5ba713573c4f1cd32db5fc2fea8725ba59": {
   "faces": "right",
   "file": "episodes\\karun-hazinesi-bros\\chars\\mufettis_sok.png"
@@ -1946,6 +1962,10 @@
  "ede385aef7cf2374126f33909203e5dc53c1987f": {
   "faces": "right",
   "file": "episodes/en-bat-bomb/chars/a_sok.png"
+ },
+ "ee4da23ee0cd43c85ccf91d878965c67bfadfe2a": {
+  "faces": "right",
+  "file": "episodes/kutahya-aizanoi-fiyat-duvari/chars/efendi_sinsi.png"
  },
  "ee93c64300d4323858683f088b2da4ceba6afe9c": {
   "faces": "right",
