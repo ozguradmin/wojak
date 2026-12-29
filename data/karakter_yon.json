@@ -247,6 +247,10 @@
   "faces": "right",
   "file": "episodes/hosap-kalesi-usta/chars/usta_sakin.png"
  },
+ "1fbe5254adbd7700b76ba0d0f6705bc1bc58a445": {
+  "faces": "left",
+  "file": "episodes/silifke-kopru-kurban/chars/kalfa_telasli.png"
+ },
  "1fec08c10466ce68e144c0fdebb0423d776ef1f0": {
   "faces": "left",
   "file": "episodes/en-cromwell-posthumous/chars/a_sok.png"
@@ -847,6 +851,10 @@
   "faces": "right",
   "file": "episodes/yerebatan-bodrum-balik/chars/evsahibi_sakin.png"
  },
+ "623d70bd9ab6bd9685e3850b0e74c75b5b269ce8": {
+  "faces": "right",
+  "file": "episodes/silifke-kopru-kurban/chars/usta_sok.png"
+ },
  "625472bb8fdcd06043ae8705f445fb5f8593c2d7": {
   "faces": "front",
   "file": "episodes/en-boston-molasses-flood/chars/b_kaynak.png"
@@ -1346,6 +1354,10 @@
  "9ab8a15e8ca35843a712ff7b563645c7085be6df": {
   "faces": "right",
   "file": "episodes/pera-palas-anahtar-1979/chars/b_gazeteci_sok.png"
+ },
+ "9b6ebf33d032ab6ae306b1e6572685cec974e266": {
+  "faces": "left",
+  "file": "episodes/silifke-kopru-kurban/chars/kalfa_memnun.png"
  },
  "9b89c2a589a4e1de4264b74bf54c17650b41eb3d": {
   "faces": "right",
@@ -1995,6 +2007,10 @@
   "faces": "right",
   "file": "episodes/hope-elmasi-posta-1958/chars/b_memur_sok.png"
  },
+ "f35fb3a90bd03a2c8b53105e924ebae8cea82782": {
+  "faces": "left",
+  "file": "episodes/silifke-kopru-kurban/chars/kalfa_sakin.png"
+ },
  "f3df8dc3ca7e7a6839e644bb1cf60f301aee0192": {
   "faces": "right",
   "file": "episodes/en-titan-novel-1898/chars/a_sakin.png"
@@ -2094,6 +2110,10 @@
  "fe342ddcde5a2308240e4a52818e7374c57568d8": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/kaymakcalan_dusunceli.png"
+ },
+ "fe847971e1cf095e1519f5d2d617b12b7356520d": {
+  "faces": "right",
+  "file": "episodes/silifke-kopru-kurban/chars/isci_kaygili.png"
  },
  "ff03ab0678eb6f448086678cff871d91c6a04a6c": {
   "faces": "right",

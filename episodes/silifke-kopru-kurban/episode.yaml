@@ -1,0 +1,59 @@
+id: silifke-kopru-kurban
+title: "Silifke'de can istediği anlatılan taş köprü"
+layout: full
+music: klasik                  # önceki bölüm kanal (kutahya-aizanoi-fiyat-duvari); sıra klasikte
+
+# A (sol): kalfa · B (sağ): işçi · karttan sonra gelen (sağ): usta; üçü de kurgu.
+scenes:
+  - {type: dialog, duration: 1.9, bg: img/arka.jpg, blur: 2.0, chars: [{img: chars/kalfa_telasli.png, side: left}], text: "Köprü yine çöktü,\ncan istiyor!"}
+  - {type: dialog, duration: 1.5, bg: img/arka.jpg, blur: 2.0, chars: [{img: chars/isci_kaygili.png, side: right, olcek: 1.12}], text: "Duvara kimi\ngömeceksiniz?"}
+  - {type: dialog, duration: 1.8, bg: img/arka.jpg, blur: 2.0, chars: [{img: chars/kalfa_sakin.png, side: left}], text: "Sabah suya\nilk kim gelirse"}
+  - {type: card, duration: 1.1, text: "Sabah olunca"}
+  - {type: dialog, duration: 1.9, bg: img/arka.jpg, blur: 2.0, chars: [{img: chars/kalfa_memnun.png, side: left}], text: "Duvarı ördük usta,\nköprü duruyor"}
+  - {type: dialog, duration: 2.0, bg: img/arka.jpg, blur: 2.0, chars: [{img: chars/usta_sok.png, side: right}], text: "Bu ses...\nKarımın sesi!"}
+  - {type: evidence, duration: 1.4, images: [img/kanit_1.jpg]}
+  - {type: evidence, duration: 1.2, images: [img/kanit_2.jpg]}
+  - {type: evidence, duration: 1.1, images: [img/kanit_3.jpg]}
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Silifke'de can istediği anlatılan taş köprü
+  Olayın tamamı sabit yorumda 👇
+hashtags: [silifke, mersin, efsane]
+
+pinned_comment: |
+  Silifke Taşköprüsü, Mersin'in Silifke ilçesinde Göksu Nehri üzerinde bulunan ve yapılırken bir insanın kurban edildiği anlatılan tarihi bir köprüdür.
+
+  Yazıtına göre buradaki ilk köprü 77-78 yıllarında, Roma İmparatoru Vespasianus döneminde yapıldı. Bugün görülen yedi kemerli köprü 1870'lerde büyük ölçüde yenilendi. Köprü bugün yayalara açık.
+
+  Anlatılana göre köprünün ayakları gündüz örülür, sabah yerinde bulunmazmış. Günler böyle geçince çalışanlar Göksu'nun bir kurban istediğine inanmış. Sabah ırmağa ilk gelen kişiyi köprünün ayağına gömmeye karar vermişler.
+
+  Sabah su almaya bir kadın gelmiş. Kadını köprünün ayağına gömmüşler, köprü bir daha yıkılmamış. Gelen, köprüyü yapan ustanın karısıymış. Bu anlatıda usta karardan habersizdir; karısını evde bulamayınca olanı anlar. Kadının sesinin köprüden hâlâ duyulduğu söylenir. Başka bir derlemede ise kararı ustalardan biri önerir ve suya ilk gelen, o ustanın on sekiz yaşındaki kızı olur.
+
+  Bu bir halk efsanesidir. Köprüde birinin kurban edildiğini gösteren bir belgeye ulaşmadık. Videodaki konuşmalar canlandırmadır; ustanın o sabah sesi duyması bizim kurgumuzdur.
+
+  Sen o usta olsan köprüyü yıkar mıydın, yoksa bırakıp gider miydin?
+
+credits: "Taş Köprü (Silifke) 2026-08-06 10.20.24 1791237083 (Canercangul, 2026, CC BY-SA 4.0); Silifke Taşköprü in 2006 1981, in 2006 1990 ve in 2008 3786 (Dosseman, 2006 ve 2008, CC BY-SA 4.0); Wikimedia Commons. Lisans: https://creativecommons.org/licenses/by-sa/4.0. Fotoğraflar kırpıldı, parlaklığı düzeltildi; arka plan yumuşatıldı."
+ai_generated: false
+
+ek_maddeler:
+  - "**Video bir canlandırmadır:** kalfa, işçi, usta ve sözleri kurgudur. Derlenmiş efsanede olan: her gece yıkılan ayaklar, sabah ırmağa ilk gelenin gömülmesi, gelenin ustanın karısı olması, hâlâ duyulduğu söylenen ses."
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "Beklenen yorum: \"Aslında usta haberi olmadan yapıldı.\" Yanıt: Evet, videoda da kararı işçiler veriyor, usta sabah öğreniyor. Gelenin ustanın kızı olduğu bir anlatı da var; açıklamada yazıyor."
+  - "Beklenen yorum: \"Bu köprü Roma'dan kalma değil.\" Yanıt: İlki Roma döneminde yapıldı; bugünkü köprü 1870'lerdeki onarımın eseri, açıklamada yazıyor."
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+
+sources:
+  - "Efsane: ayakların yıkılması, ırmağa ilk gelen, ustanın karısı, sesin duyulması (Özlem Ünalan, Türk Halk Kültüründe Köprünün Yeri, Folklor Akademi 8/4, 2025; Ağcalar 2009 tezinden): https://dergipark.org.tr/tr/download/article-file/5289151"
+  - "Efsane, uzun anlatı; usta karardan habersiz (Abdullah Toroslu, Silifke Köprüsü Efsanesi, 1999): https://www.yumuktepe.com/silifke-koprusu-efsanesi/"
+  - "Efsane, derleme: Şenel Keskin; özetten okundu (Kültür Portalı, Göksu Köprüsü Efsanesi): https://www.kulturportali.gov.tr/turkiye/mersin/kulturatlasi/goksu-koprusu-efsanesi"
+  - "Öteki anlatı: öneren usta ve on sekizlik kızı, Taş Köprü (Faruk Çolak, İnsan Kurban Etme Konulu Bir Kıbrıs Türk Efsanesi, TÜBAR 19, 2006; Sakaoğlu 1992'den): https://dergipark.org.tr/en/download/article-file/156862"
+  - "Roma yazıtı 77-78, yedi kemer, restorasyon sonrası yaya kullanımı (Anadolu Ajansı): https://www.aa.com.tr/tr/kultur/mersindeki-roma-koprusu-aslina-uygun-restore-ediliyor-/2700501"
+  - "Yazıt, 1870'lerdeki yeniden yapım, yedi kemer, bugün yaya (Türkiye Turizm Ansiklopedisi): https://turkiyeturizmansiklopedisi.com/silifke-tas-kopru"
+  - "GÖRSEL img/arka.jpg — 'Silifke Taşköprü in 2006 1990.jpg', Dosseman, 15.09.2006, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Silifke_Ta%C5%9Fk%C3%B6pr%C3%BC_in_2006_1990.jpg. Değişiklik: kırpım, renk, parlaklık, yumuşatma"
+  - "GÖRSEL img/kanit_1.jpg — 'Taş Köprü (Silifke) 2026-08-06 10.20.24 1791237083.JPG', Canercangul, 06.08.2026, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Ta%C5%9F_K%C3%B6pr%C3%BC_(Silifke)_2026-08-06_10.20.24_1791237083.JPG. Değişiklik: kırpım, parlaklık"
+  - "GÖRSEL img/kanit_2.jpg — 'Silifke Taşköprü in 2006 1981.jpg', Dosseman, 15.09.2006, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Silifke_Ta%C5%9Fk%C3%B6pr%C3%BC_in_2006_1981.jpg. Değişiklik: kırpım, parlaklık"
+  - "GÖRSEL img/kanit_3.jpg — 'Silifke Taşköprü in 2008 3786.jpg', Dosseman, 2008, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Silifke_Ta%C5%9Fk%C3%B6pr%C3%BC_in_2008_3786.jpg. Değişiklik: kırpım, parlaklık"

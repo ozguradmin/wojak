@@ -62,7 +62,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu ateşin yanında gece kalır mıydın?
 - **Kaynak:** https://www.kemer.bel.tr/en/historical-places/yanartas.html · https://www.discoverwildlife.com/environment/mount-chimaera-turkey
 
-### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15, 27.12'de 13 ve 13, 28.12'de 15 ve 15; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
+### 7. Sinop, Tarihi Cezaevi · kör puan 14,0 (26.12'de iki okuma daha: 13 ve 15, 27.12'de 13 ve 13, 28.12'de 15 ve 15, 29.12'de 15, 13, 12 ve 13; önce mahkûmun ve yakınlarının hayatta olup olmadığına bak)
 - **Başlık:** Sinop Cezaevi'nden kaçan idam mahkûmunun hatası
 - **Replikler:** "Beni asacaklar, bu gece kaçıyorum" · "Duvarın altı deniz!" · "Çarşaftan ip yaptım" · [kart: Birkaç gün sonra] · "Açım, bir parça ekmek..." · "Buyur otur... Ben polisim"
 - **Hikâye:** 1969'da bir idam mahkûmu bir yıl boyunca parmaklığı keser, çarşaftan iple duvarı aşıp denize atlar. Birkaç gün sonra ekmek isterken yakalanır.
@@ -80,7 +80,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu mezarın neden uzun olduğunu biliyor muydun?
 - **Kaynak:** https://en.wikipedia.org/wiki/Joshua%27s_Hill · https://www.haber7.com/seyahat/haber/2913556-istanbulun-en-cok-ziyaret-edilen-10-turbesi · https://www.insideoutinistanbul.com/joshuas-hill/
 
-### 9. Şanlıurfa, Karahantepe · kör puan 13,3
+### 9. Şanlıurfa, Karahantepe · kör puan 13,3 (26.12'de 13 ve 12, 29.12'de 13, 14, 12 ve 13)
 - **Başlık:** Şanlıurfa'da duvardan çıkan 11 bin yıllık insan başı
 - **Replikler:** "Usta, duvardan biri bakıyor!" · "Taştır, kazmaya devam et" · "Taşın burnu olur mu?" · "Fırçayı ver, yavaş..." · [kart: Günler sonra] · "On bir bin yıldır bizi izliyormuş..."
 - **Hikâye:** Kazıda toprağın altından kayaya oyulmuş bir oda ve duvardan uzanan bir insan başı çıkar. Yaklaşık 11.000 yıllık, ne için yapıldığı bilinmiyor.
@@ -89,7 +89,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen kazıcı olsan kazmaya devam eder miydin? · **Kardeşi:** Çatalhöyük'ün sekisi (3,8 kat)
 - **Kaynak:** https://tastepeler.org/en/settlements/karahantepe · https://archaeology.org/news/2021/10/21/211022-turkey-karahan-tepe-pillars/
 
-### 11. Nevşehir, Hacıbektaş Delikli Taş · kör puan 13,3
+### 11. Nevşehir, Hacıbektaş Delikli Taş · kör puan 13,3 (26 ve 27.12'de 13 ve 13, 29.12'de 13 ve 12)
 - **Başlık:** Hacıbektaş'ta günahkârın geçemediği anlatılan delik
 - **Replikler:** "Günahkâr bu delikten geçemez" · "Ben kimseye kötülük etmedim" · "Komşunun tarlasını kim sürdü?" · "O yanlışlıkla oldu..." · "Geç bakalım" · [kart: Biraz sonra] · "Sıkıştım! Bile bile sürdüm, çekin!"
 - **Hikâye:** Anlatılana göre kayadaki dar delikten yalnız günahı olmayan geçer. Ziyaretçiler bugün de sırayla dener.
@@ -134,7 +134,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o adanın üstünde uyur muydun?
 - **Kaynak:** https://www.dha.com.tr/foto-galeri/profesorden-yuzen-adalar-icin-kurallara-uyulmazsa-kaybederiz-uyarisi-2108544 · https://www.haberturk.com/bingol-deki-yuzen-adalar-dort-mevsim-dogaseverleri-agirliyor-3753501
 
-### 41. Van, Akdamar Adası · kör puan 14,0 (27.12'de 14 ve 14, 28.12'de 15 ve 13; fotoğraflara daha bakılmadı)
+### 41. Van, Akdamar Adası · kör puan 14,0 (27.12'de 14 ve 14, 28.12'de 15 ve 13, 29.12'de 14 ve 12; fotoğraflara daha bakılmadı)
 - **Başlık:** Van Gölü'nde her gece fener yakılan ada
 - **Replikler:** "Feneri söndürme baba, boğulur!" · "Kime yakıyorsun bu feneri?" · "Işığa doğru yüzüyor!" · "O zaman yolunu şaşırsın" · [kart: Bir süre sonra] · "Baba... Artık sesi gelmiyor"
 - **Hikâye:** Anlatılana göre adadaki kız, her gece kıyıdan yüzerek gelen gence fenerle yol gösterir. Babası öğrenince feneri alıp ışığın yerini değiştirir, genç gölde yolunu kaybeder.
@@ -143,7 +143,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o baba olsan feneri söndürür müydün? · **Kardeşi:** Ölüdeniz (6,0 kat)
 - **Kaynak:** denetlenecek (önce Vikipedi "Akdamar Adası" ve Van Valiliği)
 
-### 42. Adana, Misis Köprüsü · kör puan 13,5 (28.12, iki okuma: 12 ve 15, yeni sözler; fotoğraflara daha bakılmadı)
+### 42. Adana, Misis Köprüsü · kör puan 13,5 (28.12, iki okuma: 12 ve 15; 29.12'de ilk söz "Ölümsüzlüğü buldum!" ile 10 ve 12: ekranda "Ölüme" yıldızlanıyor, yeni ilk söz bulunmadan seçme; fotoğraflara daha bakılmadı)
 - **Başlık:** Adana'da ölümsüzlük çaresinin düştüğü köprü
 - **Replikler:** "Ölüme çare buldum!" · "Kimse ölmeyecek mi artık?" · "Hepsi bu kâğıtta yazıyor" · "Köprüde sıkı tut!" · "Kâğıt... Nehir kâğıdı aldı!"
 - **Hikâye:** Anlatılana göre bir hekim ölümsüzlüğün çaresini bulup yazar. Ceyhan Nehri'nin üstündeki köprüden geçerken yazdığı nehre düşer.
@@ -375,6 +375,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Mersin, Silifke Taşköprü ✅ `silifke-kopru-kurban` (29.12; listede yoktu, kör puan 14,5)
 - Kütahya, Aizanoi fiyat duvarı ✅ `kutahya-aizanoi-fiyat-duvari` (28.12)
 - Marmaris, Orhaniye Kızkumu ✅ `marmaris-kizkumu` (27.12)
 - Şanlıurfa, Balıklıgöl balıkları ✅ `urfa-balikligol-baliklari` (26.12)
