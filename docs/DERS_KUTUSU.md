@@ -635,3 +635,8 @@
 - 29.12.2026 silifke-kopru-kurban (tr): efsanedeki kişi kararı bilmiyorsa soruyu ona sordurma; kart öncesi iki yan kişi konuşup asıl kişi karttan sonra gelince replikler anlatıya uydu.
 - 29.12.2026 silifke-kopru-kurban (tr): "ölüm, öldü, ölmek" ekranda yıldızlanıyor ama "ölümsüz" ve "can istiyor" yıldızlanmıyor; replik yazarken `censor.ekran` ile baştan dene.
 - 29.12.2026 silifke-kopru-kurban (tr): kareye yakın kırpılmış üçüncü fotoğraf üstte ve altta gri bant bırakıyor, iki hakem de istemedi; kanıtları 9:16 kırpıp ver.
+- 30.12.2026 hacibektas-delikli-tas (tr): aynı hikâyenin altı ayrı hâli 12 kez okundu, ortalamaların hepsi 13,5 ile 14,5 arasında çıktı. Bir konu 14'e oturduysa söz denemesini iki turda bırak; puanı artık konu belirliyor.
+- 30.12.2026 hacibektas-delikli-tas (tr): "sıkıştım" gündelik dilde tuvalet anlamına da geliyor; takipçi hakem yakaladı. Son sözü ilk sözün fiiliyle kurmak ("bırakmaz" / "bırakmıyor") hem bunu çözdü hem puanı korudu.
+- 30.12.2026 hacibektas-delikli-tas (tr): §A0'da "fotoğrafı hazır" yazan yerde fotoğraf nesnenin kendisini göstermeyebilir (buradaki isli oyuk büyük olasılıkla mum yakılan başka bir kaya). Konuyu seçmeden önce yerin haber fotoğraflarını Commons karesiyle karşılaştır (yalnız denetim için, kullanma).
+- 30.12.2026 hacibektas-delikli-tas (tr): nesnenin adını yazan büyük tabela, başındaki kalabalıktan daha iyi ilk kanıt; kalabalık önce gelince görsel hakem MUST verdi, tabela öne geçince fotoğraf puanı 6'dan 8'e çıktı.
+- 30.12.2026 hacibektas-delikli-tas (tr): commons.py "indir" en çok 3840 px verir, "bilgi" özgün boyutu (4288) yazar; kırpım koordinatını indirilen dosyanın kendi boyutuna göre al, yoksa kenar siyah çıkıyor.

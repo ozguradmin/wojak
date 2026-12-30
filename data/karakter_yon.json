@@ -743,6 +743,10 @@
   "faces": "right",
   "file": "episodes/meryem-ana-evi-1891/chars/a_sakin.png"
  },
+ "55873dd7569d53713609083720a6132c19ffaa2f": {
+  "faces": "right",
+  "file": "episodes/hacibektas-delikli-tas/chars/anne_kuskulu.png"
+ },
  "55c386a0a4133817a377be8e1cc603904827afef": {
   "faces": "right",
   "file": "episodes/en-lustig-eiffel-tower/chars/b_sakin.png"
@@ -1118,6 +1122,10 @@
  "7e1eae8ac572070bdbfc0a79016d223ba556e4b2": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/temsilci_notr.png"
+ },
+ "7e323fd56aa8456062edd83a6b689c086122db5e": {
+  "faces": "right",
+  "file": "episodes/hacibektas-delikli-tas/chars/anne_uyaran.png"
  },
  "7e91ee2c62f064468001b59f356ea8d5a9400e33": {
   "faces": "front",
@@ -1675,6 +1683,10 @@
   "faces": "right",
   "file": "episodes\\ayasofya-viking-yazisi\\chars\\muhafiz_sok.png"
  },
+ "c543e4c636fa748a583fa27cace59e00567db6f7": {
+  "faces": "right",
+  "file": "episodes/hacibektas-delikli-tas/chars/ogul_yemin.png"
+ },
  "c634a23f427ce7e88ca36c21429039a6fe8c606e": {
   "faces": "right",
   "file": "episodes/topkapi-cellat-cesmesi/chars/genc_sakin.png"
@@ -1766,6 +1778,10 @@
  "d1f3aa04d3287ce79f3de8c43370e598063edb90": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/sakin.png"
+ },
+ "d27b38dc92975ac419524f894d8bef642f2b8085": {
+  "faces": "right",
+  "file": "episodes/hacibektas-delikli-tas/chars/ogul_sakin.png"
  },
  "d2ad2568e7dc628f9dd56f78327f123469e73fa9": {
   "faces": "right",
@@ -2086,6 +2102,10 @@
  "fc0c59fd2bb68cfd12c85070b412dc89427a2086": {
   "faces": "right",
   "file": "episodes/en-mechanical-turk/chars/b_sakin.png"
+ },
+ "fcb383e5bf532e7e4554196440981648612a17e3": {
+  "faces": "right",
+  "file": "episodes/hacibektas-delikli-tas/chars/ogul_sok.png"
  },
  "fcb62cc249d8853528fac04717b2b86179cd5f00": {
   "faces": "right",

@@ -71,7 +71,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen olsan kapıyı çalıp ekmek ister miydin? · **Kardeşi:** Alanya'nın üç taşı (5,8 kat)
 - **Kaynak:** https://www.gzt.com/tarih/turkiyenin-alcatrazi-sinop-cezaevi-2739649 · https://aslibora.blogspot.com/2014/10/basn-one-egilmesin-sinop-cezaevi.html
 
-### 8. İstanbul Beykoz, Yuşa Tepesi · kör puan 13,3
+### 8. İstanbul Beykoz, Yuşa Tepesi · kör puan 13,3 (30.12'de 11 ve 11; sözleri yenilenmeden seçme)
 - **Başlık:** İstanbul'da bir tepede duran on yedi metrelik mezar
 - **Replikler:** "Amca, bu mezar nerede bitiyor?" · "On yedi metre ileride" · "İnsan bu kadar uzun mu?" · "Hayır, tam yerini bilen yok" · "Ya üstüne bastıysam?"
 - **Hikâye:** Yatan kişinin tam yeri bilinmediği için bütün alanın mezar olarak çevrildiği anlatılır. Mezar bugün 17 metre uzunluğunda, 2 metre eninde.
@@ -80,7 +80,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen bu mezarın neden uzun olduğunu biliyor muydun?
 - **Kaynak:** https://en.wikipedia.org/wiki/Joshua%27s_Hill · https://www.haber7.com/seyahat/haber/2913556-istanbulun-en-cok-ziyaret-edilen-10-turbesi · https://www.insideoutinistanbul.com/joshuas-hill/
 
-### 9. Şanlıurfa, Karahantepe · kör puan 13,3 (26.12'de 13 ve 12, 29.12'de 13, 14, 12 ve 13)
+### 9. Şanlıurfa, Karahantepe · kör puan 13,3 (26.12'de 13 ve 12, 29.12'de 13, 14, 12 ve 13; 30.12'de 13, 14, 13, 15, 14, 14, 14 ve 13; okuyucular sonu bilgi cümlesi buluyor)
 - **Başlık:** Şanlıurfa'da duvardan çıkan 11 bin yıllık insan başı
 - **Replikler:** "Usta, duvardan biri bakıyor!" · "Taştır, kazmaya devam et" · "Taşın burnu olur mu?" · "Fırçayı ver, yavaş..." · [kart: Günler sonra] · "On bir bin yıldır bizi izliyormuş..."
 - **Hikâye:** Kazıda toprağın altından kayaya oyulmuş bir oda ve duvardan uzanan bir insan başı çıkar. Yaklaşık 11.000 yıllık, ne için yapıldığı bilinmiyor.
@@ -88,15 +88,6 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Dikkat:** Odadaki sütunlar kadraja girmesin (biçimleri sorun çıkarır), sağ alttaki filigran da. "Tapınak" kesin değil; uzaylı, kayıp uygarlık yorumu yok. 2025'te bulunan insan yüzlü dikilitaşla karıştırma.
 - **Taraf sorusu:** Sen kazıcı olsan kazmaya devam eder miydin? · **Kardeşi:** Çatalhöyük'ün sekisi (3,8 kat)
 - **Kaynak:** https://tastepeler.org/en/settlements/karahantepe · https://archaeology.org/news/2021/10/21/211022-turkey-karahan-tepe-pillars/
-
-### 11. Nevşehir, Hacıbektaş Delikli Taş · kör puan 13,3 (26 ve 27.12'de 13 ve 13, 29.12'de 13 ve 12)
-- **Başlık:** Hacıbektaş'ta günahkârın geçemediği anlatılan delik
-- **Replikler:** "Günahkâr bu delikten geçemez" · "Ben kimseye kötülük etmedim" · "Komşunun tarlasını kim sürdü?" · "O yanlışlıkla oldu..." · "Geç bakalım" · [kart: Biraz sonra] · "Sıkıştım! Bile bile sürdüm, çekin!"
-- **Hikâye:** Anlatılana göre kayadaki dar delikten yalnız günahı olmayan geçer. Ziyaretçiler bugün de sırayla dener.
-- **Fotoğraf:** Commons'ta yalnız iki ilgili kare var (24.12 provası), ikisiyle bitir (1,7 + 1,6 sn): `Hacıbektaş Deliklitaş - panoramio.jpg` (CC BY 3.0, 4288x3216: taş ve "DELİKLİTAŞ" tabelası; soldaki uyarı levhasını kırp) ve `DELİKLİ TAŞ - panoramio.jpg` (CC BY 3.0, 1600x1200: sırada bekleyenler, sıkı kırp). Arka plan ilk fotoğrafın sağ yarısı: kaya yazının arkasında görünsün. Hacı Bektaş heykelini koyma, hikâyeyle ilgisiz
-- **Dikkat:** İnanç yeri: ziyaretçiyle alay yok, kilolu insan şakası yok. "Anlatılana göre" de.
-- **Taraf sorusu:** Sen o delikten geçmeyi dener miydin?
-- **Kaynak:** https://www.haberturk.com/hacibektas-ta-delikli-tas-tan-gecip-kutsal-sayilan-mekanlari-ziyaret-ediyorlar-3512731 · https://www.excursionmania.com/ttd/3798/cilehane-and-the-poets-path-blg-3798
 
 ### 12. Antalya, Aspendos · kör puan 13,0 (27.12'de iki okuma: 11 ve 11; sözleri yenilenmeden seçme)
 - **Başlık:** Aspendos'ta kızını ikiye bölmeye karar veren kral
@@ -116,7 +107,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen ayağını o havuza sokar mıydın?
 - **Kaynak:** https://www.hurriyet.com.tr/mahmure/doktor-baliklar-sifa-dagitiyor-34657308 · https://termalrehber.com/kaplicalar/balikli-cermik/ · https://www.kangal.bel.tr/icerik/kangal-balikli-kaplica
 
-### 14. Tarsus, Danyal Makamı · kör puan 13,0 (27.12'de iki okuma: 11 ve 12)
+### 14. Tarsus, Danyal Makamı · kör puan 13,0 (27.12'de iki okuma: 11 ve 12; 30.12'de 12, 11, 14 ve 13)
 - **Başlık:** Tarsus'ta çalınmasın diye nehrin altına saklanan mezar
 - **Replikler:** "Peygamberin mezarını çalacaklar!" · "Üstünden nehri geçirin" · "Koca nehri mi?" · "Sabaha kadar kazın!" · [kart: Yüzyıllar sonra] · "Caminin altından su sesi geliyor"
 - **Hikâye:** Anlatılana göre mezar çalınmasın diye nehrin yatağı değiştirilir, su mezarın üstünden akıtılır. 2006'da caminin altında kalıntılar bulundu.
@@ -134,7 +125,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen o adanın üstünde uyur muydun?
 - **Kaynak:** https://www.dha.com.tr/foto-galeri/profesorden-yuzen-adalar-icin-kurallara-uyulmazsa-kaybederiz-uyarisi-2108544 · https://www.haberturk.com/bingol-deki-yuzen-adalar-dort-mevsim-dogaseverleri-agirliyor-3753501
 
-### 41. Van, Akdamar Adası · kör puan 14,0 (27.12'de 14 ve 14, 28.12'de 15 ve 13, 29.12'de 14 ve 12; fotoğraflara daha bakılmadı)
+### 41. Van, Akdamar Adası · kör puan 14,0 (27.12'de 14 ve 14, 28.12'de 15 ve 13, 29.12'de 14 ve 12; fotoğraflara daha bakılmadı; 30.12'de 14 ve 13)
 - **Başlık:** Van Gölü'nde her gece fener yakılan ada
 - **Replikler:** "Feneri söndürme baba, boğulur!" · "Kime yakıyorsun bu feneri?" · "Işığa doğru yüzüyor!" · "O zaman yolunu şaşırsın" · [kart: Bir süre sonra] · "Baba... Artık sesi gelmiyor"
 - **Hikâye:** Anlatılana göre adadaki kız, her gece kıyıdan yüzerek gelen gence fenerle yol gösterir. Babası öğrenince feneri alıp ışığın yerini değiştirir, genç gölde yolunu kaybeder.
@@ -163,7 +154,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Taraf sorusu:** Sen davulu susturmaya cesaret eder miydin? · **Kardeşi:** Sarıkız (6,4 kat)
 - **Kaynak:** https://kureansiklopedi.com/tr/detay/sahmaran-sahmeran-efsanesi-15195 · https://www.timeturk.com/kultur/yerin-yedi-kat-altindan-yilan-hikayesi/haber-1702540
 
-### 18. Burdur Gölhisar, Kibyra Medusası · kör puan 12,7
+### 18. Burdur Gölhisar, Kibyra Medusası · kör puan 12,7 (30.12'de 14, 14, 14 ve 11; "Saçları yılan bir kadın" diyen yeni sözler 12 ve 13)
 - **Başlık:** Burdur'da yılın çoğunda üstü örtülen Medusa
 - **Replikler:** "Örtüyü sakın kaldırma!" · "Altında ne var ki?" · "Yüzüne bakan taş oluyor" · "Bir kere bakacağım" · "Bakma dedim!" · "Ayaklarım... Kıpırdamıyor!"
 - **Hikâye:** Kibyra'da odeonun zeminindeki yaklaşık iki bin yıllık Medusa, bozulmasın diye yılın büyük bölümünde kat kat örtülür. Mitolojiye göre ona bakan taş olur.
@@ -375,6 +366,7 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 - **Kaynak:** https://en.wikipedia.org/wiki/Ni%C4%9Fde_Alaaddin_Mosque · https://yerel-haberler.haberturk.com/nigde-haberleri/800-yillik-selcuklu-camisi-meraklilarini-bekliyor-116895547
 
 ### Kullanılanlar
+- Nevşehir, Hacıbektaş Delikli Taş ✅ `hacibektas-delikli-tas` (30.12; yeni sözlerle kör puan 14,5)
 - Mersin, Silifke Taşköprü ✅ `silifke-kopru-kurban` (29.12; listede yoktu, kör puan 14,5)
 - Kütahya, Aizanoi fiyat duvarı ✅ `kutahya-aizanoi-fiyat-duvari` (28.12)
 - Marmaris, Orhaniye Kızkumu ✅ `marmaris-kizkumu` (27.12)
@@ -403,6 +395,9 @@ commit'ine koy: böylece listenin başı hep kullanılmamış konulardır.
 | Bursa Gölyazı, Ağlayan Çınar | 12,0 | efsanenin sonu intihar: o bölüm anlatılmaz | `Ağlayan Çınar, Gölyazı 01.jpg` (CC BY 4.0) |
 | Ayvalık Şeytan Sofrası | 12,0 | kayadaki dev ayak izi; üç ayrı anlatısı var | Commons'ta var (iz demir parmaklık içinde) |
 | Sakarya, Beşköprü | 12,0 | altından nehir akmayan köprü | aranacak |
+| Tarsus, Şahmeran Hamamı | 12,5 (30.12, iki hâl: 13 ve 12; 11 ve 14) | göbek taşındaki kızıllık yılanların şahının kanı sayılır, suya girenin sırtı pullanır; Kasım 2026'daki olaya değinme | `OldHammamTarsus (3).JPG` (CC BY-SA 4.0: tabelalı kapı); lekelerin serbest fotoğrafı yok |
+| Karadeniz Ereğli, Cehennemağzı | 12,5 (30.12: 12 ve 13) | üç başlı köpeğin çıkarıldığı mağara; okuyucular son sözü ilk sözün tekrarı buldu | `Zonguldak Cehennem Ağzı Mağaraları.jpg` (CC BY-SA 4.0), tek fotoğraf |
+| Cizre, üçüncü mezar | 10,5 (30.12: 11 ve 10) | iki sevgilinin ayak ucuna gömülen adam | `Gora Mem û Zîn.JPG` (CC BY-SA 3.0) |
 
 **Düşük kalanlar, bir daha deneme:** Rumeli Hisarı, Selimiye'nin ters lalesi, Hattuşa'nın yeşil taşı, Ani'nin yarım kilisesi, Harput süt kalesi (11,5) · Sedir Adası, Cacabey, Bitlis beş minare, Antakya mozaiği, Kastamonu çivisiz cami, Gümüşler, Paşabağ (11,0) · Musa Ağacı, Didim Medusası, Bulgar Demir Kilisesi (10,0) · Halfeti siyah gülü (9,0) · Sagalassos (8,0).
 
