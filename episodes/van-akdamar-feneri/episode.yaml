@@ -1,0 +1,65 @@
+id: van-akdamar-feneri
+title: "Van Gölü'nde bir genç her gece bu adaya yüzermiş"
+layout: full
+music: klasik                  # önceki bölüm gizem (hacibektas-delikli-tas); sıra klasikte
+
+# A (sol): kız · B (sağ): babası, keşiş; ikisi de kurgu.
+scenes:
+  - {type: dialog, duration: 1.9, bg: img/arka.jpg, focus: [0.40, 0.5], chars: [{img: chars/kiz_fener.png, side: left}], text: "Feneri söndürme\nbaba, boğulur!"}
+  - {type: dialog, duration: 1.8, bg: img/arka.jpg, focus: [0.27, 0.5], chars: [{img: chars/baba_kuskulu.png, side: right, olcek: 1.08}], text: "Bu saatte\nkim yüzüyor?"}
+  - {type: dialog, duration: 1.3, bg: img/arka.jpg, focus: [0.40, 0.5], chars: [{img: chars/kiz_diren.png, side: left}], text: "Evleneceğim adam!"}
+  - {type: dialog, duration: 1.7, bg: img/arka.jpg, focus: [0.27, 0.5], chars: [{img: chars/baba_ofkeli.png, side: right, olcek: 0.83}], text: "Söndürmem...\nKayalara tutacağım"}
+  - {type: card, duration: 1.0, text: "Biraz sonra"}
+  - {type: dialog, duration: 2.0, bg: img/arka.jpg, focus: [0.40, 0.5], chars: [{img: chars/kiz_sok.png, side: left}], text: "Adımı bağırıyordu...\nSustu"}
+  - {type: evidence, duration: 1.6, images: [img/kanit_1.jpg]}
+  - {type: evidence, duration: 1.3, images: [img/kanit_2.jpg]}
+  - {type: evidence, duration: 1.3, images: [img/kanit_3.jpg]}
+
+cover_scene: 1
+cover_at: 0.5
+
+caption: |
+  Van Gölü'nde bir genç her gece bu adaya yüzermiş
+  Olayın tamamı sabit yorumda 👇
+hashtags: [van, akdamar, efsane]
+
+pinned_comment: |
+  Akdamar, Van Gölü'nde bulunan ve adı bir fener efsanesiyle anılan bir adadır. Van'ın Gevaş ilçesine bağlıdır, kıyıdan yaklaşık 3-4 kilometre açıktadır.
+
+  Anlatılana göre adada bir keşiş ile kızı Tamara yaşar. Karşı kıyıdan bir çoban ona âşık olur. Genç her gece göle girip adaya yüzer. Tamara da karanlıkta yolunu bulsun diye bir fener tutar.
+
+  Babası bunu öğrenince ışığın yerini değiştirir. Bir anlatıda feneri sivri kayalıklara bırakır. Başka bir anlatıda fırtınalı bir gecede tekneye biner, feneri bir o yana bir bu yana götürür. Işığı takip eden genç yolunu kaybeder ve gölde boğulur. Son sözünün "Ah Tamara" olduğu söylenir.
+
+  Halk arasında adanın adı da bu sese bağlanır. Ancak ada, 10. yüzyıl Ermeni kaynaklarında da Ağtamar diye geçer. Adın kökeni kesin olarak bilinmiyor. Efsaneyi Ermeni şair Hovhannes Tumanyan da 1891 tarihli şiirinde işledi. Onun şiirinde baba yoktur, ışığı kötü niyetli kişiler söndürür.
+
+  Adadaki kiliseyi Vaspurakan Kralı I. Gagik 915-921 yıllarında yaptırdı. Kilise bugün anıt müze, adaya Gevaş'tan teknelerle gidiliyor. Bazı yıllar kıyı ile ada arasında yüzme etkinlikleri de düzenleniyor.
+
+  Videodaki konuşmalar kurgudur, olay bir efsanedir.
+
+  Sen o baba olsan gence yol verir miydin, yoksa feneri kızının elinden alır mıydın?
+
+credits: "Akdamar adası ve artos (2022) ve Artos ve Akdamar (2024), Rotadefterim; Akhtamar12, Armenak Margarian, 2014; AkdamirIsland1, Mcdrwal. Hepsi CC BY-SA 4.0, Wikimedia Commons. Lisans: https://creativecommons.org/licenses/by-sa/4.0. Fotoğraflar kırpıldı, renk ve parlaklıkları düzeltildi; arka plan yumuşatıldı, rengi alacakaranlığa çekildi."
+ai_generated: false
+ek_maddeler:
+  - "**Video bir canlandırmadır:** kız, babası ve sözleri kurgudur; anlatılan olay bir efsanedir. Kaynaklı olan: fener, her gece yüzen genç ve ışığın yerini değiştiren baba anlatısı."
+  - "YouTube: yükledikten sonra Kontroller adımını kontrol et"
+  - "Arka plan gündüz çekilmiş gerçek bir fotoğraftır; hikâye gece geçtiği için rengi alacakaranlığa çekildi. Fener düz bir çizimdir."
+  - "Beklenen yorum: \"Aslında adanın adı efsaneden gelmiyor.\" Yanıt: Doğru, ad 10. yüzyılda da vardı; hikâye metninde yazdık."
+  - "Adanın adı ve geçmişi yorumlarda siyasi tartışmaya dönebilir: taraf tutma, halklarla alay eden yorumları gizle."
+  - "İlk yorum önerisi: Bu adaya tekneyle giden var mı?"
+  - "Gizli kelimeler (Hidden Words) listesi sohbette"
+sources:
+  - "Efsane: keşiş, kızı, çoban, fener, fırtınalı gecede teknede gezdirilen ışık, Ah Tamara (Turkish Museums, 'Akdamar'a İsmini Veren Dokunaklı Sesleniş'): https://turkishmuseums.com/blog/detail/akdamar-a-ismini-veren-dokunakli-seslenis-ah-tamara/10085/1"
+  - "Efsane: fenerin kayalıklara bırakılması (Akdamar Kilisesi sitesi): https://www.akdamarkilisesi.com/akdamar-adasi-efsanesi.php"
+  - "Efsane, halk etimolojisi, Tumanyan 1891, kıyıya uzaklık, kilise 915-921 (Wikipedia, Akdamar Island): https://en.wikipedia.org/wiki/Akdamar_Island"
+  - "Işığın yerini sürekli değiştiren baba (Vikipedi, Akdamar Adası): https://tr.wikipedia.org/wiki/Akdamar_Adas%C4%B1"
+  - "Tumanyan'ın Akhtamar şiiri, 1891; ışığı söndürenler: https://allpoetry.com/Akhtamar"
+  - "Ağtamar adının 10. yüzyıl kaydı, Artsruni (R. W. Thomson çevirisi, 1985): https://archive.org/stream/tovma-artsruni-history-1985/Tovma_Artsruni_History_1985_djvu.txt"
+  - "Adın geçmişi ve belirsiz kökeni (Ira Tzourou, 14.06.2026): https://iratzourou.substack.com/p/akdamar-degil-agtamar"
+  - "Kilise, I. Gagik, anıt müze (Turkish Museums): https://turkishmuseums.com/museum/detail/2250-van-akdamar-anit-muzesi/2250/1"
+  - "Gevaş, tekneyle ulaşım, anıt müze (Kültür Portalı): https://www.kulturportali.gov.tr/turkiye/van/gezilecekyer/akdamar-klses"
+  - "Yüzme etkinliği (AA, 23.07.2023): https://www.aa.com.tr/tr/yasam/2-van-denizi-yuzme-festivali-sona-erdi/2952378"
+  - "GÖRSEL img/kanit_1.jpg (ilk kanıt) — 'Akdamar adası ve artos.jpg', Rotadefterim, 24.04.2022, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Akdamar_adas%C4%B1_ve_artos.jpg. Değişiklik: kırpım, parlaklık, kontrast"
+  - "GÖRSEL img/kanit_2.jpg — 'Akhtamar12.JPG', Armenak Margarian, 06.07.2014, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Akhtamar12.JPG. Değişiklik: kırpım, parlaklık, kontrast"
+  - "GÖRSEL img/kanit_3.jpg — 'Artos ve Akdamar.jpg', Rotadefterim, 30.01.2024, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Artos_ve_Akdamar.jpg. Değişiklik: kırpım, parlaklık"
+  - "GÖRSEL img/arka.jpg — 'AkdamirIsland1.jpg', Mcdrwal, CC BY-SA 4.0 (cc-by-sa-all): https://commons.wikimedia.org/wiki/File:AkdamirIsland1.jpg. Değişiklik: kırpım, alacakaranlık rengi, yumuşatma"
