@@ -9,6 +9,9 @@
 Ham izlenmeye bakmak yanıltır: kanal dönem dönem daha az gösteriliyor; `kat` konunun kendi gücünü gösterir.
 kat 3 ve üstü = tutan konu (kardeşini yap); 0,6 ve altı = tutmayan tür (seçme).
 
+1.1.2027 (hesap sahibi): yeni 2B bölümler yalnız belgeli gerçek olay. Efsane ve rivayet bölümleri tutan/tutmayan listelerinde
+görünmez, yalnız üstteki karşılaştırma satırında sayılır; yoksa "kardeşini yap" kuralı yine masala götürür.
+
 24.12: iki ölçü daha.
     kaldı = akışta karşısına çıkıp kaydırmadan izleyenlerin tahmini yüzdesi (Studio'daki "kaldı"; ±3 puan). İlk repliği ve ilk
             kareyi ölçer: 65 ve üstü iyi, 55'in altı kötü. Veri yayından 2-3 gün sonra gelir.
@@ -24,6 +27,16 @@ import sys
 from pathlib import Path
 
 BOLUMLER = Path(__file__).resolve().parent.parent / "episodes"
+# 1.1.2027'den önce yapılmış, özü efsane ya da belgesiz rivayet olan 2B bölümler. Yenisi yapılmadığı için liste büyümez.
+EFSANE = frozenset("""
+    kasikci-elmasi sultanahmet-alti-minare alanya-adam-atacagi cennet-cehennem-obrugu sarayburnu-cuvallar balikli-ayazma-1453
+    kazdagi-sarikiz hosap-kalesi-usta manisa-aglayan-kaya mardin-kasimiye-kan-izi konya-mevlana-sanduka gevher-nesibe-sifahane
+    harput-arap-baba kanlidivane-aslan-cukuru cemberlitas-palladion oludeniz-kaptan-efsanesi bergama-kizil-avlu
+    bursa-karagoz-hacivat van-meher-kapi urfa-balikligol-baliklari marmaris-kizkumu silifke-kopru-kurban hacibektas-delikli-tas
+    van-akdamar-feneri bergama-asklepion-kapi hezarfen-galata-ucusu yilanli-sutun-tilsimi yeralti-camii-karakoy
+    sokullu-son-dua-1579 vezir-bostanci-kosusu klaros-kehanet-suyu yedikule-kanli-kuyu assos-et-yiyen-tas
+    topkapi-cellat-cesmesi antakya-kharonion-veba
+""".split())
 
 
 def bolum_yaml(ad: str) -> dict:
@@ -129,20 +142,28 @@ def main() -> int:
     for r in iki:
         r["_tam"] = bolum_yaml(r["bolum"]).get("layout") == "full"
     tam = [r for r in iki if r["_tam"]]
+
+    def med(g, k):
+        v = [r[k] for r in g if r[k]]
+        return f"{st.median(v):.0f}" if v else "-"
+    for ad, g in (("Belgeli olay", [r for r in iki if r["bolum"] not in EFSANE]),
+                  ("Efsane ya da rivayet (artık yapılmıyor)", [r for r in iki if r["bolum"] in EFSANE]),
+                  ("Yeni konu kuralından beri (2.1.2027), gündem hariç",
+                   [r for r in iki if r["yayin"] >= "2027-01-02" and not r["bolum"].startswith("gundem-")])):
+        v48 = [r["_v"] for r in g if r["_v"] and not r["_genc"]]
+        if v48:
+            print(f"  {ad}, {len(g)} bölüm: 48 saat medyanı {bin_(st.median(v48))}, kaldı %{med(g, '_kaldi')}")
     if tam:
-        def med(g, k):
-            v = [r[k] for r in g if r[k]]
-            return f"{st.median(v):.0f}" if v else "-"
         eski = [r for r in iki if not r["_tam"]][-30:]
         for ad, g in ((f"Tam ekran, {len(tam)} bölüm", tam), (f"Eski kare, son {len(eski)} bölüm", eski)):
             v48 = [r["_v"] for r in g if r["_v"] and not r["_genc"]]
             print(f"  {ad}: 48 saat medyanı {bin_(st.median(v48)) if v48 else '-'}, kaldı %{med(g, '_kaldi')}, izlenme yüzdesi %{med(g, '_apv')}")
         if len(tam) < 10:
             print("  (10 tam ekran bölümden önce karar verme: tek video konusuna göre 20 kat oynuyor)")
-    sirali = sorted(olcum, key=lambda r: -r["_kat"])
-    print(f"\nTUTANLAR (kat en yüksek {a.ilk}): ortak yanlarını bul, kardeşini yap (el kitabı §5)")
+    sirali = sorted((r for r in olcum if r["bolum"] not in EFSANE), key=lambda r: -r["_kat"])
+    print(f"\nTUTANLAR (belgeli olaylar, kat en yüksek {a.ilk}): ortak yanlarını bul, kardeşini yap (el kitabı §5)")
     print("\n".join(satir(r) for r in sirali[: a.ilk]))
-    print(f"\nTUTMAYANLAR (kat en düşük {a.ilk}): bu türden konu seçme")
+    print(f"\nTUTMAYANLAR (belgeli olaylar, kat en düşük {a.ilk}): bu türden konu seçme")
     print("\n".join(satir(r) for r in sirali[-a.ilk:]))
     print("\nSON 7 BÖLÜM (alt tür tekrarına bak)")
     print("\n".join(satir(r) if r.get("_kat") else f"     -   {r['yayin'][:10]}  {r['bolum']}: {r['baslik'][:64]}" for r in rows[-7:]))

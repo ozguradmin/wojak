@@ -84,7 +84,7 @@ def main(argv: list[str] | None = None) -> None:
     for n, k in enumerate(liste, 1):
         print(f"X{n:02}. Başlık: {k[1]}. Replikler: {k[2]} Hikâye: {k[3]}")
     print(f"\nRate every draft on its own and use the whole scale. Reply with one table only, {len(liste)} rows: "
-          "kod | ad | iz | cekim | ilk | acik | sorun")
+          "kod | ad | iz | masal | cekim | ilk | acik | sorun")
 
 
 if __name__ == "__main__":

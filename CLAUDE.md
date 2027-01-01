@@ -21,7 +21,8 @@ with the house-sound engine `tools/ev_sesi/`). Which mood for which topic: `docs
 ## What this repo is
 
 The production pipeline for **@tarihselwojak** (Instagram ~465K followers, plus YouTube): Turkish "olay"
-videos told with wojak characters (history, mysteries, legends, carefully handled current events).
+videos told with wojak characters (documented real events: history, crime, mysteries, carefully handled current events; **no legends or folk tales in new short
+reels since 1.1.2027**, owner).
 
 - **Short reels (since 24.12.2026):** 1080x1920 FULL SCREEN (`layout: full`), 4-6 very short lines (max 6 words), three real
   photos at the end, 13.9 s in total. Spec: `docs/STIL.md` §T and `docs/KISA_REEL_EL_KITABI.md` §6-§8. The older square,
@@ -39,7 +40,7 @@ Instagram is still posted by the owner by hand.
    produces one short 2D reel at 19:00 (Europe/Istanbul). Producer: Claude Opus 5.6; researcher and the two judges:
    Claude Sonnet 5.6 (since 23.12.2026). The coordinator pins each sub-agent's version: after saving a sub-agent, raise
    its number in the producer's `multiagent.agents` and point the deployment at the new producer version.
-   - What to make is decided by `docs/KISA_REEL_EL_KITABI.md` §5 (two conditions, 8 candidates, blind reader score) and
+   - What to make is decided by `docs/KISA_REEL_EL_KITABI.md` §5 (only documented real events; 8 candidates, blind reader score) and
      the ready list in `docs/KONU_HAVUZU.md` §A0. `python tools/izlenme_ozet.py <private-repo>` shows what worked.
    - `URETIM_DURDUR` in a channel's private repo stops production for that channel (`tools/hazirla.sh` exits early).
    - Episode files and lessons go to this repo's default branch. Run `git pull --rebase` before every push.
@@ -207,8 +208,9 @@ Steps: `docs/ADIM_ADIM.md` §4. Prompts: `docs/is_akislari/uzun_video.js`.
    - Do not write the family names of private people into files.
    - No mocking of victims, no graphic content, no invented quotes for real people, no "last words" for the
      recently dead. Follow GUNDEM.md §5 and §7.
-5. **Facts:** use at least 2 independent sources. Contested claims are written as "anlatılana göre" (as told),
-   and a legend is called a legend. Record every image licence in `sources` and CC attribution in `credits`.
+5. **Facts:** use at least 2 independent sources. A 2D reel is only about an event that really happened (since 1.1.2027);
+   a legend is never its topic. A contested detail stays out of the lines; the story text may mark it "iddiaya göre".
+   Record every image licence in `sources` and CC attribution in `credits`.
 6. **Git:**
    - Commit and push finished work to the session's designated branch (the owner reviews there); no PR unless asked.
    - Never force-push or rewrite history without the owner's explicit approval.

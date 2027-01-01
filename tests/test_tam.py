@@ -175,3 +175,19 @@ def test_kacis_en_kotu_sahneyi_bulur():
     k = o.kacis(egri, sahneler)
     assert max(k, key=lambda x: x[0])[1]["text"] == "b" and abs(k[0][0]) < 1
     assert o.kacis([1, 2], sahneler) == []
+
+
+def test_izlenme_ozeti_efsaneyi_onermez(tmp_path, capsys, monkeypatch):
+    """1.1.2027: 2B yalnız belgeli olay. Tutan efsane listede çıkarsa "kardeşini yap" kuralı yine masala götürür."""
+    sys.path.insert(0, str(KOK / "tools"))
+    import izlenme_ozet as o
+    bas = "bolum,yayin,baslik,izlenme,izlenme_48s,yas_gun"
+    satir = [f"olay-{i},2026-12-{i + 1:02},Olay {i},{9000 + i},{7000 + i},20" for i in range(9)]
+    satir.append("mardin-kasimiye-kan-izi,2026-12-11,Lekeler,300000,140000,20")
+    (tmp_path / "istatistik.csv").write_text("\n".join([bas, *satir]) + "\n", encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["izlenme_ozet.py", str(tmp_path)])
+    assert o.main() == 0
+    c = capsys.readouterr().out
+    tutan = c[c.index("TUTANLAR"):c.index("SON 7")]
+    assert "olay-8" in tutan and "mardin" not in tutan
+    assert "Efsane ya da rivayet (artık yapılmıyor), 1 bölüm" in c and "Belgeli olay, 9 bölüm" in c

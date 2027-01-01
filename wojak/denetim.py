@@ -139,7 +139,7 @@ def muzik_sirasi(ep: Episode, onceki: tuple[str, str] | None) -> list[str]:
     simdi = ep.music.ad in ("klasik", "orijinal")
     if simdi and _klasik_mi(muzik):
         return [f"[stil] müzik sırası: {ep.kanal} kanalının önceki bölümü ({bolum}) de klasikti; bu bölümde konuya uyan "
-                "öteki parça (kanal | gizem | merak | ironik | destansi | masal; el kitabı §6)"]
+                "öteki parça (kanal | gizem | merak | ironik | destansi; el kitabı §6)"]
     if not simdi and not _klasik_mi(muzik):
         return [f"[stil] müzik sırası: {ep.kanal} kanalının önceki bölümü ({bolum}) '{muzik}' çaldı; sıra klasikte "
                 "(music: klasik; el kitabı §6)"]

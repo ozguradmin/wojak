@@ -43,7 +43,8 @@ episode.yaml extra fields: cover_scene (1-based scene for kapak.jpg) + cover_at 
 img/telifli/ images); ek_maddeler (extra owner checklist lines); uzun_video (YouTube link of the long version, when it exists).
 Copyrighted evidence (news agency/newspaper/TV/YouTube/artwork) goes in episodes/<id>/img/telifli/ (git-ignored; the owner decides the
 licence); prefer free images when equally strong.
-Owner's standing rules: no AI-generated images (real photos/documents or our own flat drawings; ready-made wojaks); ready-made clothed wojaks only (never paint clothes onto heads); clean face variants; Instagram caption has
+Owner's standing rules: ONLY DOCUMENTED REAL EVENTS (1 Jan 2027: known year and place, at least two independent sources say it happened;
+no legends, folk tales or rumours as topics); no AI-generated images (real photos/documents or our own flat drawings; ready-made wojaks); ready-made clothed wojaks only (never paint clothes onto heads); clean face variants; Instagram caption has
 no hashtags (pack.py handles it); titles must not read like AI slop (no hype adjectives, no emoji, no "ŞOK"; curiosity gap + one
 concrete detail).
 Privacy/network: never put any e-mail address or personal identifier in HTTP headers or requests (generic browser User-Agent);
@@ -57,18 +58,20 @@ const FACTS = `${CONTEXT}
 ${TOPIC}
 
 You are a meticulous Turkish/English fact-checker. Work in ${D}/arastirma/olgular/. Do NOT edit project files.
+FIRST decide whether the event really happened as told: year, place, and the exact moment and final twist of the story, each in at least
+2 independent sources. If the core or the twist is a legend, a rumour or rests on one source, say so in the first line and stop.
 Verify, with at least 2 independent sources per fact (prefer academic papers, books, official records, reputable Turkish and
 international press; note which sources merely repeat the same original), and record exact URLs:
 1. Every person: who (dates, title, institution), what exactly they did, when, where; any photo and its licence.
 2. Every number, date and place the story will use (ranges where sources disagree).
 3. The viral claim sentence by sentence (if the topic comes from a viral post): what is documented, what is exaggerated, what is
    unsupported. Search for debunks (teyit.org, doğrulukpayı, malumatfurus, academic critiques).
-4. Safe phrasing for every contested point ("anlatılana göre", "iddia edilir"; a legend is called a legend).
+4. Safe phrasing for every contested point ("iddiaya göre", "kaynaklar ayrışıyor"); contested details stay out of the dialogue.
 5. Dramatization limits: who may plausibly say what, in which setting and year, without inventing facts or putting invented quotes
    into real people's mouths; respect toward victims (no mockery, no gore, no identifying photos of private children).
 Write ${D}/arastirma/olgular.md and return the same content: short verdict, fact table (fact, confidence, sources), source genealogy,
 contested points + safe phrasing, dramatization limits, and a 150-250-word Turkish story-text draft following KONSEPT §5
-(encyclopedic first sentence, chronological, ends with a question).`
+(encyclopedic first sentence with year and place, chronological, second-to-last paragraph "Kaynak: ...; ...", ends with a question).`
 
 const ASSETS = `${CONTEXT}
 
@@ -77,8 +80,9 @@ ${TOPIC}
 You are the asset hunter for this episode. Work in ${D}/arastirma/gorseller/ (downloads, contact sheets). Do NOT edit project files.
 LOOK at every candidate image you consider (open it; build contact sheets).
 Find and download candidates (record source page URL, author, licence for each):
-A. EVIDENCE (3 images used at the very END, full screen): real photos of the thing itself, today. The strongest one comes FIRST: a tight,
-   close view of the object the story is about; then the place; then another detail or angle. Short side >= 1000 px. Copyrighted is acceptable as the
+A. EVIDENCE (3 images used at the very END, full screen): proof that this really happened. The strongest one comes FIRST: the event's own
+   period photo, newspaper page or document if a free one exists and reads on a phone, otherwise a tight, close view of the object or
+   place of the story as it is today; then the place; then another detail or angle. Short side >= 1000 px. Copyrighted is acceptable as the
    channel's practice (keep the source URL; it goes to img/telifli/ and the owner decides).
 B. BACKGROUND: ONE real colour photo of the real place (or a close equivalent) for all dialogue scenes (CC/PD preferred, uncropped
    wide source, >= 1010 px high, natural colours; its recognisable part must survive a 9:16 crop and sit in the upper half). Give 3 ranked options (tools/bg_ara.py helps).
@@ -114,9 +118,10 @@ HARD RULES (docs/STIL.md §T; renderer defaults already match it, do not overrid
   faces: in episode.yaml. After render run python -m wojak bakis episodes/${ID} and look at out/${ID}/kareler/bakis.jpg: the left
   character must look right, the right one left.
 - One real colour background photo for the dialogue (max 2, second only after the card); no zoom/shake/flash/pop/sfx/label/banner;
-  music per KISA_REEL_EL_KITABI §6: klasik if the channel's previous episode did not play it, else by the topic's mood (kanal | gizem | merak | ironik | destansi | masal); `check` warns on the order; no sfx.
-- Title per KONSEPT §4 (not AI slop); story text (pinned_comment) 150-250 words, <= ~1,950 characters, encyclopedic first sentence,
-  chronological, ends with a question; hashtags: 2-3 topic tags (YouTube only); sources: every fact URL + every image's
+  music per KISA_REEL_EL_KITABI §6: klasik if the channel's previous episode did not play it, else by the topic's mood (kanal | gizem | merak | ironik | destansi); check warns on the order; no sfx.
+- Title per KONSEPT §4 (not AI slop; place, and the year if it fits in 60 characters); story text (pinned_comment) 150-250 words,
+  <= ~1,950 characters, encyclopedic first sentence with year and place, chronological, second-to-last paragraph one line
+  "Kaynak: <publication>; <second one>.", ends with a question; hashtags: 2-3 topic tags (YouTube only); sources: every fact URL + every image's
   source/licence; credits: CC BY/BY-SA attributions of images actually used; telif_notu for any img/telifli/ image; ek_maddeler (seed
   comment, Hidden Words reminder, related long video); cover_scene = the strongest frame.
 - Do not edit code under wojak/ or tools/ (report bugs instead). Do not touch other episodes. Do not commit.
@@ -159,11 +164,11 @@ hook within 1 s; every line sounds like something a person would really shout, b
 translationese, no narration, no explaining); 4-6 lines of at most 6 words; tension rises in the middle lines; the last line brings a new
 loss or turn with a changed face and does not describe the photo that follows; topic pull and comment bait (title <= 60 characters, not
 AI slop; the closing question has two sides). NEVER ask for longer lines: if something is unclear, give an equally short replacement.
-STORY CHECK
-(23.12, tested on the real view data of 61 episodes). Each miss is a MUST: (1) NO proper name (person, dynasty, nation, institution,
-place) in any dialogue line; (2) the first evidence photo is today's real photo of the place or object the story is about, and a visitor can
-still see it in Turkey; (3) a viewer who has never heard the legend understands from the lines who is in
-danger and what happened. SHOULD: the FIRST
+STORY CHECK (1 Jan 2027). Each miss is a MUST: (1) the topic is a documented real event: year and place known, two independent sources say
+it happened, and the moment in the lines and the final twist are in the documented part (a legend, folk tale or rumour as topic is a
+MUST even when it is labelled as one); (2) NO name of a person, dynasty, nation or institution in any dialogue line (a place everyone
+knows may appear once); (3) the first evidence image is the event's own photo, newspaper or document, or today's real photo of its place
+or object; (4) a viewer who has never heard of the event understands from the lines who is in danger and what happened. SHOULD: the FIRST
 line alone stops the scroll (an ordinary person, a concrete danger, ban or impossibility); one visible object is set up early and
 changes meaning at the end; an ordinary unnamed person's life or loved one is in danger, or the trace itself is eerie; an
 irreversible mistake or injustice; a last line of regret or horror that works even when heard alone, not an information question.

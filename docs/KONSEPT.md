@@ -191,7 +191,7 @@ güncel olaylarda `python -m wojak check` dil denetimini ayrıca çalıştırır
 - **150-250 kelime** (≤ ~1.950 karakter: Instagram açıklaması başlık + hashtag ile 2.200'ü geçemez; paket aşarsa
   uyarır, teslim durur), 3-6 paragraf, ansiklopedi/haber dili.
 - İlk cümle: *"X olayı, YYYY yılında [yer]'de yaşanan ve ... olarak bilinen bir olaydır."*
-- Kronolojik; isim, yaş, tarih, yer net. Efsanede "iddiaya göre / anlatılana göre".
+- Kronolojik; isim, yaş, tarih, yer net. Konu belgeli gerçek olaydır (1.1.2027, el kitabı §5); tartışmalı ayrıntıda "iddiaya göre".
 - Son satır: duygu ya da izleyiciye soru (*"Sizce o gece çadırda ne oldu?"*) → yorum sayısı.
 - YouTube'da paylaşımdan sonraki **ilk dakika** içinde yazılıp sabitlenir. **Instagram'da (2026-10 kararı) hikâye
   doğrudan açıklamaya** konur (başlık + hikâye + görsel atfı, hashtag yok: hesabın düzeni; ≤2.200 karakter); paket metni hazırlar, sınırı
