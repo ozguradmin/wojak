@@ -283,6 +283,10 @@
   "faces": "right",
   "file": "assets/kit/klasik/gulumsuyor.png"
  },
+ "237fd374472833316c941688f4fd3026efcb1c5f": {
+  "faces": "right",
+  "file": "episodes/bergama-asklepion-kapi/chars/ogul_gozyasli.png"
+ },
  "24fa2d342552bb58801eaabce034db6b2530c3a8": {
   "faces": "right",
   "file": "uzun/talidomit-turkiye/chars/eczaci_v2_konusuyor.png"
@@ -1163,6 +1167,10 @@
   "faces": "right",
   "file": "episodes/tahran-1985-ertugrul/chars/hostes_sakin.png"
  },
+ "803020d931431609a6b9edf0a687a9362707504d": {
+  "faces": "left",
+  "file": "episodes/bergama-asklepion-kapi/chars/gorevli_sert.png"
+ },
  "807438358c525ecd793eaebffbb28c8cd4ad3529": {
   "faces": "right",
   "file": "episodes/en-franz-ferdinand-wrong-turn/chars/b_sakin.png"
@@ -1683,6 +1691,10 @@
   "faces": "right",
   "file": "episodes/sultanahmet-alti-minare/chars/usta_sok.png"
  },
+ "c1ad9b33c7aec907d9de01c7c7d036c3fbf4bc6c": {
+  "faces": "right",
+  "file": "episodes/bergama-asklepion-kapi/chars/ogul_yalvaran.png"
+ },
  "c29662e546f866e022dddde0899c589f072b4739": {
   "faces": "right",
   "file": "episodes/bergama-kizil-avlu/chars/haci_sakin.png"
@@ -1971,6 +1983,10 @@
   "faces": "right",
   "file": "episodes/goeben-fes-1914/chars/osmanli_sakin.png"
  },
+ "e8ec936f57b2992e206214ea430fac8e11d12053": {
+  "faces": "right",
+  "file": "episodes/bergama-asklepion-kapi/chars/ogul_bagiran.png"
+ },
  "e928d7e8392936c903fd4a29bd43daa400f960d9": {
   "faces": "right",
   "file": "assets/kit/ingiliz_er_1915/terli.png"
@@ -2046,6 +2062,10 @@
  "f35fb3a90bd03a2c8b53105e924ebae8cea82782": {
   "faces": "left",
   "file": "episodes/silifke-kopru-kurban/chars/kalfa_sakin.png"
+ },
+ "f3d124958cf9de024f3c0e452d016ddf81665fbd": {
+  "faces": "left",
+  "file": "episodes/bergama-asklepion-kapi/chars/gorevli_soguk.png"
  },
  "f3df8dc3ca7e7a6839e644bb1cf60f301aee0192": {
   "faces": "right",

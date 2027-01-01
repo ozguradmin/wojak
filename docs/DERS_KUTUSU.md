@@ -644,3 +644,8 @@
 - 31.12.2026 van-akdamar-feneri (tr): hikâyenin nesnesi (fener) karakterin elinde ve sahneden sahneye el değiştirerek görünürse olay sözsüz anlaşılıyor; elde ilk sahnede olup ikincide kaybolan nesne iki hakemden de not aldı. Hazır el çizimi: bu bölümün `chars/uret.py` içindeki `fener()`.
 - 31.12.2026 van-akdamar-feneri (tr): wojakland "Era Priest" (bukleli, sakalsız) telefonda yaşlı kadın gibi okunuyor; "Sad Monk" + çizim sakal yaşlı keşişi veriyor.
 - 31.12.2026 van-akdamar-feneri (tr): Bodrum Kalesi zindanındaki "Inde Deus Abest" yazısı kör okumada 15 ve 16 aldı ama yazının 1994'te kazındığı ileri sürülmüş: en yüksek puanlı adayın ilk sözünü seçmeden önce tek aramayla denetle.
+- 01.01.2027 bergama-asklepion-kapi (tr): tehlikedeki kişi konuşmasa da konuşanın PNG'sine çizilince (oğulun omzunda hasta baba, göğsüne sarkan eli) hikâye sözsüz anlaşılıyor; son söz o ele bağlandı ("Elin niye soğudu?"). Gözünü 2. ve 4. sahnede yarı açık, sonda kapalı çizmek iki hakemde de işe yaradı.
+- 01.01.2027 bergama-asklepion-kapi (tr): iki kişilik PNG'de motorun baş ölçümü yanılıyor; `x` ve `olcek` elle verilir, baş boyu `serit_telefon.jpg`'de öteki karakterle karşılaştırılır (0,59 oranı MUST aldı, 0,93 geçti).
+- 01.01.2027 bergama-asklepion-kapi (tr): düz kenarlı gri sakal telefonda ameliyat maskesi okunuyor; dişli alt kenar, bıyık ve bıyığın altında küçük ağız bunu düzeltti.
+- 01.01.2027 bergama-asklepion-kapi (tr): "burada" neresi belli değilse orta repliğe tek kelime ("hasta") koymak yetti; ilk sözü uzatmaya gerek kalmadı.
+- 01.01.2027 bergama-asklepion-kapi (tr): hakemin önerdiği replik kör okumada kendi hâlimizden düşük çıkabiliyor (12-13'e karşı 14); öneriyi uygulamadan önce iki okuyucuya ver, yalnız itirazın nedenini düzelt.
