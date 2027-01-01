@@ -8,7 +8,7 @@
     ... --eslesme                                    # aynı seçeneklerle kod -> konu (okuyucuya VERME)
 
 Her okumaya izlenmesi bilinen üç bölüm de karışır (`--eslesme`de "ölçek"). Sokullu öteki ikisinin ortalamasından en az 2 puan
-düşük çıkmalı; çıkmadıysa okuma bozuktur, yeni bir okuyucuyla yinele. Üçünün ortalaması 11'dir: okuyucu 12 verdiyse bütün
+düşük çıkmalı; çıkmadıysa okuma bozuktur, yeni bir okuyucuyla yinele (bir kez). Üçünün ortalaması 11'dir: okuyucu 12 verdiyse bütün
 puanlarından 1 düş, 10 verdiyse 1 ekle (24.12'deki dört okumada böyle oturdu).
 """
 from __future__ import annotations
@@ -83,7 +83,8 @@ def main(argv: list[str] | None = None) -> None:
     print(istem(), "\n")
     for n, k in enumerate(liste, 1):
         print(f"X{n:02}. Başlık: {k[1]}. Replikler: {k[2]} Hikâye: {k[3]}")
-    print(f"\nRate every draft on its own and use the whole scale. Reply with one table only, {len(liste)} rows: "
+    print(f"\nJudge as an ordinary Turkish viewer scrolling on a phone. Rate every draft on its own and use the whole scale: "
+          f"do not give most drafts the same score. Reply with one table only, {len(liste)} rows: "
           "kod | ad | iz | masal | cekim | ilk | acik | sorun")
 
 

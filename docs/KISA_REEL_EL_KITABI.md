@@ -271,7 +271,7 @@ kehanet, keramet, lanet hiç seçilmez.
 verme: hikâyeyi bilen okuyucu kör değildir. **İletiyi araç hazırlar:** `python tools/kor_okuma.py --no 7 --ek aday.txt --tohum 2`
 (puansız, karışık, içinde ölçek için bilinen üç bölüm; her okuyucuya başka `--tohum`). Çıktıyı olduğu gibi yapıştır; hangisini
 istediğini, eski puanları ve bu bölümü anlatma. Kodların karşılığı: aynı komut + `--eslesme`. **Ölçeği denetle:** Sokullu, Ölüdeniz ile
-Mardin'in ortalamasından en az 2 puan düşük çıkmalı, çıkmadıysa okuma bozuktur, yeni okuyucuyla yinele. Üçünün ortalaması 11'dir: okuyucu
+Mardin'in ortalamasından en az 2 puan düşük çıkmalı, çıkmadıysa okuma bozuktur, yeni okuyucuyla yinele (bir kez; o da tutmazsa iki okumanın ortalamasını al, daha fazla okuma yapma). Üçünün ortalaması 11'dir: okuyucu
 12 verdiyse bütün puanlarından 1 düş, 10 verdiyse 1 ekle. İstemin metni (araç buradan okur, `>` satırlarını bozma):
 > Read no files. You are an independent rater of story drafts for 14-second Turkish vertical videos (dialogue between two ordinary
 > characters, ending on one real photo). For each draft give 1 or 0. ad: the lines contain NO proper name (person, dynasty, nation,

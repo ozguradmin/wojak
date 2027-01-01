@@ -30,7 +30,7 @@ ekleme, ilk cümleyi yumuşatma.**
 
 ### 44. Trabzon, pastayla uyutulan üsten kaçan pilot (1989) · kör puan 17,4 · damar 2
 - **Başlık:** 1989'da nöbetçileri pastayla uyutup Trabzon'a kaçan pilot
-- **Replikler:** "Nöbetçileri pastayla uyuttum!" · "Pastada ne vardı?" · "Uyku ilacı... Uçağı da kaçırıyorum" · [kart: Ertesi sabah, Trabzon] · "Ülkesi uçağı ve pilotu istiyor" · "Uçağı verin... Pilotu vermeyin"
+- **Replikler:** "Nöbetçileri pastayla uyuttum!" · "Pastada ne vardı?" · "Uyku ilacı... Uçağı da kaçırıyorum" · [kart: Ertesi sabah, Trabzon] · "Moskova uçağı ve pilotu istiyor" · "Uçağı verin... Pilotu vermeyin"
 - **Hikâye:** 1989'da bir Sovyet savaş pilotu, üsteki nöbetçilere uyku ilaçlı pasta yedirip MiG-29 uçağıyla Trabzon'a kaçar. Türkiye uçağı geri verir, pilotu vermez.
 - **Gerçek mi:** Evet; Batılı ve Rus kaynaklar aynı şeyi yazıyor. 19 Mayıs 1989 akşamı "oğlum oldu" diyerek üç katlı çilekli pastayı gece nöbetindekilere (nöbetçi pilotlar, teknisyenler, muhafız odası) kendi eliyle dağıttı; 7 kişi hastaneye kaldırıldı, hepsi iyileşti. Yemeyenler: "rejimdeyim" diyen pilot, filo komutanı ve uçağın başındaki nöbetçi; onunla boğuşup vuruldu, yaralı uçtu, 20 Mayıs 05.10'da Trabzon'a indi. Moskova o gün **uçağı ve pilotu** birlikte istedi (TASS). Uçak iki günden kısa sürede geri verildi, pilot verilmedi: Türk mahkemesi beraat ettirdi, ABD'ye gitti. Kurgu olan: konuşmalar.
 - **Fotoğraf:** 1) `MiG-29 at Farnborough.jpg` (kamu malı, 1988; 2860x1900, kızıl yıldızlı uçak yakından, çok güçlü) · 2) `Mikoyan-Gurevich MiG-29 "blue 10" Russian Air Force, Farnborough UK, September 1988. (5589824688).jpg` (CC BY-SA 2.0, Andrew Thomas; 3120x1991) · 3) `Trabzon Airport 03.jpg` (CC BY-SA 3.0, Stolbovsky; bugünkü salon). Arka plan: pist ya da üs, gece
@@ -44,7 +44,7 @@ ekleme, ilk cümleyi yumuşatma.**
 - **Hikâye:** 1909'da İstanbul'da gösteri uçuşu yapan ünlü bir pilot, rüzgâra kapılıp bir evin üstüne düşer. Ev sahibi kadın, uçağı almaya gelen askerlere "Evimi yıktınız, önce parasını ödeyin" diye bağırır.
 - **Gerçek mi:** Evet, kadının sözleri de belgeli (dönem gazetesinden, Belleten makalesi): "Ne yapıyorsunuz? Evimi yıktınız! Parasını ödeyin! Sonra balonunuzu alın!" 12 Aralık 1909; pilot eve çarptı, uçak bahçeye parçalanarak düştü, pilot hafif yaralandı. Kurgu olan: ilk üç replik.
 - **Fotoğraf:** 1) **düşen uçağın kendisi**, 12 Aralık 1909'da Taksim kışlasının üstünde: [`docs/hazir_gorsel/1909_taksim_ucak.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, 607x375) · 2) kaza yeri: `docs/hazir_gorsel/1909_kaza_yeri.jpg` (kamu malı, 607x309, `kirp: false`) · 3) `Bleriot XI Thulin A 1910 b.jpg` (CC BY 3.0, J.Klank; 1010x694, aynı tip uçak havada, renkli)
-- **Dikkat:** Kadın uçağa "balon" demiş; replikte anlaşılsın diye "uçağınızı" yazıyor, asıl sözü sabit yorumda ver (o günlerde çoğu kişi uçak görmemişti). "İstanbul'daki ilk uçuş" deme, ondan on gün önce uçan vardı. Mahallenin kimliğine vurgu yok.
+- **Dikkat:** Kadın uçağa "balon" demiş; replikte anlaşılsın diye "uçağınızı" yazıyor, asıl sözü sabit yorumda ver (o günlerde çoğu kişi uçak görmemişti). Okuyucular "para pazarlığı sonu söndürüyor" dedi: son söz aslıyla da denenebilir, "Sonra balonunuzu alın!" "İstanbul'daki ilk uçuş" deme, ondan on gün önce uçan vardı. Mahallenin kimliğine vurgu yok.
 - **Taraf sorusu:** Kadın haklı mıydı, yoksa önce pilota mı koşmalıydı?
 - **Kaynak:** https://belleten.gov.tr/tam-metin/3482/eng · https://www.air-journal.fr/2020-12-12-le-12-decembre-1909-dans-le-ciel-violente-chute-de-bleriot-lors-dune-demonstration-le-vent-en-cause-5224548.html
 
@@ -54,29 +54,29 @@ ekleme, ilk cümleyi yumuşatma.**
 - **Hikâye:** 1595'te İstanbul'da tahta çıkan padişah, aynı gece on dokuz erkek kardeşini boğdurtur. Ertesi gün saraydan on dokuz tabut çıkar; sandukalar bugün Ayasofya'nın bahçesindeki türbededir.
 - **Gerçek mi:** Evet. 27 Ocak 1595 cuma günü tahta çıktı, o gece on dokuz kardeşi boğduruldu, cenazeler ertesi gün çıktı ve halkta büyük tepki oldu (TDV). Kurgu olan: tabutları gören iki kişi.
 - **Fotoğraf:** 1) `Sultan 3.Murad Türbesi 2.jpg` (CC BY-SA 3.0, Randam; 2560x1920, türbenin içi, büyüklü küçüklü yeşil sandukalar; küçük sandukalar görünsün) · 2) `Sultan III. Murat Türbesi 2020-01-11 12.52.20 1792048053.JPG` (CC BY-SA 4.0, Kemal KOZBAEV; türbe ve Ayasofya dışarıdan)
-- **Dikkat:** Ölenlerin çoğu çocuk: ton ağır, şaka yok, öldürme gösterilmez, müzik sakin. Türbe öldürtenin değil **babasının** türbesi, içinde on dokuzdan çok sanduka var: "hepsi bu on dokuz" deme. Kişi adı açıklamada geçebilir.
+- **Dikkat:** Ölenlerin çoğu çocuk: ton ağır, şaka yok, öldürme gösterilmez, müzik sakin. "Ağabeyleri" birkaç ağabey sanılabiliyor: "En büyük ağabeyleri..." de olur (doğru, en büyük oğuldu). Türbe öldürtenin değil **babasının** türbesi, içinde on dokuzdan çok sanduka var: "hepsi bu on dokuz" deme. Kişi adı açıklamada geçebilir.
 - **Taraf sorusu:** Taht için kardeşini öldürtmek o günün kuralı mıydı, suç mu? · **Kardeşi:** kapıyı cellat sanıp açmayan şehzade (4,1 kat)
 - **Kaynak:** https://islamansiklopedisi.org.tr/mehmed-iii · https://islamansiklopedisi.org.tr/murad-iii-turbesi · https://www.thecollector.com/sultan-mehmed-iii-executed-nineteen-brothers/
 
-### 47. Erzincan, depremde kaçmayan mahkûmlar (1939) · kör puan 16,8 · damar 1
+### 47. Erzincan, depremde kaçmayan mahkûmlar (1939) · kör puan 16,8 (1.1'de yeni sözlerle yeniden okundu: 45 ile aynı puan) · damar 1
 - **Başlık:** 1939 Erzincan depreminde kaçmayan mahkûmlar
-- **Replikler:** "Deprem duvarı yıktı, hapisten kaçalım!" · "Dur, enkazdan ses geliyor" · "Bizi hapse atan hâkim o!" · "Kazın!" · [kart: Akşam sayımında] · "Kaç mahkûm kaçmış?" · "Hiçbiri... Hepsi geri döndü"
-- **Hikâye:** 27 Aralık 1939'da Erzincan'da deprem cezaevinin duvarını yıkar ama mahkûmlar kaçmaz. Enkazdan, aralarında şehrin hâkimi de olan yüzlerce kişiyi çıkarır, akşam sayıma dönerler.
-- **Gerçek mi:** Evet. Hâkim: "Beni, karımı, çocuklarımı mahpuslar kurtardı" (Vakit, 3 Ocak 1940). Sayım: "Birer birer sayıldı: Tamam!" (Cumhuriyet, 6 Ocak 1940). Nisan 1940'ta 3804 sayılı kanunla 241 mahkûmun cezası büyük ölçüde indirildi. Kurgu olan: enkaz başındaki konuşma, "bizi hapse atan o" sözü.
-- **Fotoğraf:** gazeteler hazır, hepsi kamu malı ([`docs/hazir_gorsel/`](hazir_gorsel/KAYNAK.md)): 1) `1940_cumhuriyet_kupur.jpg` (535x518; "Sen sağol paşam!", başlık ve altındaki satır) · 2) `1940_kurtulan_mahkumlar_kupur.jpg` (251x433, küçük; "Fakat kaçmadılar" satırı) · 3) `1940_tan_gazetesi.jpg` (1600x2069, manşet "Erzincan halkının nakline başlandı")
-- **Dikkat:** Küpürdeki resimde mahkûm yok (soldaki gazeteci, sağdaki dönemin cumhurbaşkanı): "mahkûm" diye gösterme, mümkünse yalnız başlığı kırp. "Bir günlüğüne salındılar" ve "hepsi affedildi" yanlış. "İyi insanlardı" deme, ağır suçtan yatanlar vardı. Aynı sitedeki `1939-erzincan-depremi.jpg` dergi fotoğrafıdır, serbest değil.
+- **Replikler:** "Deprem hapishaneyi yıktı, kaçabiliriz!" · "Dur, enkazdan ses geliyor" · "Hâkim o! Çocukları da içeride" · "Kazın!" · [kart: Akşam sayımında] · "Kaç mahkûm kaçtı?" · "Hiçbiri efendi... Bıraktığın gibiyiz"
+- **Hikâye:** 27 Aralık 1939'da Erzincan'da deprem cezaevini yıkar ama sağ kalan mahkûmlar kaçmaz. Enkazdan, aralarında şehrin hâkimi de olan yüzlerce kişiyi çıkarır; akşam sayımı tam çıkar.
+- **Gerçek mi:** Evet, **son söz o günün gazetesinde:** "Bir tanesi bile kaçmamış.. Müddeiumumî geçerken sesleniyorlar: Merak etme efendi, bıraktığın gibiyiz" (Son Posta, 5 Ocak 1940; müddeiumumî = savcı). Hâkim: "Beni, karımı, çocuklarımı mahpuslar kurtardı" (Vakit, 3 Ocak 1940). Sayım: "Birer birer sayıldı: Tamam!" (Cumhuriyet, 6 Ocak 1940). Nisan 1940'ta 3804 sayılı kanunla 241 mahkûmun cezası büyük ölçüde indirildi. Kurgu olan: enkaz başındaki konuşma, sayımdaki soru.
+- **Fotoğraf:** dönem gazeteleri hazır, hepsi kamu malı ([`docs/hazir_gorsel/`](hazir_gorsel/KAYNAK.md), `kirp: false`): 1) `1939_cumhuriyet_manset.jpg` (631x396; "Erzincan tamamen enkaz yığını haline geldi", telefonda çok net) · 2) `1940_fedakar_mahkumlar_kupur.jpg` (269x197; başlığı "Fedakâr mahkûmlar") · 3) `1940_kurtulan_mahkumlar_kupur.jpg` (251x433; "Fakat kaçmadılar") ya da `1940_tan_gazetesi.jpg` (1600x2069, manşet)
+- **Dikkat:** "Bizi hapse atan hâkim" diye kesin yazma: gazete yalnız "belki içlerinden birçoğu da giydikleri hükmü bu hâkimin ağzından dinlemişlerdi" diyor (Vakit, 3 Ocak 1940); bu cümleyi sabit yorumda ver, tartışmayı o açar. "Bir günlüğüne salındılar" ve "hepsi affedildi" yanlış; yıkıntıda ölen mahkûmlar da oldu. "İyi insanlardı" deme, ağır suçtan yatanlar vardı. Aynı sitedeki `1939-erzincan-depremi.jpg` dergi fotoğrafıdır, serbest değil.
 - **Taraf sorusu:** Sen olsan kaçar mıydın, kazar mıydın?
 - **Kaynak:** https://www.malumatfurus.org/erzincan-depreminde-mahkumlar-1-gun-serbest-birakildi/ · https://tbbdergisi.barobirlik.org.tr/ViewPDF-1939-erzincan-depremi-kurtarma-calismalarinda-yer-alan-mahkumlarin-affi-baglaminda-turkiyedeki-af-uygulamasi-1489
 
-### 48. Çanakkale, bomba sanılan konserve (1915) · kör puan 17,1 · damar 4
-- **Başlık:** 1915 Çanakkale: bomba sanılan konserveye teşekkür
+### 48. Çanakkale, bomba diye atılan konserve (1915) · kör puan 17,1 · damar 4
+- **Başlık:** 1915 Çanakkale: bomba diye atılan konserveye teşekkür
 - **Replikler:** "Siperimize bomba attılar!" · "Patlamadı... Et konservesi bu!" · "Demek hediye, tütün yollayalım" · [kart: Düşman siperinde] · "Komutanım, teşekkür mektubu geldi!" · "Neye teşekkür? Bomba atmayı gösteriyordum!"
 - **Hikâye:** 1915'te Çanakkale'de bir subay, askerlerine bomba atmayı göstermek için karşı sipere et konservesi fırlatır. Türk askerleri bunu hediye sanıp tütün ve teşekkür mektubu yollar.
-- **Gerçek mi:** Evet, **mektubun kendisi duruyor** (Avustralya Savaş Anıtı): Türk askerlerinin Fransızca yazdığı teşekkür; 17. Tabur'dan bir subay bomba atmayı öğretirken Quinn's Post'ta konserve fırlatmış, karşıdan bir paket tütünle mektup gelmiş. Kurgu olan: konuşmalar, "bomba attılar" ilk tepkisi.
+- **Gerçek mi:** Evet, **mektubun kendisi duruyor** (Avustralya Savaş Anıtı): Türk askerlerinin Fransızca yazdığı teşekkür; 17. Tabur'dan bir subay bomba atmayı öğretirken Quinn's Post'ta konserve fırlatmış, karşıdan bir paket tütünle mektup gelmiş. Subay olayı kendi mektubunda da anlatmış (Shepparton Advertiser, 13 Aralık 1915): tarih 19 Ekim 1915, Türkler teşekkür edip bir de "iyi bir bıçak" istemiş (arama özetinden; sayfa otomatik okumaya kapalı, üretim günü `web_search` ile yeniden bak). Kurgu olan: konuşmalar, "bomba attılar" ilk tepkisi.
 - **Fotoğraf:** 1) `RN and ANZACs at Quinn's Post.jpg` (kamu malı, Ernest Brooks, Mayıs 1915; 1300x940, o siper; sağ alttaki damgayı kırp) · 2) `StateLibQld 2 134763 Soldier poised with his rifle at Quinn's Post, Gallipoli.jpg` (kamu malı, 1000x663) · 3) `NZ soldiers at Quinn's Post, Gallipoli 1915 (16310179077).jpg` (CC BY 2.0, Archives New Zealand, 3725x2914)
-- **Dikkat:** Mektubun taraması telifli, gösterme; var olduğunu yaz. Türk askeri gülünç olmasın: gülünen şey yanlış anlaşma. Savaşın seyri anlatılmaz.
+- **Dikkat:** "Bomba sandılar" diye yazma, belgeli değil: "bomba diye atılan" doğru. 1. fotoğraf aynı siper ama olaydan aylar önce (tabur 20 Ağustos 1915'te geldi): "o an" deme. Mektubun taraması telifli, gösterme; var olduğunu yaz. Türk askeri gülünç olmasın: gülünen şey yanlış anlaşma. Savaşın seyri anlatılmaz.
 - **Taraf sorusu:** Karşı siperden konserve gelse yer miydin?
-- **Kaynak:** https://www.awm.gov.au/collection/C1304617 · https://www.awm.gov.au/collection/C1266076
+- **Kaynak:** https://www.awm.gov.au/collection/C1304617 · https://www.awm.gov.au/collection/U51457 (tabur) · https://www.sbs.com.au/language/turkish/en/article/letter-from-turkish-soldiers-in-1915/m1dwolm4r · https://www.greatwarforum.org/topic/292712-one-of-many-incidents/ (1915 gazetesi)
 
 ### 49. İstanbul, oğluna hastalık bulaştıran anne (1718) · kör puan 16,8 · damar 1
 - **Başlık:** 1718'de İstanbul'da oğluna hastalık bulaştıran anne
