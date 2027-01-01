@@ -21,7 +21,7 @@ saray (damar 5) konuları haftada birer tane çıksın diye araya serpildi. Ayn�
 **Kullanım:** her gün en üstteki 8 konu adaydır (seçim kuralı el kitabı §5). Replikler taslaktır, dili düzeltebilirsin; **uzatma, kişi adı
 ekleme, ilk cümleyi yumuşatma.**
 - **Gerçek mi:** olayın yılı, yeri ve "oldu" diyen kaynakların özeti; repliklerde neyin kurgu olduğu. Araştırmacı önce bunu iki kaynağı açıp
-  yeniden doğrular; son replikteki dönüş belgeli çıkmazsa konu düşer, yedeğe geçilir.
+  yeniden doğrular; son replikteki dönüş belgeli çıkmazsa konu düşer, yedeğe geçilir. 44-53 1.1.2027 gecesi replik replik denetlendi, düzeltmeleri işlendi.
 - **Fotoğraf:** ilk yazan **ilk kanıttır** (tam ekran). `docs/hazir_gorsel/` ile başlayanlar depoda hazır (kaynağı ve lisansı
   oradaki `KAYNAK.md`'de); ötekilerde `python tools/commons.py bilgi "<dosya adı>"` ile lisansı doğrula, indirip gözle bak.
 - **Dikkat** satırı bağlayıcıdır.
@@ -80,11 +80,11 @@ ekleme, ilk cümleyi yumuşatma.**
 
 ### 49. İstanbul, oğluna hastalık bulaştıran anne (1718) · kör puan 16,8 · damar 1
 - **Başlık:** 1718'de İstanbul'da oğluna hastalık bulaştıran anne
-- **Replikler:** "Oğluma çiçek hastalığı bulaştırın!" · "Hanımım, çocuk ölebilir!" · "Biliyorum... İğneyi batırın" · [kart: Beş gün sonra] · "Şarkı söylüyor, yemek istiyor" · "Aşı tuttu... Çiçek artık dokunamaz"
-- **Hikâye:** 1718'de İstanbul'da bir elçinin eşi, beş yaşındaki oğlunu yaşlı kadınların bildiği yöntemle çiçek hastalığına karşı aşılatır, sonra yöntemi ülkesine taşır.
-- **Gerçek mi:** Evet. Anne 23 Mart 1718 tarihli mektubunda oğlunun şarkı söyleyip oynadığını, akşam yemeğini sabırsızlıkla beklediğini yazdı. İğneyi yaşlı bir kadın yaptı, çocuk ağlayınca öteki kolu elçilik cerrahı tamamladı. 1721'de kızını da ülkesinde aşılattı. Kurgu olan: hizmetçiyle konuşma.
+- **Replikler:** "Oğluma çiçek hastalığı bulaştırın!" · "Hanımım, çocuk ölebilir!" · "Biliyorum... İğneyi batırın" · [kart: Günler sonra] · "Şarkı söylüyor, yemek istiyor" · "Aşı tuttu... Çiçek artık dokunamaz"
+- **Hikâye:** 1718'de İstanbul'da bir elçinin eşi, küçük oğlunu yaşlı kadınların bildiği yöntemle çiçek hastalığına karşı aşılatır, sonra yöntemi ülkesine taşır.
+- **Gerçek mi:** Evet. Anne 23 Mart 1718 tarihli mektubunda oğlunun şarkı söyleyip oynadığını, akşam yemeğini sabırsızlıkla beklediğini yazdı. İğneyi yaşlı bir kadın yaptı, çocuk ağlayınca öteki kolu elçilik cerrahı tamamladı. Mektup aşıdan beş gün sonra yazıldı; aşının tuttuğu o gün daha belli değildi, bu yüzden kart "Günler sonra". 1721'de kızını da ülkesinde aşılattı. Kurgu olan: hizmetçiyle konuşma.
 - **Fotoğraf:** 1) `Lady Mary Wortley Montagu with her son, Edward Wortley Montagu, and attendants by Jean Baptiste Vanmour.jpg` (kamu malı, yak. 1717; 2400x1820, anne ve **o çocuk**) · 2) Galata ya da elçilik çevresinin dönem gravürü
-- **Dikkat:** Hafif hastadan alınan irinle yapılan aşılama (variolasyon); sonraki bilinen inek çiçeği aşısı değil, karıştırma. Bugünkü aşı tartışmasına girme, öğüt verme. Yaşlı kadının kimliğine vurgu yok.
+- **Dikkat:** Hafif hastadan alınan irinle yapılan aşılama (variolasyon); sonraki bilinen inek çiçeği aşısı değil, karıştırma. Bugünkü aşı tartışmasına girme, öğüt verme. Çocuğun yaşını yazma: kaynaklar "beşine basmamış" ile "altı" arasında ayrışıyor. Yaşlı kadının kimliğine vurgu yok.
 - **Taraf sorusu:** O iğneyi sen batırtır mıydın, çocuğu alıp kaçar mıydın?
 - **Kaynak:** https://www.nature.com/articles/s41599-020-0431-6 · https://fordham.edu/Halsall/mod/montagu-smallpox.asp · https://hekint.org/2020/07/13/lady-mary-wortley-montagu-and-smallpox/
 
@@ -122,7 +122,7 @@ ekleme, ilk cümleyi yumuşatma.**
 - **Başlık:** 1902'de haydutların kaçırdığı rehine doğum yapınca
 - **Replikler:** "Reis, kaçırdığımız kadın doğuruyor!" · "Dağın başında mı?!" · "Ağlarsa askerler yerimizi bulur" · [kart: Gece yarısı] · "Reis nereye kayboldu?" · "İçeride... Bebeği kucağında uyutuyor"
 - **Hikâye:** 1902 başında Osmanlı topraklarında, fidye için kaçırılan iki kadından biri dağda doğum yapar. Gece uyanan anne, bebeği haydutların reisinin kucağında, ateşin başında uyurken bulur.
-- **Gerçek mi:** Evet, annenin kendi yazısı var (McClure's dergisi, Ağustos 1902): reis ateşin başında bebeği kucağında tutmuş; haydutlar tek tek içeri girip elini sıkmış, kutlamış. Eylül 1901'de kaçırıldılar, 14 bin altın lira fidye ödendi, 2 Şubat 1902'de bebekle birlikte bırakıldılar. Kurgu olan: haydutların kendi arasındaki sözler.
+- **Gerçek mi:** Evet, annenin kendi yazısı var (McClure's dergisi, Ağustos 1902, "Born Among Brigands"): "The chief sat near the fire ... Baby was sweetly resting in this man's strong arms"; bebek 4 Ocak 1902 gecesi doğmuş; haydutlar tek tek içeri girip elini sıkmış, kutlamış. Eylül 1901'de kaçırıldılar, 14 bin altın lira fidye ödendi, Şubat 1902'de bebekle birlikte bırakıldılar (gün kaynaklarda 2 ve 23 Şubat diye ayrışıyor: gün yazma). Kurgu olan: haydutların kendi arasındaki sözler.
 - **Fotoğraf:** 1) **anne ve dağda doğan bebeği**, esaret günlerinden: [`docs/hazir_gorsel/1902_rehine_anne_bebek.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, McClure's 1902; 686x1298, dikey, çok güçlü) · 2) `Miss stoun case.jpg` (kamu malı, 1902 kartpostalı: ormanda iki rehine) · 3) `Katerina Tsilka.jpg` (kamu malı, 800x948)
 - **Dikkat:** Yalnız "haydutlar" de: örgütün ve halkların adı siyasi kavga çıkarır. Yer bugün Türkiye'de değil, başlığa "Osmanlı" yazılabilir. Haydutları kahraman yapma, kadın günlerce ölüm korkusu yaşadı.
 - **Taraf sorusu:** Bebeğe iyi davranması, kaçırmasını affettirir mi?
