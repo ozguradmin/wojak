@@ -131,6 +131,18 @@ def test_kanit_dikey_ekrani_doldurur_yatay_kirpilir(klasor):
     assert tam.kanit_olcu(ep.scenes[5])[:2] == (1080, 720)
 
 
+def test_kucuk_donem_gorseli_sigdirilinca_uyarisiz(klasor):
+    """1.1.2027: olayın kendi dönem fotoğrafı küçük diye elenmesin (600 px'lik basın fotoğrafı telefonda net okunuyor)."""
+    ep = _bolum(klasor)
+    p = klasor / "img" / "donem.jpg"
+    Image.new("RGB", (607, 375), "gray").save(p)
+    ep.scenes[5].images = [p]
+    u = "\n".join(denetim.kanit_boyu(ep))
+    assert "donem.jpg" in u and "büyütülüyor" in u and "büyüğü yoksa kalsın" in u
+    ep.scenes[5].kirp = False
+    assert not any("donem.jpg" in x for x in denetim.kanit_boyu(ep))
+
+
 def test_iyi_bolum_uyarisiz_kotu_bolum_uyarili(klasor):
     assert denetim.tam_stil(_bolum(klasor)) == []
     kotu = _bolum(klasor, replikler=[

@@ -578,7 +578,8 @@ Renk: `ImageEnhance.Color(0,6-0,85)` + `Brightness(0,9-0,95)`; değişikliği `c
 
 **Kanıt (24.12: 3 fotoğraf).** Motor fotoğrafı ekrana göre kırpar (dikey olan ekranı doldurur, yatay olan kareye yakın kırpılır);
 konu yandaysa `focus` ver. Nesne kadrajda küçük kalıyorsa 3840 px indirip sıkı kırpımı sen yap. Fotoğraf en çok 1,5 kat büyür
-(`check` uyarır). İlk kanıt hikâyedeki şeyin **kendisi**, sıkı ve yakın; ikincisi
+(`check` uyarır); **olayın kendi dönem fotoğrafı ya da gazetesi küçük diye elenmez** (1.1.2027): gazeteyi `kirp: false` ile
+koy, fotoğrafın kırpılmış ve `kirp: false` hâline telefon boyunda bak, iyi duranı seç. İlk kanıt hikâyedeki şeyin **kendisi**, sıkı ve yakın; ikincisi
 yerin genel görünüşü, üçüncüsü başka bir ayrıntı, açı ya da olayın gazetesi/belgesi. **Üçüncü fotoğraf hikâyenin yerini ya da nesnesini göstermiyorsa koyma**
 (kentin heykeli, belediye binası), iki fotoğrafla bitir (1,7 + 1,6 sn). Telefonda okunmalı (390 px'te bak): manşet büyük harf yüksekliği ≥ 35 px, nesne kadrajın çoğunda, sıkı kırpım.
 Belgeyi tam satırda kes. Gazete sayfasında komşu haberlere bak (çocuk ölümü vb. kadraja girmesin).

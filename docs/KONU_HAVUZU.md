@@ -30,20 +30,20 @@ ekleme, ilk cümleyi yumuşatma.**
 
 ### 44. Trabzon, pastayla uyutulan üsten kaçan pilot (1989) · kör puan 17,4 · damar 2
 - **Başlık:** 1989'da nöbetçileri pastayla uyutup Trabzon'a kaçan pilot
-- **Replikler:** "Nöbetçileri pastayla uyuttum!" · "Pastada ne vardı?" · "Uyku ilacı... Uçağı da kaçırıyorum" · [kart: Ertesi sabah, Trabzon] · "Ülkesi uçağı ve pilotu istiyor" · "Uçağı verin... Pilot bizde kalsın"
+- **Replikler:** "Nöbetçileri pastayla uyuttum!" · "Pastada ne vardı?" · "Uyku ilacı... Uçağı da kaçırıyorum" · [kart: Ertesi sabah, Trabzon] · "Ülkesi uçağı ve pilotu istiyor" · "Uçağı verin... Pilotu vermeyin"
 - **Hikâye:** 1989'da bir Sovyet savaş pilotu, üsteki nöbetçilere uyku ilaçlı pasta yedirip MiG-29 uçağıyla Trabzon'a kaçar. Türkiye uçağı geri verir, pilotu vermez.
-- **Gerçek mi:** Evet. 20 Mayıs 1989 sabahı Trabzon havaalanına indi. Üç katlı çilekli pastanın kremasına uyku ilacı kattı; pilotlardan biri "rejimdeyim" deyip yemedi. Uçağa giderken nöbetçiyle boğuşup vuruldu, yaralı uçtu. Sovyetler uçağı almak için heyet ve nakliye uçağı yolladı; uçak verildi, pilot sığınma istediği için verilmedi. Kurgu olan: "verin, bizde kalsın" diyen kişi.
+- **Gerçek mi:** Evet; Batılı ve Rus kaynaklar aynı şeyi yazıyor. 19 Mayıs 1989 akşamı "oğlum oldu" diyerek üç katlı çilekli pastayı gece nöbetindekilere (nöbetçi pilotlar, teknisyenler, muhafız odası) kendi eliyle dağıttı; 7 kişi hastaneye kaldırıldı, hepsi iyileşti. Yemeyenler: "rejimdeyim" diyen pilot, filo komutanı ve uçağın başındaki nöbetçi; onunla boğuşup vuruldu, yaralı uçtu, 20 Mayıs 05.10'da Trabzon'a indi. Moskova o gün **uçağı ve pilotu** birlikte istedi (TASS). Uçak iki günden kısa sürede geri verildi, pilot verilmedi: Türk mahkemesi beraat ettirdi, ABD'ye gitti. Kurgu olan: konuşmalar.
 - **Fotoğraf:** 1) `MiG-29 at Farnborough.jpg` (kamu malı, 1988; 2860x1900, kızıl yıldızlı uçak yakından, çok güçlü) · 2) `Mikoyan-Gurevich MiG-29 "blue 10" Russian Air Force, Farnborough UK, September 1988. (5589824688).jpg` (CC BY-SA 2.0, Andrew Thomas; 3120x1991) · 3) `Trabzon Airport 03.jpg` (CC BY-SA 3.0, Stolbovsky; bugünkü salon). Arka plan: pist ya da üs, gece
-- **Dikkat:** Fotoğraftaki aynı tip uçak, o uçak değil; açıklamada yaz. `Alex Zuyev in Aircraft.jpg` kullanma: 1980'lerden kare, Commons'a "kendi eseri" diye konmuş, lisansı şüpheli. Pilotun adı replikte ve başlıkta geçmez (2001'de öldü). Ülke kavgasına, casusluğa girme. Yaralanan nöbetçiyle şaka yok.
+- **Dikkat:** Fotoğraftaki aynı tip uçak, o uçak değil; açıklamada yaz. `Alex Zuyev in Aircraft.jpg` kullanma: 1980'lerden kare, Commons'a "kendi eseri" diye konmuş, lisansı şüpheli. Pilotun adı replikte ve başlıkta geçmez (2001'de öldü). Ülke kavgasına, casusluğa girme. Yaralanan nöbetçiyle şaka yok. "Pilot bizde kalsın" deme: Türkiye onu alıkoymadı, yalnız geri vermedi.
 - **Taraf sorusu:** Sen olsan pilotu geri verir miydin?
-- **Kaynak:** https://theaviationist.com/2026/05/09/alexander-zuyevs-great-escape-part-1/ · https://theaviationist.com/2026/05/10/alexander-zuyevs-great-escape-part-2/ · https://www.deseret.com/1989/5/21/18807729/soviet-pilot-defects-to-turkey-in-a-mig-29
+- **Kaynak:** https://theaviationist.com/2026/05/09/alexander-zuyevs-great-escape-part-1/ · https://theaviationist.com/2026/05/10/alexander-zuyevs-great-escape-part-2/ · https://www.deseret.com/1989/5/21/18807729/soviet-pilot-defects-to-turkey-in-a-mig-29 (o günün haberi) · https://rg.ru/2019/05/20/istoriia-predatelstva-30-let-nazad-kapitan-zuev-ugnal-mig-29-v-turciiu.html · https://aif.ru/society/history/migom_v_turciyu_kak_voennyy_letchik_zuev_sbezhal_k_amerikanskoy_mechte
 
 ### 45. İstanbul, Kurtuluş: bir evin damına düşen uçak (1909) · kör puan 17,1 · damar 1
 - **Başlık:** 1909'da İstanbul'da bir evin damına düşen uçak
 - **Replikler:** "Damımıza gökten adam düştü!" · "Yaşıyor mu?" · "Yaşıyor, uçağı da bahçede" · [kart: Uçağı almaya gelince] · "Ne yapıyorsunuz, evimi yıktınız!" · "Parasını ödeyin... Sonra uçağınızı alın!"
 - **Hikâye:** 1909'da İstanbul'da gösteri uçuşu yapan ünlü bir pilot, rüzgâra kapılıp bir evin üstüne düşer. Ev sahibi kadın, uçağı almaya gelen askerlere "Evimi yıktınız, önce parasını ödeyin" diye bağırır.
 - **Gerçek mi:** Evet, kadının sözleri de belgeli (dönem gazetesinden, Belleten makalesi): "Ne yapıyorsunuz? Evimi yıktınız! Parasını ödeyin! Sonra balonunuzu alın!" 12 Aralık 1909; pilot eve çarptı, uçak bahçeye parçalanarak düştü, pilot hafif yaralandı. Kurgu olan: ilk üç replik.
-- **Fotoğraf:** 1) **düşen uçağın kendisi**, 12 Aralık 1909'da Taksim kışlasının üstünde: [`docs/hazir_gorsel/1909_taksim_ucak.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, 634x400) · 2) kaza yeri: `docs/hazir_gorsel/1909_kaza_yeri.jpg` (kamu malı, 638x345) · 3) `Bleriot XI Thulin A 1910 b.jpg` (CC BY 3.0, J.Klank; 1010x694, aynı tip uçak havada, renkli)
+- **Fotoğraf:** 1) **düşen uçağın kendisi**, 12 Aralık 1909'da Taksim kışlasının üstünde: [`docs/hazir_gorsel/1909_taksim_ucak.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, 607x375) · 2) kaza yeri: `docs/hazir_gorsel/1909_kaza_yeri.jpg` (kamu malı, 607x309, `kirp: false`) · 3) `Bleriot XI Thulin A 1910 b.jpg` (CC BY 3.0, J.Klank; 1010x694, aynı tip uçak havada, renkli)
 - **Dikkat:** Kadın uçağa "balon" demiş; replikte anlaşılsın diye "uçağınızı" yazıyor, asıl sözü sabit yorumda ver (o günlerde çoğu kişi uçak görmemişti). "İstanbul'daki ilk uçuş" deme, ondan on gün önce uçan vardı. Mahallenin kimliğine vurgu yok.
 - **Taraf sorusu:** Kadın haklı mıydı, yoksa önce pilota mı koşmalıydı?
 - **Kaynak:** https://belleten.gov.tr/tam-metin/3482/eng · https://www.air-journal.fr/2020-12-12-le-12-decembre-1909-dans-le-ciel-violente-chute-de-bleriot-lors-dune-demonstration-le-vent-en-cause-5224548.html
@@ -193,7 +193,7 @@ ekleme, ilk cümleyi yumuşatma.**
 - **Replikler:** "Boş siper bize ateş ediyor!" · "Tetiği kim çekiyor?" · "Kimse... Su kutusu bağlamışlar" · "Kutu dolunca tetik çekiliyor" · "Düşman gitmiş... Hepsi, bir gecede"
 - **Hikâye:** Aralık 1915'te Çanakkale'de düşman askerleri gece gizlice çekilirken, kutuya su doldukça tetiği çekilen tüfekler bırakır. Boş siperden ateş sürer, yaklaşık 80 bin kişi fark edilmeden gider.
 - **Gerçek mi:** Evet; düzeneğin dönem fotoğrafı var. Üstteki kutudan alttakine su damlıyor, ağırlaşan kutu tetiği çekiyor. Çekilme 19-20 Aralık gecesi bitti. Kurgu olan: siperdekilerin düzeneği bulduğu an.
-- **Fotoğraf:** 1) **düzeneğin kendisi**: [`docs/hazir_gorsel/1915_damlali_tufek_G01291.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, C. E. W. Bean, 17 Aralık 1915; 640x450, alttaki yazıyı kırp) · 2) `Periscope rifle Gallipoli 1915.jpg` (kamu malı, 3306x3298)
+- **Fotoğraf:** 1) **düzeneğin kendisi**: [`docs/hazir_gorsel/1915_damlali_tufek_G01291.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, C. E. W. Bean, 17 Aralık 1915; 640x435, `kirp: false`) · 2) `Periscope rifle Gallipoli 1915.jpg` (kamu malı, 3306x3298)
 - **Dikkat:** Her tüfek **bir kez** ateş eder, "durmadan ateş etti" deme: çok tüfek vardı. Türk askeriyle alay yok; "kandırıldık" gibi söz ekleme. Zafer ya da yenilgi dili yok.
 - **Taraf sorusu:** Sen boş siperi fark eder miydin?
 - **Kaynak:** https://www.awm.gov.au/collection/G01291 · https://awm.gov.au/encyclopedia/gallipoli/drip_rifle · https://nzhistory.govt.nz/media/photo/drip-rifle-gallipoli
@@ -273,7 +273,7 @@ ekleme, ilk cümleyi yumuşatma.**
 - **Replikler:** "Treni haydutlar durdurdu!" · "Zenginler insin, rehinsiniz!" · [kart: Fidye ödenince] · "Serbestsiniz, gidin" · "Bu altınlar ne?" · "Yol paranız... Yolda aç kalmayın"
 - **Hikâye:** 31 Mayıs 1891 gecesi haydutlar Çerkezköy yakınında rayları söküp Avrupa trenini durdurur, zengin yolcuları dağa kaldırır. Fidyeyi alınca rehinelerle öpüşüp vedalaşır, ellerine yol parası verirler.
 - **Gerçek mi:** Evet; yol parası (kişi başı beş lira) ve vedalaşma arşivli makalede. Baskın dönem dergisinde de var (Spectator, 6 Haziran 1891). Kurgu olan: konuşmalar, "yolda aç kalmayın".
-- **Fotoğraf:** 1) **esirler haydut kampında**, gece ateş başında, 1891 gravürü: [`docs/hazir_gorsel/1891_haydut_kampi.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, 868x622) · 2) Çerkezköy ya da Sinekli istasyonu
+- **Fotoğraf:** 1) **esirler haydut kampında**, gece ateş başında, 1891 gravürü: [`docs/hazir_gorsel/1891_haydut_kampi.jpg`](hazir_gorsel/KAYNAK.md) (kamu malı, 863x599) · 2) Çerkezköy ya da Sinekli istasyonu
 - **Dikkat:** Yaralanan bir demiryolcu sonradan öldü: haydutu sevimli yapma. Kimlik ve millet vurgusu yok. Rehine sayısı kaynaklarda değişiyor, sayı verme.
 - **Taraf sorusu:** O parayı alır mıydın, yüzlerine mi atardın?
 - **Kaynak:** https://dergipark.org.tr/tr/download/article-file/681809 · https://archive.spectator.co.uk/article/6th-june-1891/3/there-has-been---an-outburst-of-brigandage-near-co

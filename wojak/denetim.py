@@ -306,6 +306,8 @@ def stil(ep: Episode) -> list[str]:
 KANIT_MIN = 537          # kanıtın kısa kenarı (px, 1080 kare); 482 px'lik kırpım hakemde MUST (Lady Be Good, 25.10)
 KANIT_MAX_H = 816        # yatay kanıt yüksekliği (STIL §8: 537-816); 820'lik kupür düzeltildi (Göbeklitepe, 24.10)
 KANIT_BUYUTME = 1.5      # kaynağı bundan fazla büyütülen kanıt bulanık okunur (560 -> 1080, 1,93x: MUST)
+KANIT_BUYUTME_SIGDIR = 2.1   # tam ekranda kirp: false (dönem fotoğrafı, gazete, belge): 535-640 px'lik basın görselleri
+                         #   1,7-2,0 katta telefon boyunda net okundu (docs/hazir_gorsel, 1.1.2027)
 LAPLAS_ALT = 2.5         # kenar Laplace varyansı (720 ölçeği): düz gökyüzü ~2 "gradyan, gerçek yer değil" (25.10);
 LAPLAS_UST = 60.0        #   Kanuni (bu ölçümle 2,8) kabul. Orijinal medyan 22, IQR 11-47 (STIL); servi 143 keskin (24.10)
 LAPLAS_ALT_TAM = 1.2     # tam ekranda aynı fotoğraf ~1,5x büyür, kenarları yumuşar (7 bölümde 3-30; 24.12)
@@ -414,9 +416,10 @@ def kanit_boyu(ep: Episode) -> list[str]:
         if ep.layout == "full":
             from . import tam
             w, h, r = tam.kanit_olcu(s)
-            if r > KANIT_BUYUTME:
+            if r > (KANIT_BUYUTME if s.kirp else KANIT_BUYUTME_SIGDIR):
                 out.append(f"[kanıt] sahne {i}: {ad} tam ekranda {r:.2f}x büyütülüyor (bulanık); daha büyüğünü indir "
-                           f"(commons.py indir --genislik 1920, sıkı kırpımda 3840)")
+                           f"(commons.py indir --genislik 1920, sıkı kırpımda 3840). Olayın kendi dönem fotoğrafı ya da "
+                           f"gazetesiyse ve büyüğü yoksa kalsın; kirp: false ile de bak, telefonda iyi duranı seç")
             if h < KANIT_MIN:
                 out.append(f"[kanıt] sahne {i}: {ad} ekranda {w}x{h}, ince bir şerit; daha dik kırpılmış ya da dikey fotoğraf seç")
             continue
